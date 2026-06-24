@@ -1,0 +1,308 @@
+[
+  {
+    "id": "asset_smartphone",
+    "name": { "en": "Midrange Android", "id": "Android Kelas Menengah" },
+    "description": { "en": "Decent phone for communication and light work.", "id": "Ponsel layak untuk komunikasi dan kerja ringan." },
+    "category": "Smartphone",
+    "price": 400,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 80,
+    "depreciationRate": 0.1,
+    "condition": 100, "currentValue": 280, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.05,
+      "dailyHappiness": 1,
+      "productivityBonus": 1.05,
+      "learningBonus": 1.05
+    }
+  },
+  {
+    "id": "asset_smartphone_pro",
+    "name": { "en": "iPhone Pro", "id": "iPhone Pro" },
+    "description": { "en": "Premium phone. You feel more confident.", "id": "Ponsel premium. Kamu merasa lebih percaya diri." },
+    "category": "Smartphone",
+    "price": 1200,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 250,
+    "depreciationRate": 0.08,
+    "condition": 100, "currentValue": 840, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.08,
+      "dailyHappiness": 3,
+      "dailyStressReduction": 1,
+      "productivityBonus": 1.08,
+      "learningBonus": 1.08
+    }
+  },
+  {
+    "id": "asset_keyboard",
+    "name": { "en": "Mechanical Keyboard", "id": "Keyboard Mekanik" },
+    "description": { "en": "Satisfying to type on. Boosts focus.", "id": "Enak diketik. Meningkatkan fokus kerja." },
+    "category": "PC",
+    "price": 150,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 30,
+    "depreciationRate": 0.05,
+    "condition": 100, "currentValue": 105, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.05,
+      "projectContributionPerDay": 1,
+      "productivityBonus": 1.1
+    }
+  },
+  {
+    "id": "asset_mouse",
+    "name": { "en": "Ergonomic Mouse", "id": "Mouse Ergonomis" },
+    "description": { "en": "Reduces wrist fatigue during long sessions.", "id": "Mengurangi kelelahan pergelangan tangan." },
+    "category": "PC",
+    "price": 80,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 20,
+    "depreciationRate": 0.05,
+    "condition": 100, "currentValue": 56, "purchasedDay": 0,
+    "buffs": {
+      "dailyEnergyBonus": 2,
+      "dailyStressReduction": 1,
+      "productivityBonus": 1.05
+    }
+  },
+  {
+    "id": "asset_laptop_basic",
+    "name": { "en": "Basic Laptop", "id": "Laptop Standar" },
+    "description": { "en": "Gets the job done. Reliable for coding and study.", "id": "Cukup untuk coding dan belajar." },
+    "category": "Laptop",
+    "price": 500,
+    "maintenanceCostPerDay": 0.5,
+    "repairCost": 100,
+    "depreciationRate": 0.2,
+    "condition": 100, "currentValue": 350, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.1,
+      "projectContributionPerDay": 2,
+      "productivityBonus": 1.1,
+      "learningBonus": 1.05
+    }
+  },
+  {
+    "id": "asset_laptop_pro",
+    "name": { "en": "Pro Laptop", "id": "Laptop Profesional" },
+    "description": { "en": "Fast, light, and capable. A real productivity machine.", "id": "Cepat, ringan, dan bertenaga. Mesin produktivitas sejati." },
+    "category": "Laptop",
+    "price": 2000,
+    "maintenanceCostPerDay": 1,
+    "repairCost": 350,
+    "depreciationRate": 0.15,
+    "condition": 100, "currentValue": 1400, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.2,
+      "projectContributionPerDay": 5,
+      "dailyEnergyBonus": 2,
+      "productivityBonus": 1.3,
+      "learningBonus": 1.15
+    }
+  },
+  {
+    "id": "asset_workstation",
+    "name": { "en": "Developer Workstation", "id": "Workstation Developer" },
+    "description": { "en": "The ultimate setup. Dual monitors, beefy CPU. Your dream desk.", "id": "Setup impian. Dual monitor, CPU kencang. Meja kerja terbaik." },
+    "category": "PC",
+    "price": 5000,
+    "maintenanceCostPerDay": 2,
+    "repairCost": 800,
+    "depreciationRate": 0.1,
+    "condition": 100, "currentValue": 3500, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.4,
+      "projectContributionPerDay": 10,
+      "dailyStressReduction": 3,
+      "dailyEnergyBonus": 3,
+      "productivityBonus": 1.4,
+      "learningBonus": 1.25
+    }
+  },
+  {
+    "id": "asset_camera",
+    "name": { "en": "Mirrorless Camera", "id": "Kamera Mirrorless" },
+    "description": { "en": "Captures creative ideas. Boosts creative skill gain.", "id": "Menangkap ide kreatif. Meningkatkan skill kreatif." },
+    "category": "Camera",
+    "price": 800,
+    "maintenanceCostPerDay": 0.3,
+    "repairCost": 150,
+    "depreciationRate": 0.12,
+    "condition": 100, "currentValue": 560, "purchasedDay": 0,
+    "buffs": {
+      "skillXpMultiplier": 1.15,
+      "dailyHappiness": 3
+    }
+  },
+  {
+    "id": "asset_ergonomic_chair",
+    "name": { "en": "Ergonomic Chair", "id": "Kursi Ergonomis" },
+    "description": { "en": "Lumbar support and armrests. Back never hurts again.", "id": "Dukungan lumbar dan armrest. Punggung tidak pernah sakit lagi." },
+    "category": "Luxury",
+    "price": 300,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 50,
+    "depreciationRate": 0.08,
+    "condition": 100, "currentValue": 210, "purchasedDay": 0,
+    "buffs": {
+      "dailyStressReduction": 3,
+      "dailyEnergyBonus": 2,
+      "projectContributionPerDay": 2,
+      "productivityBonus": 1.15,
+      "happinessBonus": 1.05
+    }
+  },
+  {
+    "id": "asset_desk_plant",
+    "name": { "en": "Desk Plant", "id": "Tanaman Meja" },
+    "description": { "en": "Small green thing. But it helps.", "id": "Tanaman kecil. Tapi membantu." },
+    "category": "Luxury",
+    "price": 30,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 10,
+    "depreciationRate": 0.03,
+    "condition": 100, "currentValue": 21, "purchasedDay": 0,
+    "buffs": {
+      "dailyHappiness": 2,
+      "dailyStressReduction": 1,
+      "happinessBonus": 1.1
+    }
+  },
+  {
+    "id": "asset_standing_desk",
+    "name": { "en": "Standing Desk", "id": "Meja Berdiri" },
+    "description": { "en": "Alternate between sitting and standing. Better for health.", "id": "Bergantian duduk dan berdiri. Lebih sehat." },
+    "category": "Luxury",
+    "price": 500,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 80,
+    "depreciationRate": 0.05,
+    "condition": 100, "currentValue": 350, "purchasedDay": 0,
+    "buffs": {
+      "dailyEnergyBonus": 3,
+      "dailyStressReduction": 2,
+      "dailyHappiness": 2
+    }
+  },
+  {
+    "id": "asset_vehicle_bicycle",
+    "name": { "en": "Bicycle", "id": "Sepeda" },
+    "description": { "en": "Eco-friendly commute. Good for health too.", "id": "Transportasi ramah lingkungan. Bagus untuk kesehatan." },
+    "category": "Vehicle",
+    "price": 250,
+    "maintenanceCostPerDay": 0.1,
+    "repairCost": 40,
+    "depreciationRate": 0.1,
+    "condition": 100, "currentValue": 175, "purchasedDay": 0,
+    "buffs": {
+      "dailyEnergyBonus": 2,
+      "dailyHappiness": 2,
+      "mobilityBonus": 1.2
+    }
+  },
+  {
+    "id": "asset_vehicle_motorcycle",
+    "name": { "en": "Motorcycle", "id": "Sepeda Motor" },
+    "description": { "en": "Gets you everywhere fast. Location travel is cheaper.", "id": "Kemana-mana cepat. Biaya perjalanan lebih murah." },
+    "category": "Vehicle",
+    "price": 1500,
+    "maintenanceCostPerDay": 0.5,
+    "repairCost": 200,
+    "depreciationRate": 0.15,
+    "condition": 100, "currentValue": 1050, "purchasedDay": 0,
+    "buffs": {
+      "travelCostFree": true,
+      "dailyHappiness": 2,
+      "mobilityBonus": 1.5
+    }
+  },
+  {
+    "id": "asset_vehicle_car",
+    "name": { "en": "Basic Car", "id": "Mobil Standar" },
+    "description": { "en": "Comfort and flexibility. Opens up more location options.", "id": "Nyaman dan fleksibel. Membuka lebih banyak pilihan lokasi." },
+    "category": "Vehicle",
+    "price": 15000,
+    "maintenanceCostPerDay": 2,
+    "repairCost": 1500,
+    "depreciationRate": 0.2,
+    "condition": 100, "currentValue": 10500, "purchasedDay": 0,
+    "buffs": {
+      "travelCostFree": true,
+      "dailyHappiness": 5,
+      "dailyStressReduction": 2,
+      "mobilityBonus": 2.0
+    }
+  },
+  {
+    "id": "asset_vehicle_ev",
+    "name": { "en": "Electric Car", "id": "Mobil Listrik" },
+    "description": { "en": "Silent, fast, eco. Status symbol that also helps the planet.", "id": "Senyap, cepat, ramah lingkungan. Simbol status sekaligus membantu planet." },
+    "category": "Vehicle",
+    "price": 40000,
+    "maintenanceCostPerDay": 3,
+    "repairCost": 4000,
+    "depreciationRate": 0.15,
+    "condition": 100, "currentValue": 28000, "purchasedDay": 0,
+    "buffs": {
+      "travelCostFree": true,
+      "dailyHappiness": 8,
+      "dailyStressReduction": 4,
+      "skillXpMultiplier": 1.03,
+      "mobilityBonus": 2.0
+    }
+  },
+  {
+    "id": "asset_house_kost",
+    "name": { "en": "Private Boarding Room", "id": "Kost Pribadi" },
+    "description": { "en": "Your own room. No more sharing. A small but meaningful upgrade.", "id": "Kamar sendiri. Tidak perlu berbagi lagi. Upgrade kecil tapi berarti." },
+    "category": "House",
+    "price": 3000,
+    "maintenanceCostPerDay": 0,
+    "repairCost": 200,
+    "depreciationRate": 0.02,
+    "condition": 100, "currentValue": 2100, "purchasedDay": 0,
+    "buffs": {
+      "dailyHappiness": 3,
+      "dailyStressReduction": 2,
+      "livingCostReduction": 3
+    }
+  },
+  {
+    "id": "asset_house_apartment",
+    "name": { "en": "Studio Apartment", "id": "Apartemen Studio" },
+    "description": { "en": "Your own place in the city. Clean, quiet, and yours.", "id": "Tempat sendiri di kota. Bersih, tenang, dan milikmu." },
+    "category": "House",
+    "price": 20000,
+    "maintenanceCostPerDay": 0.5,
+    "repairCost": 1500,
+    "depreciationRate": 0.03,
+    "condition": 100, "currentValue": 14000, "purchasedDay": 0,
+    "buffs": {
+      "dailyHappiness": 8,
+      "dailyStressReduction": 5,
+      "dailyEnergyBonus": 3,
+      "livingCostReduction": 10,
+      "skillXpMultiplier": 1.05
+    }
+  },
+  {
+    "id": "asset_house_own",
+    "name": { "en": "Own House", "id": "Rumah Sendiri" },
+    "description": { "en": "The dream. Stability, comfort, freedom. No more rent.", "id": "Impian semua orang. Stabilitas, kenyamanan, kebebasan. Tidak perlu sewa lagi." },
+    "category": "House",
+    "price": 150000,
+    "maintenanceCostPerDay": 2,
+    "repairCost": 8000,
+    "depreciationRate": 0.01,
+    "condition": 100, "currentValue": 105000, "purchasedDay": 0,
+    "buffs": {
+      "dailyHappiness": 15,
+      "dailyStressReduction": 10,
+      "dailyEnergyBonus": 5,
+      "livingCostReduction": 25,
+      "skillXpMultiplier": 1.1,
+      "projectContributionPerDay": 3
+    }
+  }
+]

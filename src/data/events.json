@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "evt_startup_001",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 1",
+      "id": "Tantangan Startup Awal 1"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_002",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 2",
+      "id": "Tantangan Startup Awal 2"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_003",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 3",
+      "id": "Tantangan Startup Awal 3"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_004",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 4",
+      "id": "Tantangan Startup Awal 4"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_005",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 5",
+      "id": "Tantangan Startup Awal 5"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_006",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 6",
+      "id": "Tantangan Startup Awal 6"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_007",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 7",
+      "id": "Tantangan Startup Awal 7"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_008",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 8",
+      "id": "Tantangan Startup Awal 8"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_009",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 9",
+      "id": "Tantangan Startup Awal 9"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_startup_0010",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Early Startup Challenge 10",
+      "id": "Tantangan Startup Awal 10"
+    },
+    "description": {
+      "en": "A hurdle in your early startup days.",
+      "id": "Sebuah rintangan di hari awal startup Anda."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Work Late",
+          "id": "Lembur"
+        },
+        "consequences": {
+          "energy": -20,
+          "focus": 10,
+          "reputation": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Rest",
+          "id": "Istirahat"
+        },
+        "consequences": {
+          "energy": 30,
+          "stress": -10,
+          "focus": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_001",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 1",
+      "id": "Teman Menghubungi 1"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_002",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 2",
+      "id": "Teman Menghubungi 2"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_003",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 3",
+      "id": "Teman Menghubungi 3"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_004",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 4",
+      "id": "Teman Menghubungi 4"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_005",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 5",
+      "id": "Teman Menghubungi 5"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_006",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 6",
+      "id": "Teman Menghubungi 6"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_007",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 7",
+      "id": "Teman Menghubungi 7"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_008",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 8",
+      "id": "Teman Menghubungi 8"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_009",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 9",
+      "id": "Teman Menghubungi 9"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_rel_0010",
+    "type": "repeatable",
+    "category": "Relationship",
+    "rarity": "Common",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Friend Reaches Out 10",
+      "id": "Teman Menghubungi 10"
+    },
+    "description": {
+      "en": "David Kim wants to hang out.",
+      "id": "David Kim mengajak nongkrong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Go Drink",
+          "id": "Pergi Minum"
+        },
+        "consequences": {
+          "money": -50,
+          "energy": -10,
+          "happiness": 20,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Decline",
+          "id": "Tolak"
+        },
+        "consequences": {
+          "focus": 5,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_004",
+              "affinityChange": -5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_001",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 1",
+      "id": "Server Down 1"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_002",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 2",
+      "id": "Server Down 2"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_003",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 3",
+      "id": "Server Down 3"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_004",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 4",
+      "id": "Server Down 4"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_005",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 5",
+      "id": "Server Down 5"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_006",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 6",
+      "id": "Server Down 6"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_007",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 7",
+      "id": "Server Down 7"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_008",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 8",
+      "id": "Server Down 8"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_009",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Minor",
+    "title": {
+      "en": "Server Outage 9",
+      "id": "Server Down 9"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_proj_0010",
+    "type": "repeatable",
+    "category": "Project",
+    "rarity": "Uncommon",
+    "impactTier": "Major",
+    "title": {
+      "en": "Server Outage 10",
+      "id": "Server Down 10"
+    },
+    "description": {
+      "en": "Your MVP server crashed!",
+      "id": "Server MVP Anda down!"
+    },
+    "triggerRequirements": {
+      "minEnergy": 20
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Fix it now",
+          "id": "Perbaiki sekarang"
+        },
+        "consequences": {
+          "energy": -30,
+          "stress": 20,
+          "reputation": 10
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Hire freelancer",
+          "id": "Sewa freelancer"
+        },
+        "consequences": {
+          "money": -500,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_001",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 1",
+      "id": "Tren Teknologi Baru 1"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_002",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 2",
+      "id": "Tren Teknologi Baru 2"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_003",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 3",
+      "id": "Tren Teknologi Baru 3"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_004",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 4",
+      "id": "Tren Teknologi Baru 4"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_005",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 5",
+      "id": "Tren Teknologi Baru 5"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_006",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 6",
+      "id": "Tren Teknologi Baru 6"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_007",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 7",
+      "id": "Tren Teknologi Baru 7"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_008",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 8",
+      "id": "Tren Teknologi Baru 8"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_009",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 9",
+      "id": "Tren Teknologi Baru 9"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_web3_0010",
+    "type": "unique",
+    "category": "Web3",
+    "rarity": "Rare",
+    "impactTier": "Major",
+    "title": {
+      "en": "New Tech Trend 10",
+      "id": "Tren Teknologi Baru 10"
+    },
+    "description": {
+      "en": "A new framework just dropped.",
+      "id": "Framework baru baru saja rilis."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Learn it",
+          "id": "Pelajari"
+        },
+        "consequences": {
+          "energy": -40,
+          "focus": 20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Ignore",
+          "id": "Abaikan"
+        },
+        "consequences": {
+          "focus": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_001",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 1",
+      "id": "Pitching Besar 1"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_002",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 2",
+      "id": "Pitching Besar 2"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_003",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 3",
+      "id": "Pitching Besar 3"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_004",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 4",
+      "id": "Pitching Besar 4"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_005",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 5",
+      "id": "Pitching Besar 5"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_006",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 6",
+      "id": "Pitching Besar 6"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_007",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 7",
+      "id": "Pitching Besar 7"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_008",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 8",
+      "id": "Pitching Besar 8"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_009",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 9",
+      "id": "Pitching Besar 9"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "evt_legend_0010",
+    "type": "unique",
+    "category": "Career",
+    "rarity": "Legendary",
+    "impactTier": "Life-changing",
+    "title": {
+      "en": "Major Pitch 10",
+      "id": "Pitching Besar 10"
+    },
+    "description": {
+      "en": "You are pitching to Evelyn Reed.",
+      "id": "Anda melakukan pitching ke Evelyn Reed."
+    },
+    "triggerRequirements": {
+      "requiredRelationships": [
+        {
+          "npcId": "npc_001",
+          "minTrust": 10
+        }
+      ]
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Pitch Vision",
+          "id": "Pitch Visi"
+        },
+        "consequences": {
+          "energy": -50,
+          "reputation": 100,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "respectChange": 15
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Pitch Data",
+          "id": "Pitch Data"
+        },
+        "consequences": {
+          "energy": -30,
+          "reputation": 50,
+          "relationshipChanges": [
+            {
+              "npcId": "npc_001",
+              "trustChange": 20
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

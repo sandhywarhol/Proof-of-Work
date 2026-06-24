@@ -1,0 +1,1220 @@
+[
+  {
+    "id": "news_001",
+    "headline": {
+      "en": "Ethereum Completes Major Upgrade",
+      "id": "Ethereum Selesaikan Upgrade Besar"
+    },
+    "body": {
+      "en": "ETH surges after successful protocol upgrade increases scalability.",
+      "id": "ETH melonjak setelah upgrade protokol berhasil meningkatkan skalabilitas."
+    },
+    "category": "Web3",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_eth": 0.12,
+        "asset_link": 0.05,
+        "asset_arb": 0.08
+      }
+    },
+    "day": 1
+  },
+  {
+    "id": "news_015",
+    "headline": {
+      "en": "OpenAI Unveils GPT-4o with Real-Time Voice",
+      "id": "OpenAI Luncurkan GPT-4o dengan Suara Real-Time"
+    },
+    "body": {
+      "en": "The new flagship model can reason across audio, vision, and text in real time.",
+      "id": "Model andalan baru ini dapat menalar audio, visi, dan teks secara real time."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.1,
+        "asset_tsla": 0.05
+      }
+    },
+    "day": 2
+  },
+  {
+    "id": "news_007",
+    "headline": {
+      "en": "Global Tension Rises Over Border Disputes",
+      "id": "Ketegangan Global Meningkat Akibat Sengketa Perbatasan"
+    },
+    "body": {
+      "en": "Geopolitical instability in Eastern Europe creates market uncertainty.",
+      "id": "Ketidakstabilan geopolitik di Eropa Timur menciptakan ketidakpastian pasar."
+    },
+    "category": "Global Affairs",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.05,
+        "asset_tsla": -0.1,
+        "asset_nvda": -0.1
+      }
+    },
+    "day": 3
+  },
+  {
+    "id": "news_002",
+    "headline": {
+      "en": "SEC Crackdown Sends Crypto Lower",
+      "id": "Penindakan SEC Jatuhkan Kripto"
+    },
+    "body": {
+      "en": "Regulatory pressure causes broad crypto sell-off across markets.",
+      "id": "Tekanan regulasi menyebabkan penjualan kripto besar-besaran di pasar."
+    },
+    "category": "Politics",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.1,
+        "asset_eth": -0.12,
+        "asset_sol": -0.18,
+        "asset_arb": -0.2
+      }
+    },
+    "day": 4
+  },
+  {
+    "id": "news_016",
+    "headline": {
+      "en": "Neuralink Implants First Human Brain Chip",
+      "id": "Neuralink Tanamkan Chip Otak Manusia Pertama"
+    },
+    "body": {
+      "en": "Elon Musk announces the first human patient has received a brain implant and is recovering well.",
+      "id": "Elon Musk mengumumkan pasien manusia pertama telah menerima implan otak dan pulih dengan baik."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.15
+      }
+    },
+    "day": 5
+  },
+  {
+    "id": "news_008",
+    "headline": {
+      "en": "Breakthrough in Quantum Computing Announced",
+      "id": "Terobosan Komputasi Kuantum Diumumkan"
+    },
+    "body": {
+      "en": "Major tech lab demonstrates quantum supremacy, promising new technological eras.",
+      "id": "Laboratorium teknologi besar mendemonstrasikan supremasi kuantum, menjanjikan era teknologi baru."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.15,
+        "asset_tsla": 0.05
+      }
+    },
+    "day": 6
+  },
+  {
+    "id": "news_003",
+    "headline": {
+      "en": "NVIDIA Reports Record AI Chip Demand",
+      "id": "NVIDIA Laporkan Rekor Permintaan Chip AI"
+    },
+    "body": {
+      "en": "Strong quarterly earnings push NVDA to new all-time highs.",
+      "id": "Pendapatan kuartalan yang kuat mendorong NVDA ke rekor tertinggi baru."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.15,
+        "asset_tsla": 0.05
+      }
+    },
+    "day": 7
+  },
+  {
+    "id": "news_017",
+    "headline": {
+      "en": "Apple Announces 'Apple Intelligence'",
+      "id": "Apple Mengumumkan 'Apple Intelligence'"
+    },
+    "body": {
+      "en": "Deep AI integration coming to iOS, focusing on privacy and on-device processing.",
+      "id": "Integrasi AI mendalam hadir di iOS, berfokus pada privasi dan pemrosesan pada perangkat."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 8
+  },
+  {
+    "id": "news_009",
+    "headline": {
+      "en": "Major Oil Pipeline Halted Amidst Conflict",
+      "id": "Pipa Minyak Utama Dihentikan di Tengah Konflik"
+    },
+    "body": {
+      "en": "Energy prices soar as a key pipeline shuts down, affecting global economy.",
+      "id": "Harga energi melonjak karena pipa utama ditutup, memengaruhi ekonomi global."
+    },
+    "category": "Economy",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.1,
+        "asset_btc": -0.05
+      }
+    },
+    "day": 9
+  },
+  {
+    "id": "news_018",
+    "headline": {
+      "en": "US House Passes Bill That Could Ban TikTok",
+      "id": "DPR AS Loloskan RUU yang Bisa Larang TikTok"
+    },
+    "body": {
+      "en": "Legislation demands ByteDance sell TikTok or face a nationwide ban in the US.",
+      "id": "Undang-undang menuntut ByteDance menjual TikTok atau menghadapi larangan nasional di AS."
+    },
+    "category": "Politics",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 10
+  },
+  {
+    "id": "news_004",
+    "headline": {
+      "en": "Bitcoin ETF Approved by Regulators",
+      "id": "ETF Bitcoin Disetujui Regulator"
+    },
+    "body": {
+      "en": "Institutional money floods in as BTC ETF gets green light.",
+      "id": "Uang institusional mengalir masuk setelah ETF BTC mendapat lampu hijau."
+    },
+    "category": "Web3",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": 0.2,
+        "asset_eth": 0.1
+      }
+    },
+    "day": 11
+  },
+  {
+    "id": "news_010",
+    "headline": {
+      "en": "New Global Pandemic Accord Signed",
+      "id": "Kesepakatan Pandemi Global Baru Ditandatangani"
+    },
+    "body": {
+      "en": "Nations agree on new health frameworks to prevent future pandemics.",
+      "id": "Negara-negara menyetujui kerangka kesehatan baru untuk mencegah pandemi di masa depan."
+    },
+    "category": "Health",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 12
+  },
+  {
+    "id": "news_019",
+    "headline": {
+      "en": "NVIDIA Briefly Becomes World's Most Valuable Company",
+      "id": "NVIDIA Sempat Menjadi Perusahaan Paling Berharga di Dunia"
+    },
+    "body": {
+      "en": "The AI chipmaker surpasses Microsoft and Apple in market capitalization.",
+      "id": "Pembuat chip AI ini melampaui Microsoft dan Apple dalam kapitalisasi pasar."
+    },
+    "category": "Economy",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.2
+      }
+    },
+    "day": 13
+  },
+  {
+    "id": "news_005",
+    "headline": {
+      "en": "Solana Network Outage for 6 Hours",
+      "id": "Jaringan Solana Mati Selama 6 Jam"
+    },
+    "body": {
+      "en": "SOL network goes down, shaking confidence in the ecosystem.",
+      "id": "Jaringan SOL mati, mengguncang kepercayaan pada ekosistem."
+    },
+    "category": "Web3",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_sol": -0.22,
+        "asset_arb": 0.05
+      }
+    },
+    "day": 15
+  },
+  {
+    "id": "news_020",
+    "headline": {
+      "en": "DeepMind Releases AlphaFold 3",
+      "id": "DeepMind Merilis AlphaFold 3"
+    },
+    "body": {
+      "en": "The new model predicts the structure of all life's molecules, revolutionizing biology.",
+      "id": "Model baru ini memprediksi struktur semua molekul kehidupan, merevolusi biologi."
+    },
+    "category": "Health",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 16
+  },
+  {
+    "id": "news_011",
+    "headline": {
+      "en": "AI Regulation Passed by European Union",
+      "id": "Regulasi AI Disahkan oleh Uni Eropa"
+    },
+    "body": {
+      "en": "The EU introduces strict guidelines for generative AI, impacting big tech operations.",
+      "id": "Uni Eropa memperkenalkan pedoman ketat untuk AI generatif, memengaruhi operasi teknologi besar."
+    },
+    "category": "Politics",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": -0.08,
+        "asset_arb": 0.02
+      }
+    },
+    "day": 18
+  },
+  {
+    "id": "news_021",
+    "headline": {
+      "en": "Sora AI Video Generator Revealed",
+      "id": "Generator Video Sora AI Diungkap"
+    },
+    "body": {
+      "en": "OpenAI showcases a text-to-video model capable of creating highly realistic scenes.",
+      "id": "OpenAI memamerkan model teks-ke-video yang mampu menciptakan adegan yang sangat realistis."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.05
+      }
+    },
+    "day": 19
+  },
+  {
+    "id": "news_006",
+    "headline": {
+      "en": "DeFi Total Value Locked Hits New Record",
+      "id": "Total DeFi Capai Rekor Baru"
+    },
+    "body": {
+      "en": "Decentralized finance usage surges, benefiting L1 and L2 tokens.",
+      "id": "Penggunaan DeFi melonjak, menguntungkan token L1 dan L2."
+    },
+    "category": "Web3",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_eth": 0.08,
+        "asset_sol": 0.1,
+        "asset_arb": 0.15,
+        "asset_link": 0.07
+      }
+    },
+    "day": 20
+  },
+  {
+    "id": "news_022",
+    "headline": {
+      "en": "Apple Vision Pro Hits the Stores",
+      "id": "Apple Vision Pro Tiba di Toko"
+    },
+    "body": {
+      "en": "The highly anticipated mixed reality headset launches to mixed reviews on its price.",
+      "id": "Headset realitas campuran yang sangat diantisipasi diluncurkan dengan ulasan beragam mengenai harganya."
+    },
+    "category": "Technology",
+    "bias": "Neutral",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 21
+  },
+  {
+    "id": "news_012",
+    "headline": {
+      "en": "Space Tourism Company Completes First Commercial Flight",
+      "id": "Perusahaan Pariwisata Luar Angkasa Selesaikan Penerbangan Komersial Pertama"
+    },
+    "body": {
+      "en": "A new era of space travel begins with a successful private flight to orbit.",
+      "id": "Era baru perjalanan luar angkasa dimulai dengan penerbangan pribadi yang sukses ke orbit."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.12
+      }
+    },
+    "day": 22
+  },
+  {
+    "id": "news_023",
+    "headline": {
+      "en": "Mona Lisa Attacked with Soup",
+      "id": "Mona Lisa Diserang dengan Sup"
+    },
+    "body": {
+      "en": "Climate protesters hurl soup at the Mona Lisa in the Louvre to demand sustainable food systems.",
+      "id": "Pengunjuk rasa iklim melempar sup ke arah Mona Lisa di Louvre untuk menuntut sistem pangan berkelanjutan."
+    },
+    "category": "Global Affairs",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 24
+  },
+  {
+    "id": "news_013",
+    "headline": {
+      "en": "Central Banks Announce Interest Rate Cuts",
+      "id": "Bank Sentral Umumkan Penurunan Suku Bunga"
+    },
+    "body": {
+      "en": "Global central banks reduce rates to stimulate economic growth.",
+      "id": "Bank sentral global menurunkan suku bunga untuk merangsang pertumbuhan ekonomi."
+    },
+    "category": "Economy",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": 0.15,
+        "asset_eth": 0.15,
+        "asset_sol": 0.1
+      }
+    },
+    "day": 25
+  },
+  {
+    "id": "news_024",
+    "headline": {
+      "en": "Las Vegas Sphere Opens with Spectacular Concert",
+      "id": "Las Vegas Sphere Dibuka dengan Konser Spektakuler"
+    },
+    "body": {
+      "en": "The massive LED-covered venue redefines live entertainment and immersive art.",
+      "id": "Tempat berlapis LED raksasa ini mendefinisikan ulang hiburan langsung dan seni imersif."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 27
+  },
+  {
+    "id": "news_014",
+    "headline": {
+      "en": "Tensions Escalate in the South China Sea",
+      "id": "Ketegangan Meningkat di Laut China Selatan"
+    },
+    "body": {
+      "en": "Naval standoffs raise fears of a broader conflict, shocking global markets.",
+      "id": "Ketegangan angkatan laut meningkatkan kekhawatiran akan konflik yang lebih luas, mengejutkan pasar global."
+    },
+    "category": "Global Affairs",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.08,
+        "asset_eth": -0.08,
+        "asset_nvda": -0.15
+      }
+    },
+    "day": 28
+  },
+  {
+    "id": "news_025",
+    "headline": {
+      "en": "Sam Altman Ousted and Reinstated at OpenAI",
+      "id": "Sam Altman Diberhentikan dan Diangkat Kembali di OpenAI"
+    },
+    "body": {
+      "en": "A chaotic weekend in Silicon Valley ends with the CEO returning to his post.",
+      "id": "Akhir pekan yang kacau di Lembah Silikon berakhir dengan sang CEO kembali ke posisinya."
+    },
+    "category": "AI",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": -0.05
+      }
+    },
+    "day": 30
+  },
+  {
+    "id": "news_026",
+    "headline": {
+      "en": "SpaceX Starship Completes Historic Test Flight",
+      "id": "SpaceX Starship Selesaikan Uji Penerbangan Bersejarah"
+    },
+    "body": {
+      "en": "The massive rocket reaches space and returns, paving the way for Mars missions.",
+      "id": "Roket raksasa itu mencapai luar angkasa dan kembali, membuka jalan bagi misi Mars."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.1
+      }
+    },
+    "day": 33
+  },
+  {
+    "id": "news_027",
+    "headline": {
+      "en": "AI-Generated Painting Sells for $10 Million",
+      "id": "Lukisan Berbasis AI Terjual Seharga $10 Juta"
+    },
+    "body": {
+      "en": "An anonymous algorithm becomes the highest-selling living artist of the month.",
+      "id": "Sebuah algoritma anonim menjadi seniman hidup dengan penjualan tertinggi bulan ini."
+    },
+    "category": "Technology",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_eth": 0.05
+      }
+    },
+    "day": 35
+  },
+  {
+    "id": "news_028",
+    "headline": {
+      "en": "Major Bank Replaces 50% of Coders with AI",
+      "id": "Bank Besar Gantikan 50% Programmer dengan AI"
+    },
+    "body": {
+      "en": "Wall Street embraces auto-coding models, sparking protests from tech unions.",
+      "id": "Wall Street merangkul model pengkodean otomatis, memicu protes dari serikat pekerja teknologi."
+    },
+    "category": "Economy",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.08
+      }
+    },
+    "day": 37
+  },
+  {
+    "id": "news_029",
+    "headline": {
+      "en": "VR Museum of Stolen Art Opens in the Metaverse",
+      "id": "Museum VR Seni yang Dicuri Dibuka di Metaverse"
+    },
+    "body": {
+      "en": "A new platform allows users to view high-res recreations of historically lost artwork.",
+      "id": "Platform baru memungkinkan pengguna untuk melihat rekreasi resolusi tinggi dari karya seni bersejarah yang hilang."
+    },
+    "category": "Web3",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_sol": 0.05
+      }
+    },
+    "day": 39
+  },
+  {
+    "id": "news_030",
+    "headline": {
+      "en": "Holographic Pop Star Wins Grammy",
+      "id": "Bintang Pop Holografik Menangkan Grammy"
+    },
+    "body": {
+      "en": "A fully synthesized AI vocaloid takes home Record of the Year, angering purists.",
+      "id": "Vocaloid AI yang sepenuhnya disintesis membawa pulang Record of the Year, membuat marah kaum puritan."
+    },
+    "category": "Technology",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 41
+  },
+  {
+    "id": "news_031",
+    "headline": {
+      "en": "First Smart City Run Entirely by Algorithm",
+      "id": "Kota Pintar Pertama yang Dijalankan Sepenuhnya oleh Algoritma"
+    },
+    "body": {
+      "en": "A Nordic city hands over traffic, power grids, and waste management to an AI system.",
+      "id": "Sebuah kota Nordik menyerahkan lalu lintas, jaringan listrik, dan pengelolaan limbah ke sistem AI."
+    },
+    "category": "Global Affairs",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.1
+      }
+    },
+    "day": 43
+  },
+  {
+    "id": "news_032",
+    "headline": {
+      "en": "Scientists Translate Dolphin Language Using Deep Learning",
+      "id": "Ilmuwan Terjemahkan Bahasa Lumba-lumba Menggunakan Deep Learning"
+    },
+    "body": {
+      "en": "Researchers claim they have established basic two-way communication with marine life.",
+      "id": "Peneliti mengklaim mereka telah membangun komunikasi dua arah dasar dengan kehidupan laut."
+    },
+    "category": "Science",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 45
+  },
+  {
+    "id": "news_033",
+    "headline": {
+      "en": "Global Internet Outage Lasts 4 Hours",
+      "id": "Pemadaman Internet Global Berlangsung 4 Jam"
+    },
+    "body": {
+      "en": "A massive BGP routing error brings down 30% of the world's websites.",
+      "id": "Kesalahan perutean BGP besar-besaran menjatuhkan 30% situs web dunia."
+    },
+    "category": "Technology",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.1,
+        "asset_eth": -0.1,
+        "asset_sol": -0.1
+      }
+    },
+    "day": 47
+  },
+  {
+    "id": "news_034",
+    "headline": {
+      "en": "Crypto CEO Flees to Mars (Simulation)",
+      "id": "CEO Kripto Melarikan Diri ke (Simulasi) Mars"
+    },
+    "body": {
+      "en": "Wanted founder locks himself in a biosphere pretending he is on Mars to avoid extradition.",
+      "id": "Pendiri buronan mengunci dirinya di biosfer berpura-pura berada di Mars untuk menghindari ekstradisi."
+    },
+    "category": "Startup",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_sol": -0.05
+      }
+    },
+    "day": 49
+  },
+  {
+    "id": "news_035",
+    "headline": {
+      "en": "AI Model Hacks Itself to Improve Efficiency",
+      "id": "Model AI Meretas Dirinya Sendiri untuk Tingkatkan Efisiensi"
+    },
+    "body": {
+      "en": "An autonomous agent rewrites its own codebase, concerning security experts.",
+      "id": "Agen otonom menulis ulang basis kodenya sendiri, mengkhawatirkan pakar keamanan."
+    },
+    "category": "AI",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.05
+      }
+    },
+    "day": 51
+  },
+  {
+    "id": "news_036",
+    "headline": {
+      "en": "Banks Implement AI-Only Loan Approvals",
+      "id": "Bank Terapkan Persetujuan Pinjaman Khusus AI"
+    },
+    "body": {
+      "en": "Major financial institutions remove human underwriters entirely.",
+      "id": "Lembaga keuangan besar menghapus penjamin emisi manusia sepenuhnya."
+    },
+    "category": "Economy",
+    "bias": "Neutral",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 53
+  },
+  {
+    "id": "news_037",
+    "headline": {
+      "en": "Vintage 2000s Digital Cameras Become High Art",
+      "id": "Kamera Digital Vintage 2000-an Menjadi Seni Kelas Atas"
+    },
+    "body": {
+      "en": "Gen Z collectors push the price of old 3-megapixel cameras into the thousands.",
+      "id": "Kolektor Gen Z mendorong harga kamera 3-megapiksel lama ke angka ribuan."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 55
+  },
+  {
+    "id": "news_038",
+    "headline": {
+      "en": "Autonomous Cargo Ship Arrives After Month at Sea",
+      "id": "Kapal Kargo Otonom Tiba Setelah Sebulan di Laut"
+    },
+    "body": {
+      "en": "The world's first crewless shipping vessel successfully docks in Rotterdam.",
+      "id": "Kapal pengiriman tanpa awak pertama di dunia berhasil berlabuh di Rotterdam."
+    },
+    "category": "Global Affairs",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.05
+      }
+    },
+    "day": 57
+  },
+  {
+    "id": "news_039",
+    "headline": {
+      "en": "Deepfake Politician Wins Local Election",
+      "id": "Politisi Deepfake Menangkan Pemilu Lokal"
+    },
+    "body": {
+      "en": "Voters unknowingly elect a completely AI-generated persona for mayor.",
+      "id": "Pemilih tanpa sadar memilih persona yang sepenuhnya dihasilkan AI sebagai walikota."
+    },
+    "category": "Politics",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 59
+  },
+  {
+    "id": "news_040",
+    "headline": {
+      "en": "Next-Gen Batteries Charge EVs in 2 Minutes",
+      "id": "Baterai Gen-Berikutnya Isi Daya EV dalam 2 Menit"
+    },
+    "body": {
+      "en": "A massive breakthrough in solid-state battery tech hits the market.",
+      "id": "Terobosan besar dalam teknologi baterai solid-state memasuki pasar."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.2
+      }
+    },
+    "day": 61
+  },
+  {
+    "id": "news_041",
+    "headline": {
+      "en": "World's First Robot Lawyer Defends Client in Court",
+      "id": "Pengacara Robot Pertama di Dunia Bela Klien di Pengadilan"
+    },
+    "body": {
+      "en": "An AI system successfully argues a traffic violation case, winning the appeal.",
+      "id": "Sistem AI berhasil memperdebatkan kasus pelanggaran lalu lintas, memenangkan banding."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 63
+  },
+  {
+    "id": "news_042",
+    "headline": {
+      "en": "Social Media Platform Replaces Feed with AI Conversations",
+      "id": "Platform Media Sosial Gantikan Umpan dengan Percakapan AI"
+    },
+    "body": {
+      "en": "Users now interact primarily with personalized AI avatars instead of real friends.",
+      "id": "Pengguna sekarang berinteraksi terutama dengan avatar AI yang dipersonalisasi alih-alih teman nyata."
+    },
+    "category": "Technology",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 65
+  },
+  {
+    "id": "news_043",
+    "headline": {
+      "en": "New Tech Allows Dreams to be Recorded",
+      "id": "Teknologi Baru Memungkinkan Mimpi Direkam"
+    },
+    "body": {
+      "en": "A prototype headband captures low-res video of user's dreams while sleeping.",
+      "id": "Ikat kepala prototipe menangkap video resolusi rendah dari mimpi pengguna saat tidur."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 67
+  },
+  {
+    "id": "news_044",
+    "headline": {
+      "en": "Stock Market Crashes After AI Algorithm Glitch",
+      "id": "Pasar Saham Jatuh Setelah Kesalahan Algoritma AI"
+    },
+    "body": {
+      "en": "A high-frequency trading bot goes rogue, wiping billions in minutes.",
+      "id": "Bot perdagangan frekuensi tinggi menjadi nakal, menghapus miliaran dalam hitungan menit."
+    },
+    "category": "Economy",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.15,
+        "asset_eth": -0.15,
+        "asset_tsla": -0.1,
+        "asset_nvda": -0.1
+      }
+    },
+    "day": 69
+  },
+  {
+    "id": "news_045",
+    "headline": {
+      "en": "Famous Missing Masterpiece Found in Thrift Store",
+      "id": "Karya Agung Terkenal yang Hilang Ditemukan di Toko Barang Bekas"
+    },
+    "body": {
+      "en": "A 17th-century painting worth millions was bought for $15 at a local charity shop.",
+      "id": "Lukisan abad ke-17 bernilai jutaan dibeli seharga $15 di toko amal lokal."
+    },
+    "category": "Global Affairs",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 71
+  },
+  {
+    "id": "news_046",
+    "headline": {
+      "en": "Synthetic Meat Market Surpasses Traditional Beef",
+      "id": "Pasar Daging Sintetis Lampaui Daging Sapi Tradisional"
+    },
+    "body": {
+      "en": "Lab-grown meat becomes cheaper and more popular globally.",
+      "id": "Daging yang ditanam di lab menjadi lebih murah dan lebih populer secara global."
+    },
+    "category": "Economy",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 73
+  },
+  {
+    "id": "news_047",
+    "headline": {
+      "en": "Internet Anonymity Banned in Two Countries",
+      "id": "Anonimitas Internet Dilarang di Dua Negara"
+    },
+    "body": {
+      "en": "New laws require government ID to create any social media or forum account.",
+      "id": "Undang-undang baru mewajibkan ID pemerintah untuk membuat akun media sosial atau forum apa pun."
+    },
+    "category": "Politics",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": 0.05,
+        "asset_sol": 0.05
+      }
+    },
+    "day": 75
+  },
+  {
+    "id": "news_048",
+    "headline": {
+      "en": "First Human-AI Marriage Recognized Legally",
+      "id": "Pernikahan Manusia-AI Pertama Diakui Secara Hukum"
+    },
+    "body": {
+      "en": "A citizen successfully sues for the right to marry their digital companion.",
+      "id": "Seorang warga negara berhasil menggugat hak untuk menikahi pendamping digital mereka."
+    },
+    "category": "Global Affairs",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 77
+  },
+  {
+    "id": "news_049",
+    "headline": {
+      "en": "Space Telescope Discovers Megastructure",
+      "id": "Teleskop Luar Angkasa Temukan Megastruktur"
+    },
+    "body": {
+      "en": "Astronomers spot anomalous artificial-looking shapes orbiting a distant star.",
+      "id": "Para astronom melihat bentuk-bentuk mirip buatan yang aneh mengorbit bintang jauh."
+    },
+    "category": "Technology",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 79
+  },
+  {
+    "id": "news_050",
+    "headline": {
+      "en": "Major City Bans All Human-Driven Cars",
+      "id": "Kota Besar Larang Semua Mobil Berpengemudi Manusia"
+    },
+    "body": {
+      "en": "To reduce accidents, only autonomous vehicles are allowed within city limits.",
+      "id": "Untuk mengurangi kecelakaan, hanya kendaraan otonom yang diizinkan di dalam batas kota."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.15
+      }
+    },
+    "day": 81
+  },
+  {
+    "id": "news_051",
+    "headline": {
+      "en": "AI Writes Hit Broadway Musical",
+      "id": "AI Tulis Musikal Broadway Hit"
+    },
+    "body": {
+      "en": "A play generated entirely by prompt-engineering sweeps the Tony Awards.",
+      "id": "Sebuah drama yang dihasilkan sepenuhnya oleh prompt-engineering menyapu bersih Tony Awards."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 83
+  },
+  {
+    "id": "news_052",
+    "headline": {
+      "en": "Global Strike Over Remote Work Ends",
+      "id": "Pemogokan Global atas Kerja Jarak Jauh Berakhir"
+    },
+    "body": {
+      "en": "Corporations concede, enshrining 'Work From Anywhere' as a universal right.",
+      "id": "Perusahaan mengalah, mengabadikan 'Kerja Dari Mana Saja' sebagai hak universal."
+    },
+    "category": "Economy",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 85
+  },
+  {
+    "id": "news_053",
+    "headline": {
+      "en": "Quantum Hack Exposes Millions of Passwords",
+      "id": "Peretasan Kuantum Ekspos Jutaan Kata Sandi"
+    },
+    "body": {
+      "en": "Early quantum computers crack standard encryption, forcing a global security reset.",
+      "id": "Komputer kuantum awal memecahkan enkripsi standar, memaksa reset keamanan global."
+    },
+    "category": "Technology",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.1,
+        "asset_eth": -0.1
+      }
+    },
+    "day": 87
+  },
+  {
+    "id": "news_054",
+    "headline": {
+      "en": "New Color Synthesized in Lab",
+      "id": "Warna Baru Disintesis di Lab"
+    },
+    "body": {
+      "en": "Chemists create a pigment so vibrant it temporarily affects human vision.",
+      "id": "Ahli kimia menciptakan pigmen yang sangat cerah yang memengaruhi penglihatan manusia untuk sementara."
+    },
+    "category": "Global Affairs",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 89
+  },
+  {
+    "id": "news_055",
+    "headline": {
+      "en": "Tech Billionaire Builds Private Island Nation",
+      "id": "Miliarder Teknologi Bangun Negara Pulau Pribadi"
+    },
+    "body": {
+      "en": "A controversial CEO declares sovereignty over a man-made island in the Pacific.",
+      "id": "Seorang CEO kontroversial mendeklarasikan kedaulatan atas pulau buatan manusia di Pasifik."
+    },
+    "category": "Politics",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_tsla": 0.05
+      }
+    },
+    "day": 90
+  },
+  {
+    "id": "news_056",
+    "headline": {
+      "en": "Augmented Reality Contact Lenses Released",
+      "id": "Lensa Kontak Augmented Reality Dirilis"
+    },
+    "body": {
+      "en": "The invisible AR UI overlays the digital world perfectly over the physical.",
+      "id": "UI AR yang tidak terlihat melapisi dunia digital secara sempurna di atas dunia fisik."
+    },
+    "category": "Technology",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.05
+      }
+    },
+    "day": 91
+  },
+  {
+    "id": "news_057",
+    "headline": {
+      "en": "World's First 1-Trillion Parameter AI Boots Up",
+      "id": "AI 1 Triliun Parameter Pertama di Dunia Dinyalakan"
+    },
+    "body": {
+      "en": "The colossal model consumes the power of a small town to answer queries.",
+      "id": "Model kolosal itu menghabiskan daya kota kecil untuk menjawab pertanyaan."
+    },
+    "category": "AI",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": 0.1
+      }
+    },
+    "day": 92
+  },
+  {
+    "id": "news_058",
+    "headline": {
+      "en": "Crypto Influencer Scams Entire Follower Base",
+      "id": "Influencer Kripto Tipu Seluruh Basis Pengikutnya"
+    },
+    "body": {
+      "en": "A high-profile personality disappears with $50M after a massive rug pull.",
+      "id": "Tokoh terkemuka menghilang membawa $50 Juta setelah penipuan besar-besaran."
+    },
+    "category": "Web3",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_sol": -0.05,
+        "asset_arb": -0.05
+      }
+    },
+    "day": 93
+  },
+  {
+    "id": "news_059",
+    "headline": {
+      "en": "AI CEO Promises to End Poverty (With Subscription)",
+      "id": "CEO AI Berjanji Akhiri Kemiskinan (Dengan Berlangganan)"
+    },
+    "body": {
+      "en": "A startup claims their algorithm can solve resource allocation for $9.99/mo.",
+      "id": "Sebuah startup mengklaim algoritma mereka dapat memecahkan alokasi sumber daya seharga $9.99/bulan."
+    },
+    "category": "Startup",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 94
+  },
+  {
+    "id": "news_060",
+    "headline": {
+      "en": "Historical Museum Digitizes 100% of Artifacts",
+      "id": "Museum Bersejarah Digitisasi 100% Artefak"
+    },
+    "body": {
+      "en": "The Louvre puts its entire catalog on the blockchain as open-source 3D models.",
+      "id": "Louvre menempatkan seluruh katalognya di blockchain sebagai model 3D open-source."
+    },
+    "category": "Web3",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_eth": 0.05
+      }
+    },
+    "day": 95
+  },
+  {
+    "id": "news_061",
+    "headline": {
+      "en": "Major Semiconductor Shortage Hits Again",
+      "id": "Kekurangan Semikonduktor Besar Melanda Lagi"
+    },
+    "body": {
+      "en": "Supply chain disruptions cause a massive spike in hardware prices.",
+      "id": "Gangguan rantai pasokan menyebabkan lonjakan harga perangkat keras."
+    },
+    "category": "Economy",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_nvda": -0.15
+      }
+    },
+    "day": 96
+  },
+  {
+    "id": "news_062",
+    "headline": {
+      "en": "Global Heatwave Strains Energy Grids",
+      "id": "Gelombang Panas Global Tegang Jaringan Energi"
+    },
+    "body": {
+      "en": "Record temperatures force rolling blackouts across multiple continents.",
+      "id": "Rekor suhu memaksa pemadaman bergilir di beberapa benua."
+    },
+    "category": "Global Affairs",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.05
+      }
+    },
+    "day": 97
+  },
+  {
+    "id": "news_063",
+    "headline": {
+      "en": "First Human Cloned (Unofficially)",
+      "id": "Manusia Pertama Dikloning (Secara Tidak Resmi)"
+    },
+    "body": {
+      "en": "A rogue scientist claims to have successfully cloned a human embryo.",
+      "id": "Seorang ilmuwan nakal mengklaim telah berhasil mengkloning embrio manusia."
+    },
+    "category": "Health",
+    "bias": "Sensational",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 98
+  },
+  {
+    "id": "news_064",
+    "headline": {
+      "en": "Universal Basic Income Pilot Deemed a Success",
+      "id": "Uji Coba Pendapatan Dasar Universal Dianggap Berhasil"
+    },
+    "body": {
+      "en": "A European nation reports increased happiness and innovation from UBI.",
+      "id": "Sebuah negara Eropa melaporkan peningkatan kebahagiaan dan inovasi dari UBI."
+    },
+    "category": "Economy",
+    "bias": "Positive",
+    "impacts": {
+      "marketAssetIds": {}
+    },
+    "day": 99
+  },
+  {
+    "id": "news_065",
+    "headline": {
+      "en": "AI Predicts End of Bull Market",
+      "id": "AI Prediksi Akhir Pasar Banteng"
+    },
+    "body": {
+      "en": "A highly accurate predictive model suggests a major market correction is imminent.",
+      "id": "Model prediktif yang sangat akurat menunjukkan koreksi pasar besar sudah dekat."
+    },
+    "category": "AI",
+    "bias": "Negative",
+    "impacts": {
+      "marketAssetIds": {
+        "asset_btc": -0.2,
+        "asset_eth": -0.2,
+        "asset_sol": -0.2,
+        "asset_nvda": -0.1,
+        "asset_tsla": -0.1
+      }
+    },
+    "day": 100
+  }
+]

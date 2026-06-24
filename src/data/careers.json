@@ -1,0 +1,218 @@
+[
+  {
+    "id": "job_student_01",
+    "title": {
+      "en": "University Student",
+      "id": "Mahasiswa"
+    },
+    "companyName": "Local University",
+    "category": "Corporate",
+    "employmentType": "Full-Time",
+    "dailyIncome": {
+      "amount": -50,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 40,
+    "description": {
+      "en": "Learning the basics. Costs money but builds foundation.",
+      "id": "Mempelajari dasar-dasar. Membutuhkan biaya tapi membangun pondasi."
+    }
+  },
+  {
+    "id": "job_barista_01",
+    "title": {
+      "en": "Cafe Barista",
+      "id": "Barista Kafe"
+    },
+    "companyName": "Starbrews",
+    "category": "Service",
+    "employmentType": "Part-Time",
+    "dailyIncome": {
+      "amount": 150,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 35,
+    "description": {
+      "en": "A physical job. Good for paying rent.",
+      "id": "Pekerjaan fisik. Bagus untuk bayar kosan."
+    }
+  },
+  {
+    "id": "job_designer_01",
+    "title": {
+      "en": "Freelance UI/UX",
+      "id": "Desainer UI/UX Lepas"
+    },
+    "companyName": "Self-Employed",
+    "category": "Creative",
+    "employmentType": "Freelance",
+    "dailyIncome": {
+      "amount": 300,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 20,
+    "requirements": {
+      "requiredSkills": [
+        "sk_design"
+      ]
+    },
+    "description": {
+      "en": "Designing interfaces for clients.",
+      "id": "Mendesain antarmuka untuk klien."
+    }
+  },
+  {
+    "id": "job_dev_01",
+    "title": {
+      "en": "Junior Frontend Developer",
+      "id": "Junior Frontend Dev"
+    },
+    "companyName": "TechCorp",
+    "category": "Technology",
+    "employmentType": "Full-Time",
+    "dailyIncome": {
+      "amount": 800,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 50,
+    "requirements": {
+      "requiredSkills": [
+        "sk_programming"
+      ]
+    },
+    "promotionToJobId": "job_dev_02",
+    "description": {
+      "en": "Fixing bugs and building UI.",
+      "id": "Memperbaiki bug dan merakit UI."
+    }
+  },
+  {
+    "id": "job_dev_02",
+    "title": {
+      "en": "Senior Fullstack Developer",
+      "id": "Senior Fullstack Dev"
+    },
+    "companyName": "TechCorp",
+    "category": "Technology",
+    "employmentType": "Full-Time",
+    "dailyIncome": {
+      "amount": 2000,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 60,
+    "requirements": {
+      "minReputation": 100,
+      "requiredSkills": [
+        "sk_programming"
+      ]
+    },
+    "description": {
+      "en": "Leading the architecture.",
+      "id": "Memimpin arsitektur sistem."
+    }
+  },
+  {
+    "id": "job_web3_mod_01",
+    "title": {
+      "en": "Discord Moderator",
+      "id": "Moderator Discord"
+    },
+    "companyName": "Degen DAO",
+    "category": "Web3",
+    "employmentType": "Part-Time",
+    "dailyIncome": {
+      "amount": 200,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 25,
+    "description": {
+      "en": "Banning bots and saying GM.",
+      "id": "Memblokir bot dan mengetik GM."
+    }
+  },
+  {
+    "id": "job_web3_cm_01",
+    "title": {
+      "en": "Community Manager",
+      "id": "Manajer Komunitas"
+    },
+    "companyName": "BlueChip NFT",
+    "category": "Web3",
+    "employmentType": "Full-Time",
+    "dailyIncome": {
+      "amount": 1000,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 45,
+    "requirements": {
+      "minReputation": 20
+    },
+    "description": {
+      "en": "Hosting AMAs and building hype.",
+      "id": "Memandu AMA dan membangun hype."
+    }
+  },
+  {
+    "id": "job_web3_dev_01",
+    "title": {
+      "en": "Smart Contract Auditor",
+      "id": "Auditor Smart Contract"
+    },
+    "companyName": "SecureChain",
+    "category": "Web3",
+    "employmentType": "Freelance",
+    "dailyIncome": {
+      "amount": 3000,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 70,
+    "requirements": {
+      "requiredSkills": [
+        "sk_programming"
+      ],
+      "minReputation": 50
+    },
+    "description": {
+      "en": "Finding critical vulnerabilities in DeFi.",
+      "id": "Mencari kerentanan kritis di DeFi."
+    }
+  },
+  {
+    "id": "job_web3_researcher_01",
+    "title": {
+      "en": "Crypto Researcher",
+      "id": "Peneliti Kripto"
+    },
+    "companyName": "Alpha Ventures",
+    "category": "Web3",
+    "employmentType": "Full-Time",
+    "dailyIncome": {
+      "amount": 1500,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 50,
+    "description": {
+      "en": "Writing deep dive reports on protocols.",
+      "id": "Menulis laporan mendalam tentang protokol."
+    }
+  },
+  {
+    "id": "job_web3_airdrop_01",
+    "title": {
+      "en": "Airdrop Farmer",
+      "id": "Pemburu Airdrop"
+    },
+    "companyName": "Self-Employed",
+    "category": "Web3",
+    "employmentType": "Freelance",
+    "dailyIncome": {
+      "amount": 500,
+      "currency": "USD"
+    },
+    "dailyEnergyCost": 30,
+    "description": {
+      "en": "Grinding testnets and clicking buttons.",
+      "id": "Grinding testnet dan mengklik tombol."
+    }
+  }
+]

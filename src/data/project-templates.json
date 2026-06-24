@@ -1,0 +1,100 @@
+[
+  {
+    "id": "tpl_saas_ai",
+    "name": {
+      "en": "AI Productivity Tool",
+      "id": "Alat Produktivitas AI"
+    },
+    "category": "Startup",
+    "description": {
+      "en": "A B2B SaaS platform using AI to automate workflows.",
+      "id": "Platform SaaS B2B yang menggunakan AI untuk mengotomatisasi alur kerja."
+    },
+    "baseDifficulty": 7,
+    "baseMarketDemand": 85
+  },
+  {
+    "id": "tpl_web3_wallet",
+    "name": {
+      "en": "Web3 Smart Wallet",
+      "id": "Web3 Smart Wallet"
+    },
+    "category": "Startup",
+    "description": {
+      "en": "A non-custodial wallet with account abstraction.",
+      "id": "Wallet non-kustodian dengan account abstraction."
+    },
+    "baseDifficulty": 9,
+    "baseMarketDemand": 60
+  },
+  {
+    "id": "tpl_creator_youtube",
+    "name": {
+      "en": "Tech YouTube Channel",
+      "id": "Channel YouTube Tech"
+    },
+    "category": "Creator",
+    "description": {
+      "en": "A channel focused on reviewing code and gadgets.",
+      "id": "Channel yang fokus pada review kode dan gadget."
+    },
+    "baseDifficulty": 4,
+    "baseMarketDemand": 50
+  },
+  {
+    "id": "tpl_creator_newsletter",
+    "name": {
+      "en": "Daily Crypto Newsletter",
+      "id": "Newsletter Kripto Harian"
+    },
+    "category": "Media",
+    "description": {
+      "en": "Curated news for web3 and crypto enthusiasts.",
+      "id": "Berita pilihan untuk penggemar web3 dan kripto."
+    },
+    "baseDifficulty": 3,
+    "baseMarketDemand": 40
+  },
+  {
+    "id": "tpl_community_discord",
+    "name": {
+      "en": "Developer Discord Server",
+      "id": "Server Discord Developer"
+    },
+    "category": "Community",
+    "description": {
+      "en": "A place for builders to hang out and network.",
+      "id": "Tempat bagi para builder untuk berkumpul dan berjejaring."
+    },
+    "baseDifficulty": 2,
+    "baseMarketDemand": 30
+  },
+  {
+    "id": "tpl_opensource_library",
+    "name": {
+      "en": "UI Component Library",
+      "id": "Library Komponen UI"
+    },
+    "category": "Open Source",
+    "description": {
+      "en": "An open-source React component library.",
+      "id": "Library komponen React open-source."
+    },
+    "baseDifficulty": 5,
+    "baseMarketDemand": 65
+  },
+  {
+    "id": "tpl_startup_marketplace",
+    "name": {
+      "en": "Freelance Marketplace",
+      "id": "Marketplace Freelance"
+    },
+    "category": "Startup",
+    "description": {
+      "en": "A platform connecting gig workers with clients.",
+      "id": "Platform yang menghubungkan pekerja lepas dengan klien."
+    },
+    "baseDifficulty": 8,
+    "baseMarketDemand": 75
+  }
+]

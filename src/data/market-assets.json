@@ -1,0 +1,142 @@
+[
+  {
+    "id": "asset_btc",
+    "ticker": "BTC",
+    "name": "Bitcoin",
+    "category": "Crypto",
+    "basePrice": 67000,
+    "volatility": 0.05,
+    "seasonSensitivity": 1.0,
+    "color": "#f59e0b"
+  },
+  {
+    "id": "asset_eth",
+    "ticker": "ETH",
+    "name": "Ethereum",
+    "category": "Crypto",
+    "basePrice": 3500,
+    "volatility": 0.07,
+    "seasonSensitivity": 1.1,
+    "color": "#6366f1"
+  },
+  {
+    "id": "asset_sol",
+    "ticker": "SOL",
+    "name": "Solana",
+    "category": "Crypto",
+    "basePrice": 170,
+    "volatility": 0.10,
+    "seasonSensitivity": 1.4,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "asset_bnb",
+    "ticker": "BNB",
+    "name": "Binance Coin",
+    "category": "Crypto",
+    "basePrice": 600,
+    "volatility": 0.06,
+    "seasonSensitivity": 1.0,
+    "color": "#facc15"
+  },
+  {
+    "id": "asset_xrp",
+    "ticker": "XRP",
+    "name": "XRP",
+    "category": "Crypto",
+    "basePrice": 0.50,
+    "volatility": 0.08,
+    "seasonSensitivity": 0.9,
+    "color": "#000000"
+  },
+  {
+    "id": "asset_doge",
+    "ticker": "DOGE",
+    "name": "Dogecoin",
+    "category": "Crypto",
+    "basePrice": 0.16,
+    "volatility": 0.15,
+    "seasonSensitivity": 1.8,
+    "color": "#eab308"
+  },
+  {
+    "id": "asset_link",
+    "ticker": "LINK",
+    "name": "Chainlink",
+    "category": "Crypto",
+    "basePrice": 18,
+    "volatility": 0.09,
+    "seasonSensitivity": 1.2,
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "asset_arb",
+    "ticker": "ARB",
+    "name": "Arbitrum",
+    "category": "Crypto",
+    "basePrice": 1.2,
+    "volatility": 0.12,
+    "seasonSensitivity": 1.5,
+    "color": "#22d3ee"
+  },
+  {
+    "id": "asset_aapl",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "category": "Stock",
+    "basePrice": 185,
+    "volatility": 0.02,
+    "seasonSensitivity": 0.4,
+    "color": "#d4d4d8"
+  },
+  {
+    "id": "asset_msft",
+    "ticker": "MSFT",
+    "name": "Microsoft Corp.",
+    "category": "Stock",
+    "basePrice": 420,
+    "volatility": 0.02,
+    "seasonSensitivity": 0.4,
+    "color": "#3b82f6"
+  },
+  {
+    "id": "asset_nvda",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corp.",
+    "category": "Stock",
+    "basePrice": 900,
+    "volatility": 0.05,
+    "seasonSensitivity": 0.8,
+    "color": "#84cc16"
+  },
+  {
+    "id": "asset_tsla",
+    "ticker": "TSLA",
+    "name": "Tesla Inc.",
+    "category": "Stock",
+    "basePrice": 250,
+    "volatility": 0.04,
+    "seasonSensitivity": 0.6,
+    "color": "#ef4444"
+  },
+  {
+    "id": "asset_meta",
+    "ticker": "META",
+    "name": "Meta Platforms",
+    "category": "Stock",
+    "basePrice": 480,
+    "volatility": 0.03,
+    "seasonSensitivity": 0.5,
+    "color": "#3b82f6"
+  },
+  {
+    "id": "asset_amzn",
+    "ticker": "AMZN",
+    "name": "Amazon.com Inc.",
+    "category": "Stock",
+    "basePrice": 180,
+    "volatility": 0.03,
+    "seasonSensitivity": 0.4,
+    "color": "#f97316"
+  }
+]

@@ -1,0 +1,554 @@
+[
+  {
+    "id": "sk_discipline",
+    "category": "Core",
+    "name": { "en": "Discipline", "id": "Disiplin" },
+    "description": { "en": "Consistency and self-control under pressure.", "id": "Konsistensi dan kontrol diri di bawah tekanan." }
+  },
+  {
+    "id": "sk_health",
+    "category": "Core",
+    "name": { "en": "Health & Fitness", "id": "Kesehatan & Kebugaran" },
+    "description": { "en": "Physical wellbeing and stamina.", "id": "Kesejahteraan fisik dan stamina." }
+  },
+  {
+    "id": "sk_communication",
+    "category": "Core",
+    "name": { "en": "Communication", "id": "Komunikasi" },
+    "description": { "en": "Ability to convey ideas effectively.", "id": "Kemampuan menyampaikan ide secara efektif." }
+  },
+  {
+    "id": "sk_learning",
+    "category": "Core",
+    "name": { "en": "Learning Ability", "id": "Kemampuan Belajar" },
+    "description": { "en": "How fast you grasp new concepts.", "id": "Seberapa cepat Anda memahami konsep baru." }
+  },
+  {
+    "id": "sk_time_management",
+    "category": "Core",
+    "name": { "en": "Time Management", "id": "Manajemen Waktu" },
+    "description": { "en": "Efficiency in handling daily tasks.", "id": "Efisiensi dalam menangani tugas sehari-hari." }
+  },
+  {
+    "id": "sk_adaptability",
+    "category": "Core",
+    "name": { "en": "Adaptability", "id": "Adaptabilitas" },
+    "description": { "en": "Thriving in changing environments.", "id": "Berkembang di lingkungan yang berubah." }
+  },
+  {
+    "id": "sk_emotional_intelligence",
+    "category": "Core",
+    "name": { "en": "Emotional Intelligence", "id": "Kecerdasan Emosional" },
+    "description": { "en": "Understanding and managing emotions.", "id": "Memahami dan mengelola emosi." }
+  },
+  {
+    "id": "sk_productivity",
+    "category": "Core",
+    "name": { "en": "Productivity", "id": "Produktivitas" },
+    "description": { "en": "Getting the most out of every hour.", "id": "Memaksimalkan setiap jam yang dimiliki." }
+  },
+  {
+    "id": "sk_focus",
+    "category": "Core",
+    "name": { "en": "Focus", "id": "Fokus" },
+    "description": { "en": "Deep concentration on what matters.", "id": "Konsentrasi mendalam pada hal yang penting." }
+  },
+  {
+    "id": "sk_stress_management",
+    "category": "Core",
+    "name": { "en": "Stress Management", "id": "Manajemen Stres" },
+    "description": { "en": "Staying calm under pressure.", "id": "Tetap tenang di bawah tekanan." }
+  },
+  {
+    "id": "sk_habit_building",
+    "category": "Core",
+    "name": { "en": "Habit Building", "id": "Membangun Kebiasaan" },
+    "description": { "en": "Turning intentions into lasting routines.", "id": "Mengubah niat menjadi rutinitas yang bertahan." }
+  },
+  {
+    "id": "sk_work_life_balance",
+    "category": "Core",
+    "name": { "en": "Work-Life Balance", "id": "Keseimbangan Kerja-Hidup" },
+    "description": { "en": "Sustaining energy across all life areas.", "id": "Menjaga energi di semua area kehidupan." }
+  },
+  {
+    "id": "sk_programming",
+    "category": "Career",
+    "name": { "en": "Programming", "id": "Pemrograman" },
+    "description": { "en": "Writing code and building software.", "id": "Menulis kode dan membangun perangkat lunak." }
+  },
+  {
+    "id": "sk_frontend_dev",
+    "category": "Career",
+    "name": { "en": "Frontend Development", "id": "Pengembangan Frontend" },
+    "description": { "en": "Building interfaces users interact with.", "id": "Membangun antarmuka yang digunakan pengguna." }
+  },
+  {
+    "id": "sk_backend_dev",
+    "category": "Career",
+    "name": { "en": "Backend Development", "id": "Pengembangan Backend" },
+    "description": { "en": "Building the logic and APIs behind the scenes.", "id": "Membangun logika dan API di balik layar." }
+  },
+  {
+    "id": "sk_fullstack_dev",
+    "category": "Career",
+    "name": { "en": "Fullstack Development", "id": "Pengembangan Fullstack" },
+    "description": { "en": "Mastering both frontend and backend.", "id": "Menguasai frontend dan backend sekaligus." }
+  },
+  {
+    "id": "sk_design",
+    "category": "Career",
+    "name": { "en": "Design", "id": "Desain" },
+    "description": { "en": "Creating visual aesthetics.", "id": "Menciptakan estetika visual." }
+  },
+  {
+    "id": "sk_graphic_design",
+    "category": "Career",
+    "name": { "en": "Graphic Design", "id": "Desain Grafis" },
+    "description": { "en": "Visual communication through typography and images.", "id": "Komunikasi visual melalui tipografi dan gambar." }
+  },
+  {
+    "id": "sk_ui_design",
+    "category": "Career",
+    "name": { "en": "UI Design", "id": "Desain UI" },
+    "description": { "en": "Designing intuitive user interfaces.", "id": "Merancang antarmuka pengguna yang intuitif." }
+  },
+  {
+    "id": "sk_brand_design",
+    "category": "Career",
+    "name": { "en": "Brand Design", "id": "Desain Brand" },
+    "description": { "en": "Crafting a recognizable visual identity.", "id": "Menciptakan identitas visual yang dikenali." }
+  },
+  {
+    "id": "sk_photography",
+    "category": "Career",
+    "name": { "en": "Photography", "id": "Fotografi" },
+    "description": { "en": "Capturing moments through a lens.", "id": "Mengabadikan momen melalui lensa." }
+  },
+  {
+    "id": "sk_food_photography",
+    "category": "Career",
+    "name": { "en": "Food Photography", "id": "Fotografi Makanan" },
+    "description": { "en": "Making food look irresistible on camera.", "id": "Membuat makanan terlihat menggugah selera di kamera." }
+  },
+  {
+    "id": "sk_portrait_photography",
+    "category": "Career",
+    "name": { "en": "Portrait Photography", "id": "Fotografi Potret" },
+    "description": { "en": "Capturing personality and emotion in portraits.", "id": "Mengabadikan kepribadian dan emosi dalam potret." }
+  },
+  {
+    "id": "sk_product_photography",
+    "category": "Career",
+    "name": { "en": "Product Photography", "id": "Fotografi Produk" },
+    "description": { "en": "Showcasing products at their best.", "id": "Menampilkan produk dengan tampilan terbaik." }
+  },
+  {
+    "id": "sk_video_production",
+    "category": "Career",
+    "name": { "en": "Video Production", "id": "Produksi Video" },
+    "description": { "en": "Shooting and directing video content.", "id": "Merekam dan mengarahkan konten video." }
+  },
+  {
+    "id": "sk_video_editing",
+    "category": "Career",
+    "name": { "en": "Video Editing", "id": "Pengeditan Video" },
+    "description": { "en": "Turning raw footage into polished stories.", "id": "Mengubah rekaman mentah menjadi cerita yang menarik." }
+  },
+  {
+    "id": "sk_content_creation",
+    "category": "Career",
+    "name": { "en": "Content Creation", "id": "Pembuatan Konten" },
+    "description": { "en": "Producing engaging digital content.", "id": "Memproduksi konten digital yang menarik." }
+  },
+  {
+    "id": "sk_copywriting",
+    "category": "Career",
+    "name": { "en": "Copywriting", "id": "Copywriting" },
+    "description": { "en": "Writing that drives action.", "id": "Tulisan yang mendorong tindakan." }
+  },
+  {
+    "id": "sk_storytelling",
+    "category": "Career",
+    "name": { "en": "Storytelling", "id": "Bercerita" },
+    "description": { "en": "Crafting narratives that move people.", "id": "Menciptakan narasi yang menggerakkan orang." }
+  },
+  {
+    "id": "sk_marketing",
+    "category": "Career",
+    "name": { "en": "Marketing", "id": "Pemasaran" },
+    "description": { "en": "Selling products and acquiring users.", "id": "Menjual produk dan mendapatkan pengguna." }
+  },
+  {
+    "id": "sk_growth_marketing",
+    "category": "Career",
+    "name": { "en": "Growth Marketing", "id": "Growth Marketing" },
+    "description": { "en": "Scaling user acquisition with data-driven experiments.", "id": "Meningkatkan akuisisi pengguna dengan eksperimen berbasis data." }
+  },
+  {
+    "id": "sk_social_media",
+    "category": "Career",
+    "name": { "en": "Social Media Management", "id": "Manajemen Media Sosial" },
+    "description": { "en": "Growing audiences across social platforms.", "id": "Menumbuhkan audiens di berbagai platform sosial." }
+  },
+  {
+    "id": "sk_product_management",
+    "category": "Career",
+    "name": { "en": "Product Management", "id": "Manajemen Produk" },
+    "description": { "en": "Guiding a product from idea to launch.", "id": "Memandu produk dari ide ke peluncuran." }
+  },
+  {
+    "id": "sk_data_analysis",
+    "category": "Career",
+    "name": { "en": "Data Analysis", "id": "Analisis Data" },
+    "description": { "en": "Extracting insights from data.", "id": "Mengekstrak wawasan dari data." }
+  },
+  {
+    "id": "sk_automation",
+    "category": "Career",
+    "name": { "en": "Automation", "id": "Otomasi" },
+    "description": { "en": "Removing repetitive tasks through code.", "id": "Menghilangkan tugas berulang melalui kode." }
+  },
+  {
+    "id": "sk_cybersecurity",
+    "category": "Career",
+    "name": { "en": "Cybersecurity", "id": "Keamanan Siber" },
+    "description": { "en": "Protecting systems from attacks.", "id": "Melindungi sistem dari serangan." }
+  },
+  {
+    "id": "sk_sales",
+    "category": "Career",
+    "name": { "en": "Sales", "id": "Penjualan" },
+    "description": { "en": "Converting interest into revenue.", "id": "Mengubah ketertarikan menjadi pendapatan." }
+  },
+  {
+    "id": "sk_accounting",
+    "category": "Career",
+    "name": { "en": "Accounting", "id": "Akuntansi" },
+    "description": { "en": "Tracking money in and out.", "id": "Melacak uang masuk dan keluar." }
+  },
+  {
+    "id": "sk_operations",
+    "category": "Career",
+    "name": { "en": "Operations", "id": "Operasional" },
+    "description": { "en": "Keeping systems and processes running smoothly.", "id": "Menjaga sistem dan proses berjalan lancar." }
+  },
+  {
+    "id": "sk_leadership",
+    "category": "Business",
+    "name": { "en": "Leadership", "id": "Kepemimpinan" },
+    "description": { "en": "Guiding teams to success.", "id": "Membimbing tim menuju kesuksesan." }
+  },
+  {
+    "id": "sk_team_management",
+    "category": "Business",
+    "name": { "en": "Team Management", "id": "Manajemen Tim" },
+    "description": { "en": "Coordinating people to achieve shared goals.", "id": "Mengkoordinasikan orang untuk mencapai tujuan bersama." }
+  },
+  {
+    "id": "sk_fundraising",
+    "category": "Business",
+    "name": { "en": "Fundraising", "id": "Penggalangan Dana" },
+    "description": { "en": "Convincing investors to give you money.", "id": "Meyakinkan investor untuk memberi uang." }
+  },
+  {
+    "id": "sk_entrepreneurship",
+    "category": "Business",
+    "name": { "en": "Entrepreneurship", "id": "Kewirausahaan" },
+    "description": { "en": "Building ventures from scratch.", "id": "Membangun usaha dari nol." }
+  },
+  {
+    "id": "sk_negotiation",
+    "category": "Business",
+    "name": { "en": "Negotiation", "id": "Negosiasi" },
+    "description": { "en": "Reaching agreements that work for everyone.", "id": "Mencapai kesepakatan yang menguntungkan semua pihak." }
+  },
+  {
+    "id": "sk_networking",
+    "category": "Business",
+    "name": { "en": "Networking", "id": "Jaringan" },
+    "description": { "en": "Building valuable professional connections.", "id": "Membangun koneksi profesional yang berharga." }
+  },
+  {
+    "id": "sk_business_strategy",
+    "category": "Business",
+    "name": { "en": "Business Strategy", "id": "Strategi Bisnis" },
+    "description": { "en": "Long-term planning to beat competition.", "id": "Perencanaan jangka panjang untuk mengalahkan kompetitor." }
+  },
+  {
+    "id": "sk_market_research",
+    "category": "Business",
+    "name": { "en": "Market Research", "id": "Riset Pasar" },
+    "description": { "en": "Understanding what customers want.", "id": "Memahami apa yang diinginkan pelanggan." }
+  },
+  {
+    "id": "sk_conflict_resolution",
+    "category": "Business",
+    "name": { "en": "Conflict Resolution", "id": "Resolusi Konflik" },
+    "description": { "en": "Turning disagreements into alignment.", "id": "Mengubah perselisihan menjadi keselarasan." }
+  },
+  {
+    "id": "sk_partnership_building",
+    "category": "Business",
+    "name": { "en": "Partnership Building", "id": "Membangun Kemitraan" },
+    "description": { "en": "Creating strategic alliances.", "id": "Menciptakan aliansi strategis." }
+  },
+  {
+    "id": "sk_decision_making",
+    "category": "Business",
+    "name": { "en": "Decision Making", "id": "Pengambilan Keputusan" },
+    "description": { "en": "Choosing the right path under uncertainty.", "id": "Memilih jalur yang tepat dalam ketidakpastian." }
+  },
+  {
+    "id": "sk_web3_fundamentals",
+    "category": "Web3",
+    "name": { "en": "Web3 Fundamentals", "id": "Dasar Web3" },
+    "description": { "en": "Understanding blockchain technology.", "id": "Memahami teknologi blockchain." }
+  },
+  {
+    "id": "sk_smart_contracts",
+    "category": "Web3",
+    "name": { "en": "Smart Contracts", "id": "Smart Contract" },
+    "description": { "en": "Writing self-executing blockchain code.", "id": "Menulis kode blockchain yang berjalan sendiri." }
+  },
+  {
+    "id": "sk_solana_dev",
+    "category": "Web3",
+    "name": { "en": "Solana Development", "id": "Pengembangan Solana" },
+    "description": { "en": "Building on the Solana blockchain.", "id": "Membangun di atas blockchain Solana." }
+  },
+  {
+    "id": "sk_ethereum_dev",
+    "category": "Web3",
+    "name": { "en": "Ethereum Development", "id": "Pengembangan Ethereum" },
+    "description": { "en": "Building on Ethereum and EVM chains.", "id": "Membangun di atas Ethereum dan rantai EVM." }
+  },
+  {
+    "id": "sk_tokenomics",
+    "category": "Web3",
+    "name": { "en": "Tokenomics", "id": "Tokenomics" },
+    "description": { "en": "Designing token economic models.", "id": "Merancang model ekonomi token." }
+  },
+  {
+    "id": "sk_defi",
+    "category": "Web3",
+    "name": { "en": "DeFi", "id": "DeFi" },
+    "description": { "en": "Mastering decentralized finance protocols.", "id": "Menguasai protokol keuangan terdesentralisasi." }
+  },
+  {
+    "id": "sk_nft_strategy",
+    "category": "Web3",
+    "name": { "en": "NFT Strategy", "id": "Strategi NFT" },
+    "description": { "en": "Creating and launching NFT projects.", "id": "Membuat dan meluncurkan proyek NFT." }
+  },
+  {
+    "id": "sk_dao_governance",
+    "category": "Web3",
+    "name": { "en": "DAO Governance", "id": "Tata Kelola DAO" },
+    "description": { "en": "Running decentralized organizations.", "id": "Menjalankan organisasi terdesentralisasi." }
+  },
+  {
+    "id": "sk_protocol_design",
+    "category": "Web3",
+    "name": { "en": "Protocol Design", "id": "Desain Protokol" },
+    "description": { "en": "Architecting decentralized protocols.", "id": "Merancang arsitektur protokol terdesentralisasi." }
+  },
+  {
+    "id": "sk_ecosystem_building",
+    "category": "Web3",
+    "name": { "en": "Ecosystem Building", "id": "Membangun Ekosistem" },
+    "description": { "en": "Growing a network of builders and users.", "id": "Menumbuhkan jaringan pembangun dan pengguna." }
+  },
+  {
+    "id": "sk_web3_marketing",
+    "category": "Web3",
+    "name": { "en": "Web3 Marketing", "id": "Marketing Web3" },
+    "description": { "en": "Community-first growth in decentralized spaces.", "id": "Pertumbuhan berbasis komunitas di ruang terdesentralisasi." }
+  },
+  {
+    "id": "sk_community_building",
+    "category": "Web3",
+    "name": { "en": "Community Building", "id": "Membangun Komunitas" },
+    "description": { "en": "Growing and managing an online community.", "id": "Menumbuhkan dan mengelola komunitas." }
+  },
+  {
+    "id": "sk_community_management",
+    "category": "Web3",
+    "name": { "en": "Community Management", "id": "Manajemen Komunitas" },
+    "description": { "en": "Day-to-day operations of an active community.", "id": "Operasional harian komunitas yang aktif." }
+  },
+  {
+    "id": "sk_prompt_engineering",
+    "category": "AI",
+    "name": { "en": "Prompt Engineering", "id": "Prompt Engineering" },
+    "description": { "en": "Talking to AI models effectively.", "id": "Berbicara dengan model AI secara efektif." }
+  },
+  {
+    "id": "sk_ai_development",
+    "category": "AI",
+    "name": { "en": "AI Development", "id": "Pengembangan AI" },
+    "description": { "en": "Building AI-powered applications.", "id": "Membangun aplikasi berbasis AI." }
+  },
+  {
+    "id": "sk_investing",
+    "category": "Financial",
+    "name": { "en": "Investing", "id": "Investasi" },
+    "description": { "en": "Making your money work for you.", "id": "Membuat uang bekerja untuk Anda." }
+  },
+  {
+    "id": "sk_budgeting",
+    "category": "Financial",
+    "name": { "en": "Budgeting", "id": "Penganggaran" },
+    "description": { "en": "Controlling spending to grow wealth.", "id": "Mengendalikan pengeluaran untuk menumbuhkan kekayaan." }
+  },
+  {
+    "id": "sk_risk_management",
+    "category": "Financial",
+    "name": { "en": "Risk Management", "id": "Manajemen Risiko" },
+    "description": { "en": "Identifying and mitigating downside.", "id": "Mengidentifikasi dan memitigasi risiko." }
+  },
+  {
+    "id": "sk_asset_allocation",
+    "category": "Financial",
+    "name": { "en": "Asset Allocation", "id": "Alokasi Aset" },
+    "description": { "en": "Distributing capital across asset classes.", "id": "Mendistribusikan modal ke berbagai kelas aset." }
+  },
+  {
+    "id": "sk_grant_writing",
+    "category": "Financial",
+    "name": { "en": "Grant Writing", "id": "Penulisan Proposal" },
+    "description": { "en": "Securing grants and non-dilutive funding.", "id": "Mendapatkan dana hibah tanpa dilusi." }
+  },
+  {
+    "id": "sk_investor_relations",
+    "category": "Financial",
+    "name": { "en": "Investor Relations", "id": "Hubungan Investor" },
+    "description": { "en": "Managing relationships with investors.", "id": "Mengelola hubungan dengan para investor." }
+  },
+  {
+    "id": "sk_wealth_management",
+    "category": "Financial",
+    "name": { "en": "Wealth Management", "id": "Manajemen Kekayaan" },
+    "description": { "en": "Long-term strategies to grow and preserve wealth.", "id": "Strategi jangka panjang untuk menumbuhkan dan menjaga kekayaan." }
+  },
+  {
+    "id": "sk_public_speaking",
+    "category": "Influence",
+    "name": { "en": "Public Speaking", "id": "Berbicara di Publik" },
+    "description": { "en": "Captivating an audience.", "id": "Memukau penonton saat berbicara." }
+  },
+  {
+    "id": "sk_personal_branding",
+    "category": "Influence",
+    "name": { "en": "Personal Branding", "id": "Branding Diri" },
+    "description": { "en": "Building your reputation as a thought leader.", "id": "Membangun reputasi sebagai pemimpin pemikiran." }
+  },
+  {
+    "id": "sk_community_leadership",
+    "category": "Influence",
+    "name": { "en": "Community Leadership", "id": "Kepemimpinan Komunitas" },
+    "description": { "en": "Leading and inspiring a community.", "id": "Memimpin dan menginspirasi komunitas." }
+  },
+  {
+    "id": "sk_teaching",
+    "category": "Influence",
+    "name": { "en": "Teaching", "id": "Mengajar" },
+    "description": { "en": "Passing knowledge to others effectively.", "id": "Menyampaikan pengetahuan kepada orang lain secara efektif." }
+  },
+  {
+    "id": "sk_mentoring",
+    "category": "Influence",
+    "name": { "en": "Mentoring", "id": "Mentoring" },
+    "description": { "en": "Guiding others through their journey.", "id": "Membimbing orang lain dalam perjalanan mereka." }
+  },
+  {
+    "id": "sk_coaching",
+    "category": "Influence",
+    "name": { "en": "Coaching", "id": "Coaching" },
+    "description": { "en": "Unlocking potential through guided questions.", "id": "Membuka potensi melalui pertanyaan terarah." }
+  },
+  {
+    "id": "sk_workshop_facilitation",
+    "category": "Influence",
+    "name": { "en": "Workshop Facilitation", "id": "Fasilitasi Workshop" },
+    "description": { "en": "Running productive group sessions.", "id": "Menjalankan sesi kelompok yang produktif." }
+  },
+  {
+    "id": "sk_relationship_building",
+    "category": "Influence",
+    "name": { "en": "Relationship Building", "id": "Membangun Relasi" },
+    "description": { "en": "Creating deep and lasting connections.", "id": "Menciptakan koneksi yang dalam dan bertahan lama." }
+  },
+  {
+    "id": "sk_audience_building",
+    "category": "Influence",
+    "name": { "en": "Audience Building", "id": "Membangun Audiens" },
+    "description": { "en": "Growing a loyal following from zero.", "id": "Menumbuhkan pengikut setia dari nol." }
+  },
+  {
+    "id": "sk_newsletter_writing",
+    "category": "Influence",
+    "name": { "en": "Newsletter Writing", "id": "Penulisan Newsletter" },
+    "description": { "en": "Building an audience through email.", "id": "Membangun audiens melalui email." }
+  },
+  {
+    "id": "sk_podcasting",
+    "category": "Influence",
+    "name": { "en": "Podcasting", "id": "Podcasting" },
+    "description": { "en": "Building authority through audio content.", "id": "Membangun otoritas melalui konten audio." }
+  },
+  {
+    "id": "sk_live_streaming",
+    "category": "Influence",
+    "name": { "en": "Live Streaming", "id": "Live Streaming" },
+    "description": { "en": "Engaging audiences in real time.", "id": "Melibatkan audiens secara real-time." }
+  },
+  {
+    "id": "sk_problem_solving",
+    "category": "Mindset",
+    "name": { "en": "Problem Solving", "id": "Pemecahan Masalah" },
+    "description": { "en": "Finding solutions under pressure.", "id": "Menemukan solusi di bawah tekanan." }
+  },
+  {
+    "id": "sk_critical_thinking",
+    "category": "Mindset",
+    "name": { "en": "Critical Thinking", "id": "Berpikir Kritis" },
+    "description": { "en": "Questioning assumptions to find truth.", "id": "Mempertanyakan asumsi untuk menemukan kebenaran." }
+  },
+  {
+    "id": "sk_founder_mindset",
+    "category": "Mindset",
+    "name": { "en": "Founder Mindset", "id": "Pola Pikir Pendiri" },
+    "description": { "en": "Seeing opportunities where others see problems.", "id": "Melihat peluang di mana orang lain melihat masalah." }
+  },
+  {
+    "id": "sk_investor_insight",
+    "category": "Mindset",
+    "name": { "en": "Investor Insight", "id": "Naluri Investor" },
+    "description": { "en": "Spotting value before the market does.", "id": "Menemukan nilai sebelum pasar menyadarinya." }
+  },
+  {
+    "id": "sk_visionary_thinking",
+    "category": "Mindset",
+    "name": { "en": "Visionary Thinking", "id": "Pemikiran Visioner" },
+    "description": { "en": "Imagining futures others can't yet see.", "id": "Membayangkan masa depan yang belum terlihat orang lain." }
+  },
+  {
+    "id": "sk_trend_prediction",
+    "category": "Mindset",
+    "name": { "en": "Trend Prediction", "id": "Prediksi Tren" },
+    "description": { "en": "Reading signals before they become mainstream.", "id": "Membaca sinyal sebelum menjadi arus utama." }
+  },
+  {
+    "id": "sk_crisis_management",
+    "category": "Mindset",
+    "name": { "en": "Crisis Management", "id": "Manajemen Krisis" },
+    "description": { "en": "Leading through chaos without losing direction.", "id": "Memimpin di tengah kekacauan tanpa kehilangan arah." }
+  },
+  {
+    "id": "sk_reputation_recovery",
+    "category": "Mindset",
+    "name": { "en": "Reputation Recovery", "id": "Pemulihan Reputasi" },
+    "description": { "en": "Rebuilding trust after failure or scandal.", "id": "Membangun kembali kepercayaan setelah kegagalan atau skandal." }
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "id": "npc_001",
+    "category": "Core",
+    "name": {
+      "en": "Evelyn Reed",
+      "id": "Evelyn Reed"
+    },
+    "profession": {
+      "en": "Venture Capitalist",
+      "id": "Venture Capitalist"
+    },
+    "archetype": "Visionary Investor",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_fierce.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_fierce.svg",
+    "description": {
+      "en": "A sharp investor looking for the next unicorn. Talks in signals, not words.",
+      "id": "Investor tajam yang selalu mencari unicorn berikutnya. Berbicara dalam sinyal, bukan kata-kata."
+    }
+  },
+  {
+    "id": "npc_002",
+    "category": "Supporting",
+    "name": {
+      "en": "Marcus Chen",
+      "id": "Marcus Chen"
+    },
+    "profession": {
+      "en": "Senior Developer",
+      "id": "Senior Developer"
+    },
+    "archetype": "Builder",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_nerd.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_nerd.svg",
+    "description": {
+      "en": "An experienced coder who has built multiple protocols. Code is his love language.",
+      "id": "Programmer berpengalaman yang telah membangun banyak protokol. Kode adalah bahasa cintanya."
+    }
+  },
+  {
+    "id": "npc_003",
+    "category": "System",
+    "name": {
+      "en": "Sarah Johnson",
+      "id": "Sarah Johnson"
+    },
+    "profession": {
+      "en": "Community Manager",
+      "id": "Manajer Komunitas"
+    },
+    "archetype": "Community Builder",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_cute.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_cute.svg",
+    "description": {
+      "en": "Master of Discord and Twitter engagement. Knows everyone and everyone knows her.",
+      "id": "Ahli engagement di Discord dan Twitter. Kenal semua orang dan semua orang mengenalnya."
+    }
+  },
+  {
+    "id": "npc_004",
+    "category": "Core",
+    "name": {
+      "en": "David Kim",
+      "id": "David Kim"
+    },
+    "profession": {
+      "en": "Old College Friend",
+      "id": "Teman Kuliah Lama"
+    },
+    "archetype": "Supportive Friend",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_handsome.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_handsome.svg",
+    "description": {
+      "en": "A reliable friend who knew you before all this. Keeps you grounded.",
+      "id": "Teman yang bisa diandalkan yang mengenal Anda sebelum semua ini dimulai. Selalu membumi."
+    }
+  },
+  {
+    "id": "npc_005",
+    "category": "Legendary",
+    "name": {
+      "en": "The Oracle",
+      "id": "The Oracle"
+    },
+    "profession": {
+      "en": "Industry Pioneer",
+      "id": "Pionir Industri"
+    },
+    "archetype": "Legendary Mentor",
+    "avatarUrl": "/images/NPC Coworker/npc_boss_wife.svg",
+    "characterUrl": "/images/NPC Coworker/npc_boss_wife.svg",
+    "description": {
+      "en": "A mysterious figure who pioneered early blockchain technologies. Rarely speaks — but when she does, listen.",
+      "id": "Sosok misterius yang merintis teknologi blockchain awal. Jarang bicara — tapi kalau bicara, dengarkan."
+    }
+  },
+  {
+    "id": "npc_boss",
+    "category": "Core",
+    "name": {
+      "en": "Alex Morgan",
+      "id": "Alex Morgan"
+    },
+    "profession": {
+      "en": "Head of Product",
+      "id": "Kepala Produk"
+    },
+    "archetype": "The Demanding Boss",
+    "avatarUrl": "/images/NPC Coworker/Boss.svg",
+    "characterUrl": "/images/NPC Coworker/Boss.svg",
+    "description": {
+      "en": "Your direct manager. A veteran of 3 startups, zero patience for excuses. Impress him and doors open. Disappoint him and you'll know it.",
+      "id": "Atasan langsungmu. Veteran 3 startup, nol toleransi untuk alasan. Impress dia dan pintu terbuka. Kecewakan dia dan kamu akan tahu rasanya."
+    }
+  },
+  {
+    "id": "npc_cw1",
+    "category": "Supporting",
+    "name": {
+      "en": "Sarah",
+      "id": "Sarah"
+    },
+    "profession": {
+      "en": "UI/UX Designer",
+      "id": "Desainer UI/UX"
+    },
+    "archetype": "The Social Connector",
+    "avatarUrl": "/images/NPC Coworker/Coworker 1.svg",
+    "characterUrl": "/images/NPC Coworker/Coworker 1.svg",
+    "description": {
+      "en": "Your seat neighbor. Cheerful, creative, and knows every coffee shop in the city. Office wouldn't be the same without her.",
+      "id": "Tetangga mejamu. Ceria, kreatif, dan tahu setiap kedai kopi di kota. Kantor tak akan sama tanpanya."
+    }
+  },
+  {
+    "id": "npc_cw2",
+    "category": "Supporting",
+    "name": {
+      "en": "Dimas Pratama",
+      "id": "Dimas Pratama"
+    },
+    "profession": {
+      "en": "Senior Backend Engineer",
+      "id": "Senior Backend Engineer"
+    },
+    "archetype": "The Silent Mentor",
+    "avatarUrl": "/images/NPC Coworker/Coworker 2.svg",
+    "characterUrl": "/images/NPC Coworker/Coworker 2.svg",
+    "description": {
+      "en": "5 years in the company, barely says a word unless it matters. When he shares knowledge, it's worth ten books. Earn his respect — it's rare.",
+      "id": "5 tahun di perusahaan, hampir tidak berkata-kata kecuali itu penting. Ketika dia berbagi ilmu, nilainya setara sepuluh buku. Raih rasa hormatnya — itu langka."
+    }
+  },
+  {
+    "id": "npc_client_fussy",
+    "name": {
+      "en": "Mr. Richards",
+      "id": "Mr. Richards"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Demanding Client",
+      "id": "Klien Rewel"
+    },
+    "archetype": "Fussy",
+    "avatarUrl": "/images/NPC Coworker/npc_client_fussy.svg",
+    "characterUrl": "/images/NPC Coworker/npc_client_fussy.svg",
+    "description": {
+      "en": "A very demanding client who always wants revisions.",
+      "id": "Klien yang selalu meminta revisi tanpa henti."
+    }
+  },
+  {
+    "id": "npc_boss_wife",
+    "name": {
+      "en": "Mrs. Boss",
+      "id": "Mrs. Boss"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Boss Wife",
+      "id": "Istri Bos"
+    },
+    "archetype": "Authoritative",
+    "avatarUrl": "/images/NPC Coworker/npc_boss_wife.svg",
+    "characterUrl": "/images/NPC Coworker/npc_boss_wife.svg",
+    "description": {
+      "en": "She comes around occasionally to check on the office.",
+      "id": "Sering datang untuk memantau keadaan kantor."
+    }
+  },
+  {
+    "id": "npc_office_boy",
+    "name": {
+      "en": "Oliver",
+      "id": "Oliver"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Office Boy",
+      "id": "Office Boy"
+    },
+    "archetype": "Helpful",
+    "avatarUrl": "/images/NPC Coworker/npc_office_boy.svg",
+    "characterUrl": "/images/NPC Coworker/npc_office_boy.svg",
+    "description": {
+      "en": "The friendly office boy who makes the best coffee.",
+      "id": "OB ramah yang selalu membuat kopi terbaik di kantor."
+    }
+  },
+  {
+    "id": "npc_coworker_it",
+    "name": {
+      "en": "Kevin",
+      "id": "Kevin"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "IT Support",
+      "id": "IT Support"
+    },
+    "archetype": "Techie",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_it.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_it.svg",
+    "description": {
+      "en": "Always fixes the internet, but always sighs first.",
+      "id": "Selalu menghela napas sebelum memperbaiki WiFi kantor."
+    }
+  },
+  {
+    "id": "npc_coworker_handsome",
+    "name": {
+      "en": "Christian",
+      "id": "Christian"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Sales Exec",
+      "id": "Sales Exec"
+    },
+    "archetype": "Charming",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_handsome.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_handsome.svg",
+    "description": {
+      "en": "The handsome guy everyone has a crush on.",
+      "id": "Cowok tampan yang selalu memikat hati klien."
+    }
+  },
+  {
+    "id": "npc_coworker_nerd",
+    "name": {
+      "en": "Bobby",
+      "id": "Bobby"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Data Analyst",
+      "id": "Data Analyst"
+    },
+    "archetype": "Nerd",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_nerd.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_nerd.svg",
+    "description": {
+      "en": "Quiet, smart, and always looking at spreadsheets.",
+      "id": "Pendiam dan selalu menatap spreadsheet."
+    }
+  },
+  {
+    "id": "npc_coworker_fierce",
+    "name": {
+      "en": "Diana",
+      "id": "Diana"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Manager",
+      "id": "Manajer Galak"
+    },
+    "archetype": "Fierce",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_fierce.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_fierce.svg",
+    "description": {
+      "en": "Strict manager who demands perfection.",
+      "id": "Manajer yang selalu menuntut kesempurnaan."
+    }
+  },
+  {
+    "id": "npc_coworker_cute",
+    "name": {
+      "en": "Chloe",
+      "id": "Chloe"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Intern",
+      "id": "Anak Magang"
+    },
+    "archetype": "Cute",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_cute.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_cute.svg",
+    "description": {
+      "en": "The energetic new intern.",
+      "id": "Anak magang baru yang selalu ceria."
+    }
+  },
+  {
+    "id": "npc_coworker_geek",
+    "name": {
+      "en": "Alex",
+      "id": "Alex"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Backend Dev",
+      "id": "Backend Dev"
+    },
+    "archetype": "Geek",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_geek.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_geek.svg",
+    "description": {
+      "en": "Knows every obscure programming language.",
+      "id": "Hafal semua bahasa pemrograman aneh."
+    }
+  },
+  {
+    "id": "npc_coworker_princess",
+    "name": {
+      "en": "Victoria",
+      "id": "Victoria"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "PR Specialist",
+      "id": "PR Spesialis"
+    },
+    "archetype": "Princess",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_princess.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_princess.svg",
+    "description": {
+      "en": "Treats the office like her personal palace.",
+      "id": "Menganggap kantor seperti istana pribadinya."
+    }
+  },
+  {
+    "id": "npc_coworker_rebel",
+    "name": {
+      "en": "Zack",
+      "id": "Zack"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Graphic Designer",
+      "id": "Desainer Grafis"
+    },
+    "archetype": "Rebel",
+    "avatarUrl": "/images/NPC Coworker/npc_coworker_rebel.svg",
+    "characterUrl": "/images/NPC Coworker/npc_coworker_rebel.svg",
+    "description": {
+      "en": "Never follows the dress code.",
+      "id": "Tidak pernah mematuhi aturan berpakaian kantor."
+    }
+  },
+  {
+    "id": "npc_security",
+    "name": {
+      "en": "Dave",
+      "id": "Dave"
+    },
+    "category": "Supporting",
+    "profession": {
+      "en": "Security",
+      "id": "Satpam"
+    },
+    "archetype": "Guardian",
+    "avatarUrl": "/images/NPC Coworker/npc_security.svg",
+    "characterUrl": "/images/NPC Coworker/npc_security.svg",
+    "description": {
+      "en": "Guards the office day and night.",
+      "id": "Menjaga keamanan kantor siang dan malam."
+    }
+  },
+  {
+    "id": "npc_partner",
+    "name": {
+      "en": "Sam",
+      "id": "Sam"
+    },
+    "category": "Core",
+    "profession": {
+      "en": "Partner",
+      "id": "Pasangan"
+    },
+    "archetype": "Partner",
+    "avatarUrl": "/images/Default Character/npc_partner.svg",
+    "characterUrl": "/images/Default Character/npc_partner.svg",
+    "description": {
+      "en": "Your loving partner.",
+      "id": "Pasangan hidupmu yang selalu mendukung."
+    }
+  }
+]

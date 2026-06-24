@@ -1,0 +1,45 @@
+[
+  {
+    "id": "opp_hackathon_001",
+    "title": {
+      "en": "Global Web3 Hackathon",
+      "id": "Hackathon Web3 Global"
+    },
+    "description": {
+      "en": "A 48-hour sprint to build the future. Great for networking and grant money.",
+      "id": "Sprint 48 jam untuk membangun masa depan. Bagus untuk networking dan uang hibah."
+    },
+    "category": "Hackathon",
+    "rarity": "Uncommon",
+    "durationDays": 7,
+    "requirements": {
+      "minEnergy": 50
+    },
+    "successConsequences": {
+      "money": 5000,
+      "reputation": 100,
+      "energy": -50
+    }
+  },
+  {
+    "id": "opp_grant_001",
+    "title": {
+      "en": "Ethereum Foundation Grant",
+      "id": "Hibah Ethereum Foundation"
+    },
+    "description": {
+      "en": "A prestigious grant for public goods builders.",
+      "id": "Hibah bergengsi untuk pembangun barang publik."
+    },
+    "category": "Grant",
+    "rarity": "Rare",
+    "durationDays": 14,
+    "requirements": {
+      "minReputation": 50
+    },
+    "successConsequences": {
+      "money": 25000,
+      "reputation": 200
+    }
+  }
+]

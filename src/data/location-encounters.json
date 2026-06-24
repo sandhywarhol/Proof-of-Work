@@ -1,0 +1,4478 @@
+[
+  {
+    "id": "enc_boss_001",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "{playerName}.\nI need to review last week's output with you.\nCome into my office — five minutes.",
+      "id": "{playerName}.\nAku perlu review output minggu lalu denganmu.\nuk ke kantorku — lima menit."
+    },
+    "choices": [
+      {
+        "id": "confident",
+        "text": {
+          "en": "I'm ready. Here's what I delivered.",
+          "id": "Siap. Ini yang sudah aku kerjakan."
+        },
+        "response": {
+          "en": "Good. This is the standard I expect. Keep it up and we'll have a real conversation about your role here.",
+          "id": "Bagus. Inilah standar yang aku harapkan. Pertahankan ini dan kita akan bicara serius soal peranmu di sini."
+        },
+        "consequences": {
+          "trust": 8,
+          "respect": 10,
+          "reputation": 4,
+          "stress": 5,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_leadership",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Career"
+        }
+      },
+      {
+        "id": "buy_time",
+        "text": {
+          "en": "Give me 10 minutes to prep the numbers.",
+          "id": "Kasih aku 10 menit untuk siapkan datanya."
+        },
+        "response": {
+          "en": "Ten minutes. Not eleven. I have a call at 3.",
+          "id": "Sepuluh menit. Bukan sebelas. Aku ada call jam 3."
+        },
+        "consequences": {
+          "trust": 2,
+          "respect": 3,
+          "stress": 8,
+          "skillXp": [
+            {
+              "skillId": "sk_time_management",
+              "amount": 25
+            }
+          ]
+        }
+      },
+      {
+        "id": "honest",
+        "text": {
+          "en": "Honestly? It wasn't my best week.",
+          "id": "Jujur? Minggu lalu bukan yang terbaikku."
+        },
+        "response": {
+          "en": "I respect the honesty. Don't make it a habit. What went wrong and how do you fix it?",
+          "id": "Aku menghargai kejujurannya. Jangan jadikan kebiasaan. Apa yang salah dan bagaimana kamu perbaiki?"
+        },
+        "consequences": {
+          "trust": 5,
+          "respect": 6,
+          "stress": 10,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 10
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_boss_002",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss",
+    "triggerChance": 0.35,
+    "minDay": 3,
+    "opening": {
+      "en": "We have a demo with a major investor next Thursday.\nI need the team to go all in this week.\nI'm counting on you specifically, {playerName}.",
+      "id": "Kita ada demo dengan investor besar Kamis depan.\nAku butuh tim untuk all-in minggu ini.\nAku khususnya mengandalkanmu, {playerName}."
+    },
+    "choices": [
+      {
+        "id": "commit",
+        "text": {
+          "en": "I'll stay late every night. Consider it done.",
+          "id": "Aku akan lembur setiap malam. Anggap saja sudah selesai."
+        },
+        "response": {
+          "en": "That's what I needed to hear. I won't forget this. There's a bonus in it for you if we close.",
+          "id": "Itulah yang perlu aku dengar. Aku tidak akan lupa ini. Ada bonus untukmu kalau kita berhasil close."
+        },
+        "consequences": {
+          "trust": 12,
+          "respect": 8,
+          "money": 250,
+          "energy": -20,
+          "stress": 18,
+          "skillXp": [
+            {
+              "skillId": "sk_leadership",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_time_management",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Career"
+        }
+      },
+      {
+        "id": "negotiate",
+        "text": {
+          "en": "I'm in — but what's the priority? I can't do everything well.",
+          "id": "Aku siap — tapi apa prioritasnya? Aku tidak bisa melakukan segalanya dengan baik."
+        },
+        "response": {
+          "en": "That's actually a smart question. Focus on the demo flow and the pitch deck. Leave the backend stress tests to Dimas.",
+          "id": "Itu sebenarnya pertanyaan yang cerdas. Fokus pada alur demo dan pitch deck. Serahkan stress test backend ke Dimas."
+        },
+        "consequences": {
+          "trust": 8,
+          "respect": 12,
+          "stress": 8,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_time_management",
+              "amount": 20
+            }
+          ],
+          "questCategory": "Career"
+        }
+      },
+      {
+        "id": "push_back",
+        "text": {
+          "en": "I'll do my best, but I have some personal things this week.",
+          "id": "Aku akan berusaha semaksimal mungkin, tapi ada urusan pribadi minggu ini."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* ...\nOkay. Just make sure your part is done. We'll talk about \"personal things\" after the demo. I expected better from you.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* ...\nOke. Pastikan bagianmu selesai. Kita bicarakan soal 'urusan pribadi' setelah demo. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "trust": -5,
+          "respect": 3,
+          "stress": -5,
+          "skillXp": []
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_boss_003",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss",
+    "triggerChance": 0.3,
+    "minDay": 7,
+    "opening": {
+      "en": "{playerName}, do you have a moment?\nI wanted to tell you personally —\nthe client feedback from last week was outstanding.",
+      "id": "{playerName}, ada waktu sebentar?\nAku ingin memberitahumu langsung —\nfeedback klien dari minggu lalu luar biasa."
+    },
+    "choices": [
+      {
+        "id": "humble",
+        "text": {
+          "en": "Thank you. The whole team deserves the credit.",
+          "id": "Terima kasih. Seluruh tim yang berhak dapat kredit ini."
+        },
+        "response": {
+          "en": "I know. But I'm talking to you right now. Own it. Leaders give credit and take responsibility.",
+          "id": "Aku tahu. Tapi sekarang aku bicara denganmu. Akui saja. Pemimpin memberi kredit dan menanggung tanggung jawab."
+        },
+        "consequences": {
+          "trust": 6,
+          "respect": 12,
+          "reputation": 5,
+          "affinity": 5,
+          "skillXp": [
+            {
+              "skillId": "sk_leadership",
+              "amount": 30
+            },
+            {
+              "skillId": "sk_communication",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Career"
+        }
+      },
+      {
+        "id": "opportunistic",
+        "text": {
+          "en": "I'm glad it landed. I'd love to discuss what this means for my role.",
+          "id": "Senang bisa berhasil. Aku ingin mendiskusikan apa artinya ini untuk posisiku."
+        },
+        "response": {
+          "en": "Bold move. I like that. Come to my office Friday — let's talk numbers.",
+          "id": "Langkah berani. Aku suka itu. Ke kantorku Jumat — kita bicarakan angkanya."
+        },
+        "consequences": {
+          "trust": 8,
+          "respect": 8,
+          "reputation": 4,
+          "money": 350,
+          "skillXp": [
+            {
+              "skillId": "sk_leadership",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_fundraising",
+              "amount": 10
+            }
+          ],
+          "questCategory": "Career"
+        }
+      },
+      {
+        "id": "modest",
+        "text": {
+          "en": "I just did what needed to be done.",
+          "id": "Aku hanya melakukan apa yang perlu dilakukan."
+        },
+        "response": {
+          "en": "Hmm. Good work, {playerName}.\nWe'll talk more when there's more to talk about.",
+          "id": "Hmm. Kerja bagus, {playerName}.\nKita bicarakan lebih lanjut kalau sudah ada lebih banyak hal yang perlu dibicarakan."
+        },
+        "consequences": {
+          "trust": 4,
+          "affinity": 5,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 8
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw1_001",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw1",
+    "triggerChance": 0.55,
+    "opening": {
+      "en": "Hey {playerName}...\nDo you want to join me today?\nI've heard there's a new coffee shop near our office...",
+      "id": "Hei {playerName}...\nMau ikut aku hari ini?\nKatanya ada kedai kopi baru deket kantor nih..."
+    },
+    "choices": [
+      {
+        "id": "yes",
+        "text": {
+          "en": "Sure, sounds perfect right now.",
+          "id": "Boleh banget, pas banget nih."
+        },
+        "response": {
+          "en": "Yesss! Okay, let's go at 3. I already checked the menu — their lavender oat latte is supposedly insane.",
+          "id": "Yeyyy! Oke, kita berangkat jam 3. Aku udah cek menunya — lavender oat latte-nya katanya gila enak."
+        },
+        "consequences": {
+          "affinity": 12,
+          "trust": 6,
+          "energy": -10,
+          "money": -22,
+          "mentalHealth": 8,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Relationship"
+        }
+      },
+      {
+        "id": "raincheck",
+        "text": {
+          "en": "Not today, sorry — I'm on a deadline.",
+          "id": "Hari ini gak bisa, maaf — lagi kejar deadline."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Nooo, okay fine. But you're buying next time, deal? I can't believe you just said that.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Nooo, ya sudah. Tapi kamu yang bayar next time, deal? Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -3,
+          "stress": -4
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw1_002",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw1",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Hey {playerName}! Can I get your eyes on something?\nI'm redesigning the onboarding flow\nand I can't tell if it's too much or just right.",
+      "id": "Eh {playerName}! Bisa minta pendapatmu?\nAku lagi redesain alur onboarding\ndan gak tahu apakah terlalu banyak atau pas."
+    },
+    "choices": [
+      {
+        "id": "engage",
+        "text": {
+          "en": "Of course! Show me what you've got.",
+          "id": "Tentu! Tunjukkan apa yang kamu punya."
+        },
+        "response": {
+          "en": "Okay so — the main issue I'm having is the step 3 transition. It feels abrupt to me. What do you think? Does it feel natural to you as a first-time user?",
+          "id": "Oke jadi — masalah utamanya di transisi step 3. Rasanya terlalu tiba-tiba. Menurutmu? Apakah terasa natural sebagai pengguna pertama kali?"
+        },
+        "consequences": {
+          "affinity": 10,
+          "trust": 6,
+          "energy": -5,
+          "skillXp": [
+            {
+              "skillId": "sk_design",
+              "amount": 25
+            },
+            {
+              "skillId": "sk_communication",
+              "amount": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "humble",
+        "text": {
+          "en": "Sure, but fair warning — I'm not really a design person.",
+          "id": "Boleh, tapi fair warning — aku bukan orang design."
+        },
+        "response": {
+          "en": "That's actually perfect — I need a non-designer perspective! Come look.",
+          "id": "Justru itu yang aku butuhkan — perspektif dari bukan desainer! Sini lihat."
+        },
+        "consequences": {
+          "affinity": 8,
+          "trust": 4,
+          "energy": -5,
+          "skillXp": [
+            {
+              "skillId": "sk_design",
+              "amount": 15
+            },
+            {
+              "skillId": "sk_communication",
+              "amount": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "busy",
+        "text": {
+          "en": "I'm in the middle of something, can it wait?",
+          "id": "Aku lagi di tengah-tengah sesuatu, bisa nanti?"
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* Ugh, okay. No worries. I'll ask Dimas. Even if he just stares at it for 30 seconds. This is so frustrating.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* Ugh, oke. Gak apa-apa. Aku tanya Dimas deh. Meski dia cuma menatapnya selama 30 detik. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -5,
+          "trust": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw1_003",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw1",
+    "triggerChance": 0.35,
+    "opening": {
+      "en": "Okay {playerName}, don't react — but I just heard something.\nApparently there's going to be a big announcement next Monday.\nAlex has been in calls all morning.",
+      "id": "Oke {playerName}, jangan bereaksi — tapi aku baru dengar sesuatu.\nKatanya akan ada pengumuman besar Senin depan.\nAlex sudah meeting dari tadi pagi."
+    },
+    "choices": [
+      {
+        "id": "curious",
+        "text": {
+          "en": "Interesting... what have you heard exactly?",
+          "id": "Menarik... kamu dengar apa tepatnya?"
+        },
+        "response": {
+          "en": "Okay so — not sure if it's a new investor round, or a pivot, or... something else. But the vibe in this office has shifted, don't you feel it?",
+          "id": "Oke jadi — gak yakin apakah itu putaran investor baru, atau pivot, atau... yang lain. Tapi vibe di kantor ini sudah berubah, kamu gak ngerasain?"
+        },
+        "consequences": {
+          "affinity": 10,
+          "trust": 5,
+          "mentalHealth": 5,
+          "energy": 5,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 10
+            },
+            {
+              "skillId": "sk_leadership",
+              "amount": 8
+            }
+          ]
+        }
+      },
+      {
+        "id": "professional",
+        "text": {
+          "en": "I try not to engage with office rumors, honestly.",
+          "id": "Aku berusaha tidak ikut gosip kantor, jujur aja."
+        },
+        "response": {
+          "en": "That is... actually very mature of you. I respect that. Okay I'll stop. Maybe.",
+          "id": "Itu... sebenarnya sangat dewasa darimu. Aku respek. Oke aku berhenti. Mungkin."
+        },
+        "consequences": {
+          "trust": 4,
+          "respect": 3,
+          "affinity": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw2_001",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw2",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "Hey.\nI reviewed your pull request.\nThere are some things I want to go over — do you have 20 minutes?",
+      "id": "Hei.\nAku sudah review pull request-mu.\nAda beberapa hal yang perlu kita bahas — punya waktu 20 menit?"
+    },
+    "choices": [
+      {
+        "id": "eager",
+        "text": {
+          "en": "Yes, let's do it. I want to understand the feedback.",
+          "id": "Iya, ayo. Aku ingin memahami feedbacknya."
+        },
+        "response": {
+          "en": "Good attitude.\nThe biggest issue is the async handling in the contract call. You're not catching the race condition.\nLet me show you how we approach this.",
+          "id": "Sikap yang baik.\nMasalah utamanya ada di async handling pada contract call. Kamu tidak menangani race condition.\nBiar aku tunjukkan caranya."
+        },
+        "consequences": {
+          "trust": 10,
+          "respect": 10,
+          "energy": -10,
+          "skillXp": [
+            {
+              "skillId": "sk_programming",
+              "amount": 30
+            },
+            {
+              "skillId": "sk_learning",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_web3_fundamentals",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Skill"
+        }
+      },
+      {
+        "id": "tomorrow",
+        "text": {
+          "en": "Can we do it tomorrow? I'm in a flow state.",
+          "id": "Bisa besok? Aku lagi flow state nih."
+        },
+        "response": {
+          "en": "Okay. Tomorrow, 10 AM.\nDon't be late.",
+          "id": "Oke. Besok, jam 10.\nJangan terlambat."
+        },
+        "consequences": {
+          "trust": 2,
+          "respect": 1,
+          "skillXp": [
+            {
+              "skillId": "sk_time_management",
+              "amount": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "lazy",
+        "text": {
+          "en": "Can you just add comments in the code? Easier for me.",
+          "id": "Bisa langsung dikasih komentar di kode aja? Lebih mudah bagiku."
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* ...\nSure.\nBut you won't learn the same way. I expected better from you.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* ...\nOke.\nTapi kamu tidak akan belajar dengan cara yang sama. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "trust": -5,
+          "respect": -8,
+          "skillXp": [
+            {
+              "skillId": "sk_programming",
+              "amount": 5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw2_002",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw2",
+    "triggerChance": 0.35,
+    "minDay": 4,
+    "opening": {
+      "en": "I've been reading about a new Layer 2 architecture.\nThe gas optimization is genuinely elegant.\nWant me to walk you through it?",
+      "id": "Aku baru membaca tentang arsitektur Layer 2 baru.\nOptimasi gas-nya benar-benar elegan.\nMau aku jelaskan?"
+    },
+    "choices": [
+      {
+        "id": "yes_deep",
+        "text": {
+          "en": "Yes please — I want to understand how it actually works.",
+          "id": "Mau banget — aku ingin benar-benar mengerti cara kerjanya."
+        },
+        "response": {
+          "en": "Okay.\nSo the core idea is that by batching state transitions off-chain and only posting merkle roots on L1, you reduce gas by roughly 80-95%.\nHere — look at this diagram.",
+          "id": "Oke.\nJadi ide intinya adalah dengan mengelompokkan transisi state off-chain dan hanya mem-posting merkle root di L1, kamu mengurangi gas sekitar 80-95%.\nNah — lihat diagram ini."
+        },
+        "consequences": {
+          "trust": 8,
+          "respect": 10,
+          "energy": -10,
+          "skillXp": [
+            {
+              "skillId": "sk_web3_fundamentals",
+              "amount": 30
+            },
+            {
+              "skillId": "sk_programming",
+              "amount": 15
+            },
+            {
+              "skillId": "sk_learning",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Skill"
+        }
+      },
+      {
+        "id": "tldr",
+        "text": {
+          "en": "Give me the TLDR — I'll read the details later.",
+          "id": "Kasih TLDR-nya dulu — nanti aku baca detailnya."
+        },
+        "response": {
+          "en": "Off-chain compute, on-chain settlement. Cheaper, faster, still trustless.\nRead Ethereum's EIP-4844 when you get a chance.",
+          "id": "Compute off-chain, settlement on-chain. Lebih murah, lebih cepat, tetap trustless.\nBaca Ethereum EIP-4844 kalau ada waktu."
+        },
+        "consequences": {
+          "trust": 3,
+          "respect": 2,
+          "energy": -3,
+          "skillXp": [
+            {
+              "skillId": "sk_web3_fundamentals",
+              "amount": 12
+            }
+          ]
+        }
+      },
+      {
+        "id": "busy",
+        "text": {
+          "en": "I'll look into it later, I'm busy right now.",
+          "id": "Nanti aku cari sendiri, lagi sibuk sekarang."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* Okay. I don't even know why I bothered asking.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* Okay. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "trust": -3,
+          "respect": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cw2_003",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw2",
+    "triggerChance": 0.4,
+    "minDay": 6,
+    "opening": {
+      "en": "I'm stuck on something.\nUsually I figure it out alone but this one is... different.\nGot 30 minutes? Two heads might be better.",
+      "id": "Aku mentok pada sesuatu.\nBiasanya aku solve sendiri tapi yang ini... berbeda.\nPunya 30 menit? Dua kepala mungkin lebih baik."
+    },
+    "choices": [
+      {
+        "id": "all_in",
+        "text": {
+          "en": "Let's crack it together.",
+          "id": "Ayo kita pecahkan bersama."
+        },
+        "response": {
+          "en": "Alright.\nSo — the smart contract keeps reverting on the 3rd transaction in a batch.\nI've been at this for 4 hours. Fresh eyes might catch something I'm missing.",
+          "id": "Baiklah.\nJadi — smart contract terus revert pada transaksi ke-3 dalam sebuah batch.\nAku sudah 4 jam di sini. Mata segar mungkin bisa menemukan yang aku lewatkan."
+        },
+        "consequences": {
+          "trust": 15,
+          "respect": 12,
+          "affinity": 10,
+          "energy": -15,
+          "mentalHealth": 6,
+          "skillXp": [
+            {
+              "skillId": "sk_programming",
+              "amount": 25
+            },
+            {
+              "skillId": "sk_web3_fundamentals",
+              "amount": 20
+            },
+            {
+              "skillId": "sk_learning",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Skill"
+        }
+      },
+      {
+        "id": "try",
+        "text": {
+          "en": "I'll look, but I might not be much help.",
+          "id": "Aku lihat, tapi mungkin gak bisa banyak bantu."
+        },
+        "response": {
+          "en": "That's fine. Even just explaining it out loud to you might help me see it.",
+          "id": "Gak apa-apa. Bahkan hanya menjelaskannya kepadamu mungkin membantuku melihatnya."
+        },
+        "consequences": {
+          "trust": 8,
+          "respect": 6,
+          "affinity": 5,
+          "energy": -10,
+          "skillXp": [
+            {
+              "skillId": "sk_programming",
+              "amount": 15
+            },
+            {
+              "skillId": "sk_learning",
+              "amount": 10
+            }
+          ]
+        }
+      },
+      {
+        "id": "decline",
+        "text": {
+          "en": "I'm on a deadline myself, sorry Dimas.",
+          "id": "Aku juga lagi kejar deadline, maaf Dimas."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Right.\nNp. I don't even know why I bothered asking.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Oke.\nGak masalah. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "trust": -5,
+          "affinity": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cafe_001",
+    "locationId": "loc_cafe",
+    "npcId": "npc_004",
+    "triggerChance": 0.55,
+    "opening": {
+      "en": "{playerName}! What are the chances?\nI haven't seen you in forever.\nSit with me?",
+      "id": "{playerName}! Kebetulan banget ketemu di sini!\nLama banget gak ketemu.\nDuduk bareng yuk?"
+    },
+    "choices": [
+      {
+        "id": "sit",
+        "text": {
+          "en": "Yes! It's been way too long.",
+          "id": "Ayo! Udah kelamaan gak ketemu."
+        },
+        "response": {
+          "en": "Man, you look like you've been grinding. Tell me everything — what's actually going on?",
+          "id": "Bro, kamu kelihatan kayak lagi kerja keras banget. Cerita dong — sebenernya gimana?"
+        },
+        "consequences": {
+          "affinity": 12,
+          "trust": 8,
+          "loyalty": 5,
+          "energy": -5,
+          "mentalHealth": 10,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Relationship"
+        }
+      },
+      {
+        "id": "busy",
+        "text": {
+          "en": "I wish I could, but I'm on a deadline.",
+          "id": "Pengen banget, tapi lagi ada deadline nih."
+        },
+        "response": {
+          "en": "*Glares at you with anger* Ah, the startup life. Don't disappear on me. Catch up soon? I expected better from you.",
+          "id": "*Menatapmu dengan marah* Ah, kehidupan startup. Jangan menghilang. Ketemu soon ya? Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -5,
+          "loyalty": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_cafe_002",
+    "locationId": "loc_cafe",
+    "npcId": "npc_003",
+    "triggerChance": 0.38,
+    "opening": {
+      "en": "Oh wow, {playerName}!\nI was literally just about to DM you.\nWe're doing a community meetup here — want in?",
+      "id": "Wah, {playerName}!\nAku baru mau DM kamu nih.\nKami lagi ada community meetup di sini — ikut gak?"
+    },
+    "choices": [
+      {
+        "id": "join",
+        "text": {
+          "en": "Absolutely, let's do it!",
+          "id": "Mau banget, ayo!"
+        },
+        "response": {
+          "en": "Yesss! We've got some amazing builders today. Come — I'll introduce you to everyone. This is literally your community.",
+          "id": "Yesss! Hari ini ada banyak builder keren. Ayo — aku kenalin ke semua orang. Ini komunitas kamu banget."
+        },
+        "consequences": {
+          "energy": -15,
+          "reputation": 6,
+          "affinity": 10,
+          "loyalty": 4,
+          "skillXp": [
+            {
+              "skillId": "sk_community_building",
+              "amount": 25
+            },
+            {
+              "skillId": "sk_public_speaking",
+              "amount": 15
+            },
+            {
+              "skillId": "sk_communication",
+              "amount": 15
+            }
+          ],
+          "questCategory": "Relationship"
+        }
+      },
+      {
+        "id": "briefly",
+        "text": {
+          "en": "I'll come but can't stay long.",
+          "id": "Aku datang tapi gak bisa lama."
+        },
+        "response": {
+          "en": "Even an hour makes a difference. Grab a coffee, I'll introduce you to the key people.",
+          "id": "Satu jam juga berarti banget. Ambil kopi dulu, aku kenalin ke orang-orang penting."
+        },
+        "consequences": {
+          "energy": -8,
+          "reputation": 3,
+          "affinity": 6,
+          "skillXp": [
+            {
+              "skillId": "sk_community_building",
+              "amount": 12
+            },
+            {
+              "skillId": "sk_communication",
+              "amount": 10
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_001",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.32,
+    "opening": {
+      "en": "{playerName}, you're home early!\nI ordered pizza.\nWanna just chill and catch up tonight?",
+      "id": "{playerName}, kamu pulang cepat!\nAku pesan pizza nih.\nMau santai dan ngobrol malam ini?"
+    },
+    "choices": [
+      {
+        "id": "chill",
+        "text": {
+          "en": "Absolutely. I needed this.",
+          "id": "Banget. Aku emang butuh ini."
+        },
+        "response": {
+          "en": "You've been working too hard. One night off won't break anything. Let's have a real conversation for once.",
+          "id": "Kamu terlalu keras kerja. Satu malam istirahat tidak akan merusak apapun. Ayo ngobrol beneran untuk sekali ini."
+        },
+        "consequences": {
+          "energy": 18,
+          "affinity": 12,
+          "loyalty": 8,
+          "trust": 5,
+          "mentalHealth": 12,
+          "stress": -15,
+          "skillXp": [
+            {
+              "skillId": "sk_communication",
+              "amount": 10
+            }
+          ],
+          "questCategory": "Wellness"
+        }
+      },
+      {
+        "id": "cant",
+        "text": {
+          "en": "I wish — I have a deadline tonight.",
+          "id": "Pengen banget — tapi ada deadline malam ini."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* ...I'll save you a slice. Don't forget to actually eat something tonight, okay? I expected better from you.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* ...Aku simpanin potongannya. Jangan lupa makan yang beneran malam ini ya? Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "loyalty": -3,
+          "affinity": -2,
+          "stress": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_client_fussy_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_client_fussy",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Change the logo color again!",
+      "id": "Ubah warna logonya lagi! Saya kurang suka."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Sure thing.",
+          "id": "Baik, segera saya kerjakan."
+        },
+        "response": {
+          "en": "Good.",
+          "id": "Bagus. Jangan sampai salah lagi."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "It is perfect already.",
+          "id": "Menurut saya ini sudah pas."
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* Are you arguing with me? This is so frustrating.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* Kamu membantah saya? Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_client_fussy_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_client_fussy",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "You actually did a good job last time. I have another project for you.",
+      "id": "Kerjamu kemarin lumayan. Saya ada proyek baru untukmu."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "I will take it.",
+          "id": "Saya ambil proyeknya."
+        },
+        "response": {
+          "en": "Here is an advance.",
+          "id": "Ini uang mukanya. Jangan kecewakan saya."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I am too busy.",
+          "id": "Saya sedang sibuk."
+        },
+        "response": {
+          "en": "Your loss.",
+          "id": "Sayang sekali."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_boss_wife_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss_wife",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Why is this office so messy?",
+      "id": "Kenapa kantor ini berantakan sekali?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "I will clean it up.",
+          "id": "Akan saya bersihkan ."
+        },
+        "response": {
+          "en": "Thank you.",
+          "id": "Terima kasih, kamu rajin."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not my job.",
+          "id": "Itu bukan tugas saya."
+        },
+        "response": {
+          "en": "*Shakes head in disbelief* How rude! I don't even know why I bothered asking.",
+          "id": "*Menggelengkan kepala tak percaya* Tidak sopan! Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_boss_wife_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss_wife",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "Since you helped clean up last time, I brought some snacks.",
+      "id": "Karena kamu rajin bersih-bersih kemarin, saya bawakan cemilan."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Thank you!",
+          "id": "Wah, terima kasih!"
+        },
+        "response": {
+          "en": "Enjoy.",
+          "id": "Nikmatilah."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I am on a diet.",
+          "id": "Saya sedang diet."
+        },
+        "response": {
+          "en": "Suit yourself.",
+          "id": "Terserah kamu saja."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_office_boy_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_office_boy",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Want some coffee, sir?",
+      "id": "Mau kopi, {playerName}?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes please!",
+          "id": "Boleh  kopi hitam ya."
+        },
+        "response": {
+          "en": "Right away!",
+          "id": "Siap, segera meluncur!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No thanks.",
+          "id": "Lagi nggak pengen ngopi."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Okay then. I don't even know why I bothered asking.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Baiklah kalau begitu. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_office_boy_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_office_boy",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "I remember you like black coffee. Here is a special brew!",
+      "id": "Saya ingat  suka kopi hitam. Ini racikan spesial!"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Wow, thanks!",
+          "id": "Wah, makasih banyak !"
+        },
+        "response": {
+          "en": "Hope it helps you work!",
+          "id": "Semoga makin semangat kerjanya!"
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Just leave it there.",
+          "id": "Taruh aja situ."
+        },
+        "response": {
+          "en": "Sure thing.",
+          "id": "Siap ."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_it_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_it",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "The server is down again... can you help me check the logs?",
+      "id": "Server down lagi nih... bisa bantu cek log-nya?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Let me help.",
+          "id": "Sini aku bantu cek."
+        },
+        "response": {
+          "en": "Thanks, you saved me.",
+          "id": "Makasih, kamu menyelamatkanku."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I have my own work.",
+          "id": "Aku lagi sibuk kerjaan sendiri."
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* Fine, I will do it myself. I don't even know why I bothered asking.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* Ya udah, aku kerjain sendiri aja. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_it_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_it",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "Thanks for the help yesterday. I fixed the WiFi router, it should be faster for you now.",
+      "id": "Makasih bantuan kemarin. Router WiFi udah ku-tweak, harusnya lebih ngebut buat kamu."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Awesome!",
+          "id": "Keren, makasih!"
+        },
+        "response": {
+          "en": "No problem.",
+          "id": "Santai aja."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "It is still slow.",
+          "id": "Masih lemot ah."
+        },
+        "response": {
+          "en": "I did my best.",
+          "id": "Aku udah berusaha maksimal."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_handsome_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_handsome",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Do I look okay for the client meeting?",
+      "id": "Penampilanku udah oke belum buat meeting klien?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Looking sharp!",
+          "id": "Mantap, rapi banget!"
+        },
+        "response": {
+          "en": "Thanks!",
+          "id": "Makasih bro!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "A bit messy.",
+          "id": "Agak berantakan tuh."
+        },
+        "response": {
+          "en": "*Glares at you with anger* Oh, I will fix it. This is so frustrating.",
+          "id": "*Menatapmu dengan marah* Oh, aku benerin dulu deh. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_handsome_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_handsome",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "That meeting went great thanks to your confidence boost. Let me buy you lunch.",
+      "id": "Meeting-nya sukses berkat doronganmu kemarin. Sini aku traktir makan siang."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Sounds good!",
+          "id": "Boleh tuh!"
+        },
+        "response": {
+          "en": "Let's go!",
+          "id": "Ayo berangkat!"
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I ate already.",
+          "id": "Udah makan nih."
+        },
+        "response": {
+          "en": "Maybe next time.",
+          "id": "Kapan-kapan aja ya."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_nerd_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_nerd",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "This spreadsheet formula is broken. Can you take a look?",
+      "id": "Rumus Excel ini error terus. Bisa tolong cek?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Let me fix it.",
+          "id": "Sini aku benerin rumusnya."
+        },
+        "response": {
+          "en": "Ah, you missed a comma! Thanks.",
+          "id": "Ah, kurang koma ternyata! Makasih ya."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I hate Excel.",
+          "id": "Aku benci Excel."
+        },
+        "response": {
+          "en": "*Glares at you with anger* Sigh. I don't even know why I bothered asking.",
+          "id": "*Menatapmu dengan marah* Hadeh. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_nerd_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_nerd",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "I finished the data analysis early because you helped me. I found an interesting trend.",
+      "id": "Analisis datanya selesai lebih cepat berkat bantuanmu. Aku nemu tren menarik nih."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Show me!",
+          "id": "Coba lihat!"
+        },
+        "response": {
+          "en": "Here, this could make us some money.",
+          "id": "Ini, kita bisa pakai info ini buat profit."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not interested.",
+          "id": "Nggak tertarik."
+        },
+        "response": {
+          "en": "Okay then.",
+          "id": "Oh, ya udah."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_fierce_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_fierce",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Your report is late. Why?",
+      "id": "Laporanmu telat. Kenapa?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "I am working on it.",
+          "id": "Sedang saya kerjakan ."
+        },
+        "response": {
+          "en": "Finish it today.",
+          "id": "Selesaikan hari ini juga."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Not my fault.",
+          "id": "Bukan salah saya."
+        },
+        "response": {
+          "en": "*Looks away, visibly hurt* Excuses! I expected better from you.",
+          "id": "*Memalingkan wajah, tampak terluka* Banyak alasan! Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_fierce_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_fierce",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "I saw your report. It was actually quite detailed.",
+      "id": "Saya sudah baca laporanmu. Ternyata cukup detail."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Thank you.",
+          "id": "Terima kasih ."
+        },
+        "response": {
+          "en": "Keep it up.",
+          "id": "Pertahankan kinerjamu."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Of course it is.",
+          "id": "Tentu saja."
+        },
+        "response": {
+          "en": "Do not be arrogant.",
+          "id": "Jangan sombong."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_cute_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_cute",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Where is the printer paper?",
+      "id": "Hei, kertas printer di mana ya?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "In the cabinet.",
+          "id": "Di lemari pojok sana."
+        },
+        "response": {
+          "en": "Found it, thanks!",
+          "id": "Ketemu, makasih!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Find it yourself.",
+          "id": "Cari sendiri dong."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Okay... This is so frustrating.",
+          "id": "*Memutar bola mata karena frustrasi* Huhu, oke. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_cute_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_cute",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "Thanks for helping me the other day! I brought you a donut.",
+      "id": "Makasih udah bantu aku kemarin! Aku bawain donat nih."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yum, thanks!",
+          "id": "Wah, enak nih. Makasih ya!"
+        },
+        "response": {
+          "en": "Hehe, you are welcome!",
+          "id": "Hehe, sama-sama!"
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I do not like sweets.",
+          "id": "Lagi nggak makan manis."
+        },
+        "response": {
+          "en": "Aww, too bad.",
+          "id": "Yah, sayang banget."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_geek_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_geek",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Look at this new rust framework! It is blazingly fast.",
+      "id": "Coba lihat framework Rust baru ini! Kenceng banget loh."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Looks cool.",
+          "id": "Wah, keren kelihatannya."
+        },
+        "response": {
+          "en": "Right?!",
+          "id": "Kan?!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I prefer Java.",
+          "id": "Aku lebih suka Java."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* You are dead to me. Whatever. I'll handle it myself.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* Seleramu parah. Terserah deh. Biar kuurus sendiri."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_geek_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_geek",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "Since you liked that framework, I built a small tool for us to automate tasks.",
+      "id": "Karena kamu suka framework itu, aku bikin script buat ngotomatisin kerjaan kita."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Let me use it!",
+          "id": "Sini aku pakai!"
+        },
+        "response": {
+          "en": "It saves so much time!",
+          "id": "Bikin kerjaan cepat beres!"
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Seems buggy.",
+          "id": "Kelihatannya banyak bug."
+        },
+        "response": {
+          "en": "Have faith in me!",
+          "id": "Percaya aja sama aku!"
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_princess_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_princess",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Ugh, the AC is too cold today. Can you turn it down?",
+      "id": "Duh, AC-nya dingin banget. Tolong kecilin dong."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Sure.",
+          "id": "Oke, aku kecilin."
+        },
+        "response": {
+          "en": "Finally.",
+          "id": "Akhirnya."
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Put on a jacket.",
+          "id": "Pakai jaket aja."
+        },
+        "response": {
+          "en": "*Looks away, visibly hurt* Whatever. I can't believe you just said that.",
+          "id": "*Memalingkan wajah, tampak terluka* Terserah deh. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_princess_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_princess",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "Thanks for dealing with the AC yesterday. Here is an extra voucher I got.",
+      "id": "Makasih udah ngurusin AC kemarin. Ini ada voucher lebih buat kamu."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Thanks!",
+          "id": "Wah, makasih!"
+        },
+        "response": {
+          "en": "Do not mention it.",
+          "id": "Bukan apa-apa kok."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No need.",
+          "id": "Nggak usah repot-repot."
+        },
+        "response": {
+          "en": "Fine.",
+          "id": "Ya udah."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_rebel_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_rebel",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "I am skipping the company meeting. Want to come?",
+      "id": "Aku mau bolos meeting perusahaan nih. Ikut nggak?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Count me in.",
+          "id": "Boleh, ayo cabut."
+        },
+        "response": {
+          "en": "Haha, let us go!",
+          "id": "Haha, mantap ayo!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I should attend.",
+          "id": "Aku harus ikut meeting."
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* Boring! This is so frustrating.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* Membosankan! Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_rebel_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_rebel",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "That was fun skipping the meeting. We should start our own side hustle.",
+      "id": "Seru juga ya cabut meeting kemarin. Kita harusnya bikin project sampingan sendiri aja."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Let us do it.",
+          "id": "Ayo, aku siap join."
+        },
+        "response": {
+          "en": "I have a great idea...",
+          "id": "Aku ada ide bagus nih..."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Too risky.",
+          "id": "Terlalu berisiko."
+        },
+        "response": {
+          "en": "Suit yourself.",
+          "id": "Terserah kamu."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_security_01",
+    "locationId": "loc_workspace",
+    "npcId": "npc_security",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Working late again, {playerName}?",
+      "id": "Lembur lagi nih, {playerName}?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes, busy night.",
+          "id": "Iya, kerjaan numpuk."
+        },
+        "response": {
+          "en": "Stay safe!",
+          "id": "Hati-hati pulangnya nanti!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Just leaving.",
+          "id": "Baru mau pulang kok ."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Have a good rest. I can't believe you just said that.",
+          "id": "*Memutar bola mata karena frustrasi* Selamat beristirahat. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_security_02",
+    "locationId": "loc_workspace",
+    "npcId": "npc_security",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "I bought some fried rice. Have some!",
+      "id": "Saya beli nasi goreng lebih nih, ayo makan bareng ."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Thanks!",
+          "id": "Wah, makasih banyak!"
+        },
+        "response": {
+          "en": "You need energy to work.",
+          "id": "Biar kerjanya semangat!"
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I am full.",
+          "id": "Saya udah kenyang ."
+        },
+        "response": {
+          "en": "Okay then.",
+          "id": "Oh, baiklah."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_partner_01",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Welcome home! How was your day?",
+      "id": "Selamat datang sayang! Gimana kerjaan hari ini?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "It was great.",
+          "id": "Lancar kok sayang."
+        },
+        "response": {
+          "en": "Glad to hear that!",
+          "id": "Syukurlah kalau begitu!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Tiring...",
+          "id": "Capek banget..."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Let me massage your shoulders. I expected better from you.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Sini aku pijitin pundaknya. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_partner_02",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.3,
+    "requiresRelationship": {
+      "affinity": 10
+    },
+    "opening": {
+      "en": "I made your favorite dinner to celebrate your hard work!",
+      "id": "Aku masakin makanan kesukaanmu buat ngerayain kerja kerasmu!"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "I love it!",
+          "id": "Wah, enak banget pasti!"
+        },
+        "response": {
+          "en": "I am glad you like it.",
+          "id": "Senang deh kalau kamu suka."
+        },
+        "consequences": {
+          "trust": 10,
+          "money": 50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I am not hungry.",
+          "id": "Lagi nggak lapar."
+        },
+        "response": {
+          "en": "Oh, okay...",
+          "id": "Oh, ya udah..."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_partner_03",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "You have been working so hard lately... Come here and let me help you relax.",
+      "id": "Kamu kerja keras banget akhir-akhir ini... Sini, biar aku bantu kamu rileks."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "I would love that.",
+          "id": "Boleh juga sayang..."
+        },
+        "response": {
+          "en": "*Smirks* Then turn off the laptop and get over here.",
+          "id": "*Tersenyum nakal* Kalau gitu tutup laptopnya dan ke sini sekarang."
+        },
+        "consequences": {
+          "affinity": 15,
+          "stress": -20,
+          "energy": -15
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Just five more minutes of work...",
+          "id": "Tanggung sayang, lima menit lagi ya kerjanya..."
+        },
+        "response": {
+          "en": "*Pouts* You and your work... fine, but do not make me wait too long.",
+          "id": "*Cemberut* Kerja terus... ya udah, tapi jangan lama-lama ya bikin aku nunggunya."
+        },
+        "consequences": {
+          "affinity": -5,
+          "stress": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_partner_04",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Are you going to stare at that screen all night, or are you going to look at me?",
+      "id": "Kamu mau lihatin layar itu semalaman, atau mau lihatin aku?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "You are definitely the better view.",
+          "id": "Kamu jelas pemandangan yang lebih indah sayang."
+        },
+        "response": {
+          "en": "*Blushes and bites lip* Good answer. Now prove it.",
+          "id": "*Tersipu dan menggigit bibir* Jawaban yang bagus. Sekarang buktikan."
+        },
+        "consequences": {
+          "affinity": 20,
+          "energy": -20,
+          "happiness": 15
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Just let me finish this chart.",
+          "id": "Bentar ya, nyelesaiin chart ini dulu."
+        },
+        "response": {
+          "en": "*Looks away, visibly hurt* Ugh, so boring. I will go to sleep then. I can't believe you just said that.",
+          "id": "*Memalingkan wajah, tampak terluka* Ih, membosankan. Aku tidur duluan aja deh. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_partner_05",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.25,
+    "opening": {
+      "en": "I bought something new today... do you want to see what I am wearing underneath?",
+      "id": "Aku baru beli sesuatu lho hari ini... kamu mau lihat nggak aku pakai apa di balik ini?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Show me everything.",
+          "id": "Tunjukkan semuanya sayang."
+        },
+        "response": {
+          "en": "*Giggles* You will have to come take it off yourself...",
+          "id": "*Terkekeh* Kalau mau lihat, kamu harus lepasin sendiri..."
+        },
+        "consequences": {
+          "affinity": 25,
+          "energy": -30,
+          "stress": -30
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I am too tired tonight.",
+          "id": "Aku lagi capek banget malam ini sayang."
+        },
+        "response": {
+          "en": "*Sighs* Fine, your loss. Maybe next time.",
+          "id": "*Menghela napas* Ya udah deh. Padahal bagus lho."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_client_fussy_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_client_fussy",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "I need a small change... just a tiny one.",
+      "id": "Saya minta revisi kecil... kecil aja kok beneran."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Sure...",
+          "id": "Baiklah... mari saya kerjakan."
+        },
+        "response": {
+          "en": "Make it bigger, but keep it small.",
+          "id": "Tolong besarkan logonya, tapi kecil aja ya."
+        },
+        "consequences": {
+          "stress": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No more revisions.",
+          "id": "Jatah revisinya sudah habis."
+        },
+        "response": {
+          "en": "You are too rigid!",
+          "id": "Kamu ini kaku sekali!"
+        },
+        "consequences": {
+          "money": 50
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_boss_wife_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss_wife",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "Are the others working hard? Tell me the truth.",
+      "id": "Anak-anak pada kerja beneran nggak? Jujur sama saya."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes, very hard.",
+          "id": "Iya  semuanya rajin kok."
+        },
+        "response": {
+          "en": "Good to hear.",
+          "id": "Syukurlah kalau begitu."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "They are slacking.",
+          "id": "Pada santai-santai ."
+        },
+        "response": {
+          "en": "I knew it!",
+          "id": "Sudah saya duga!"
+        },
+        "consequences": {
+          "trust": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_office_boy_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_office_boy",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Do you want me to buy you lunch? I am heading out.",
+      "id": " mau nitip makan siang sekalian? Saya mau keluar nih."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes, please!",
+          "id": "Boleh  nitip nasi padang."
+        },
+        "response": {
+          "en": "Got it!",
+          "id": "Siap, laksanakan!"
+        },
+        "consequences": {
+          "energy": 10,
+          "money": -20
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "No, thanks.",
+          "id": "Nggak usah ."
+        },
+        "response": {
+          "en": "Okay.",
+          "id": "Oke ."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_it_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_it",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "I found a great mechanical keyboard on sale. Want the link?",
+      "id": "Aku nemu keyboard mekanik diskon gede nih. Mau linknya?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Send it to me!",
+          "id": "Boleh, kirim linknya bro!"
+        },
+        "response": {
+          "en": "Sent!",
+          "id": "Udah ku kirim!"
+        },
+        "consequences": {
+          "affinity": 5,
+          "money": -50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I prefer laptops.",
+          "id": "Aku lebih suka ngetik di laptop."
+        },
+        "response": {
+          "en": "Heresy!",
+          "id": "Sesat!"
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_handsome_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_handsome",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "Hey, do you know any good coffee spots around here?",
+      "id": "Eh, tau tempat ngopi enak di sekitar sini nggak?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes, the corner cafe.",
+          "id": "Ada tuh di kafe ujung jalan."
+        },
+        "response": {
+          "en": "Let us go there sometime.",
+          "id": "Kapan-kapan kita nongkrong sana."
+        },
+        "consequences": {
+          "affinity": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "I do not drink coffee.",
+          "id": "Aku nggak minum kopi."
+        },
+        "response": {
+          "en": "Ah, okay.",
+          "id": "Ah, oke deh."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_nerd_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_nerd",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Did you read the patch notes for the new framework update?",
+      "id": "Kamu udah baca patch notes update framework terbaru belum?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Yes, lots of changes.",
+          "id": "Udah, banyak banget perubahannya."
+        },
+        "response": {
+          "en": "I know right!",
+          "id": "Iya kan! Gila bener."
+        },
+        "consequences": {
+          "affinity": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Too long to read.",
+          "id": "Kepanjangan, males baca."
+        },
+        "response": {
+          "en": "You should read it...",
+          "id": "Harusnya kamu baca lho..."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_fierce_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_fierce",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "Stop chatting and focus on your deliverables.",
+      "id": "Berhenti ngobrol dan fokus selesaikan target kerjamu."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Understood.",
+          "id": "Siap, laksanakan ."
+        },
+        "response": {
+          "en": "Good.",
+          "id": "Bagus."
+        },
+        "consequences": {
+          "stress": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Just taking a break.",
+          "id": "Cuma istirahat sebentar kok."
+        },
+        "response": {
+          "en": "Break time is over.",
+          "id": "Waktu istirahat sudah habis."
+        },
+        "consequences": {
+          "respect": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_cute_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_cute",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Can you teach me how to use this software?",
+      "id": "Bisa ajarin aku pakai software ini nggak?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Sure, let me show you.",
+          "id": "Sini aku ajarin."
+        },
+        "response": {
+          "en": "Thank you!",
+          "id": "Makasih banyak!"
+        },
+        "consequences": {
+          "affinity": 10,
+          "energy": -5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Read the manual.",
+          "id": "Baca buku panduannya aja dek."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Okay... I expected better from you.",
+          "id": "*Memutar bola mata karena frustrasi* Oke... Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_geek_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_geek",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "I compiled my kernel from scratch today. It feels amazing.",
+      "id": "Aku baru aja compile kernel OS-ku dari nol. Rasanya mantap banget."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "That is hardcore.",
+          "id": "Gila, hardcore banget."
+        },
+        "response": {
+          "en": "Linux forever!",
+          "id": "Linux selamanya!"
+        },
+        "consequences": {
+          "affinity": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Why waste time?",
+          "id": "Buang-buang waktu aja."
+        },
+        "response": {
+          "en": "You do not understand art.",
+          "id": "Kamu nggak ngerti seni."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_princess_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_princess",
+    "triggerChance": 0.1,
+    "opening": {
+      "en": "This coffee tastes terrible. Can you buy me a Starbucks?",
+      "id": "Kopi kantor ini rasanya aneh. Bisa beliin Starbucks nggak?"
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Here you go.",
+          "id": "Boleh, ini buat kamu."
+        },
+        "response": {
+          "en": "Finally, real coffee.",
+          "id": "Akhirnya ada kopi beneran."
+        },
+        "consequences": {
+          "affinity": 10,
+          "money": -50
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Buy it yourself.",
+          "id": "Beli aja sendiri."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* Ugh, whatever. Whatever. I'll handle it myself.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* Huh, pelit. Terserah deh. Biar kuurus sendiri."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_coworker_rebel_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_rebel",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "I found a loophole in the company system.",
+      "id": "Aku nemu celah di sistem absensi kantor nih."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Tell me more.",
+          "id": "Wah, bagi info dong."
+        },
+        "response": {
+          "en": "Keep it a secret...",
+          "id": "Jangan bilang siapa-siapa ya..."
+        },
+        "consequences": {
+          "affinity": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Do not do anything stupid.",
+          "id": "Jangan aneh-aneh deh."
+        },
+        "response": {
+          "en": "You are no fun.",
+          "id": "Kamu nggak asik."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_npc_security_03",
+    "locationId": "loc_workspace",
+    "npcId": "npc_security",
+    "triggerChance": 0.15,
+    "opening": {
+      "en": "Remember to lock your screen when you leave your desk.",
+      "id": "Jangan lupa di-lock ya komputernya kalau ditinggal ."
+    },
+    "choices": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Will do.",
+          "id": "Siap Dave."
+        },
+        "response": {
+          "en": "Good.",
+          "id": "Mantap."
+        },
+        "consequences": {
+          "trust": 5
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "It is fine.",
+          "id": "Santai aja, aman."
+        },
+        "response": {
+          "en": "Better safe than sorry.",
+          "id": "Sedia payung sebelum hujan ."
+        },
+        "consequences": {}
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_d1adac6d",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_cute",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Hey... did you see who the Boss's wife brought to the lobby today? Looked like a college kid!",
+      "id": "Hei... kamu lihat nggak siapa yang dibawa istri Boss ke lobi hari ini? Keliatannya masih anak kuliahan deh!"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Really? A young guy?",
+          "id": "Serius? Berondong?"
+        },
+        "response": {
+          "en": "Yeah! I swear she has a new 'assistant' every month. Crazy.",
+          "id": "Iya! Sumpah tiap bulan 'asisten' barunya ganti terus. Gila ya."
+        },
+        "consequences": {
+          "energy": -2,
+          "stress": -5,
+          "reputation": 1
+        }
+      },
+      {
+        "text": {
+          "en": "None of my business.",
+          "id": "Bukan urusanku."
+        },
+        "response": {
+          "en": "You're no fun. But maybe it's safer that way.",
+          "id": "Kamu nggak seru deh. Tapi ya mungkin lebih aman gitu sih."
+        },
+        "consequences": {
+          "energy": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_40184f94",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_princess",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Omg, the Boss's wife's new bag... totally funded by her husband, but she uses it to impress young guys at the club.",
+      "id": "Astaga, tas baru istri Boss itu... pasti dibayarin suaminya, tapi malah dipake buat pamer ke berondong di klub."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "How do you know that?",
+          "id": "Kok kamu bisa tau?"
+        },
+        "response": {
+          "en": "My friend saw her last weekend! She was completely ignoring her husband.",
+          "id": "Temenku lihat dia akhir pekan kemaren! Dia bener-bener nyuekin suaminya."
+        },
+        "consequences": {
+          "stress": -5,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "Better pretend we don't know.",
+          "id": "Mending pura-pura nggak tau aja."
+        },
+        "response": {
+          "en": "True, she can fire us anytime.",
+          "id": "Bener juga, dia bisa mecat kita kapan aja."
+        },
+        "consequences": {
+          "energy": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_fece5289",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw1",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "I feel bad for the Boss sometimes. His wife is clearly spending his money on those young fitness trainers.",
+      "id": "Kadang kasihan juga sama Boss. Istrinya jelas-jelas ngabisin duitnya buat bayarin berondong pelatih gym."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "He probably knows.",
+          "id": "Dia pasti tau kok."
+        },
+        "response": {
+          "en": "Maybe they have an arrangement. Rich people are weird.",
+          "id": "Mungkin mereka udah ada kesepakatan. Orang kaya memang aneh."
+        },
+        "consequences": {
+          "stress": -3,
+          "reputation": 1
+        }
+      },
+      {
+        "text": {
+          "en": "Don't gossip so loud!",
+          "id": "Jangan gosip keras-keras!"
+        },
+        "response": {
+          "en": "Right, right. Sorry.",
+          "id": "Eh iya, sori sori."
+        },
+        "consequences": {
+          "stress": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_f7324bd2",
+    "locationId": "loc_workspace",
+    "npcId": "npc_security",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Just between us... the Boss came in late last night with another woman. Not his wife.",
+      "id": "Cuma antara kita aja ya... Boss semalem dateng telat bawa perempuan lain. Bukan istrinya."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Again? Wow.",
+          "id": "Lagi? Wah parah."
+        },
+        "response": {
+          "en": "Yeah, I had to pretend I didn't see anything. Keep it quiet.",
+          "id": "Iya, aku harus pura-pura nggak lihat. Rahasiain ya."
+        },
+        "consequences": {
+          "stress": -2,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "I didn't hear anything.",
+          "id": "Aku nggak denger apa-apa."
+        },
+        "response": {
+          "en": "Smart move.",
+          "id": "Pilihan cerdas."
+        },
+        "consequences": {
+          "energy": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_119516fd",
+    "locationId": "loc_workspace",
+    "npcId": "npc_office_boy",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "I had to clean the Boss's private office this morning. There was perfume everywhere, and it wasn't his wife's.",
+      "id": "Tadi pagi aku bersihin ruangan pribadi Boss. Bau parfum cewek di mana-mana, dan itu bukan punya istrinya."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "That's wild.",
+          "id": "Gila bener."
+        },
+        "response": {
+          "en": "I just clean and keep my mouth shut. You should too.",
+          "id": "Aku sih cuma bersih-bersih dan tutup mulut. Kamu juga ya."
+        },
+        "consequences": {
+          "stress": -3,
+          "reputation": 1
+        }
+      },
+      {
+        "text": {
+          "en": "Did you find anything else?",
+          "id": "Nemuin barang lain nggak?"
+        },
+        "response": {
+          "en": "Just some empty glasses. I didn't look too closely.",
+          "id": "Cuma gelas kosong. Aku nggak berani perhatiin detail."
+        },
+        "consequences": {
+          "energy": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_bf405103",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_rebel",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "The Boss thinks he's so slick bringing these random 'consultants' into his office. We all know what's up.",
+      "id": "Boss mikir dia pinter banget bawa 'konsultan' perempuan antah berantah ke ruangannya. Kita semua tau kali ada apa."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "They're not really consultants?",
+          "id": "Mereka bukan konsultan beneran?"
+        },
+        "response": {
+          "en": "Please. They don't even bring laptops.",
+          "id": "Halah. Bawa laptop aja nggak."
+        },
+        "consequences": {
+          "stress": -4,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "Let him do whatever.",
+          "id": "Biarin aja dia ngapain kek."
+        },
+        "response": {
+          "en": "Typical. But it's fun to watch the drama.",
+          "id": "Biasa lah. Tapi seru aja nonton dramanya."
+        },
+        "consequences": {
+          "stress": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_abe4ea1f",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss_wife",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Oh, hello there... you've been working so hard lately. You're much younger and sharper than my husband's usual staff.",
+      "id": "Oh, halo... kamu kelihatan kerja keras banget akhir-akhir ini. Kamu jauh lebih muda dan tajam dibanding staf suamiku yang biasa."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Thank you, ma'am.",
+          "id": "Terima kasih, Nyonya."
+        },
+        "response": {
+          "en": "Call me by my first name when he's not around, okay?",
+          "id": "Panggil nama panggilanku aja kalau dia lagi nggak ada, oke?"
+        },
+        "consequences": {
+          "energy": -5,
+          "stress": 5,
+          "reputation": 3
+        }
+      },
+      {
+        "text": {
+          "en": "Just doing my job.",
+          "id": "Cuma melakukan tugas saya."
+        },
+        "response": {
+          "en": "So professional... I like that.",
+          "id": "Sangat profesional... aku suka itu."
+        },
+        "consequences": {
+          "energy": -2,
+          "reputation": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_1427faf7",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss_wife",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "I need someone to help me with some... private errands. Are you interested? I pay very well.",
+      "id": "Aku butuh seseorang buat bantu... urusan pribadiku. Kamu tertarik? Aku bayar mahal loh."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "What kind of errands?",
+          "id": "Urusan seperti apa?"
+        },
+        "response": {
+          "en": "Nothing too tiring... just keeping me company. Let me know.",
+          "id": "Nggak terlalu bikin capek kok... cuma nemenin aku aja. Kabarin ya."
+        },
+        "consequences": {
+          "money": 50,
+          "energy": -10,
+          "stress": 10
+        }
+      },
+      {
+        "text": {
+          "en": "I'm too busy, sorry.",
+          "id": "Saya terlalu sibuk, maaf."
+        },
+        "response": {
+          "en": "Pity. You're missing out.",
+          "id": "Sayang banget. Kamu rugi loh."
+        },
+        "consequences": {
+          "reputation": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_ff32e991",
+    "locationId": "loc_workspace",
+    "npcId": "npc_boss",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "If my wife drops by today, tell her I've been in meetings all morning. Understood?",
+      "id": "Kalau istriku mampir hari ini, bilang ke dia aku lagi rapat dari pagi. Paham?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Understood, sir.",
+          "id": "Paham, Pak."
+        },
+        "response": {
+          "en": "Good. There's a bonus in it for you if she doesn't ask questions.",
+          "id": "Bagus. Ada bonus buat kamu kalau dia nggak banyak tanya."
+        },
+        "consequences": {
+          "money": 100,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "I can't lie to her.",
+          "id": "Saya nggak bisa bohong ke dia."
+        },
+        "response": {
+          "en": "Excuse me? You want to keep your job or not?",
+          "id": "Apa? Kamu masih mau kerja di sini nggak?"
+        },
+        "consequences": {
+          "stress": 15,
+          "reputation": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_30d7b9a6",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_it",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Another day, another server crash. The Boss refuses to upgrade our hardware because he spent the budget on his new car.",
+      "id": "Hari baru, server jebol lagi. Boss nggak mau *upgrade* alat kita gara-gara budgetnya dipake buat beli mobil baru."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "That's so unfair.",
+          "id": "Nggak adil banget."
+        },
+        "response": {
+          "en": "Tell me about it. We just have to duct-tape this server again.",
+          "id": "Bener banget. Kita cuma bisa ngakalin server ini pake selotip lagi."
+        },
+        "consequences": {
+          "stress": -5,
+          "reputation": 1
+        }
+      },
+      {
+        "text": {
+          "en": "Can we complain?",
+          "id": "Bisa komplain nggak?"
+        },
+        "response": {
+          "en": "To who? He owns the place.",
+          "id": "Ke siapa? Dia yang punya tempat ini."
+        },
+        "consequences": {
+          "energy": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_e0670d1c",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_nerd",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "I've been calculating our project timelines, and mathematically, we are going to fail unless we sleep under our desks.",
+      "id": "Aku baru aja ngitung *timeline* project kita, dan secara matematis kita bakal gagal total kecuali kalau kita tidur di bawah meja kerja."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Don't say that...",
+          "id": "Jangan ngomong gitu..."
+        },
+        "response": {
+          "en": "Numbers don't lie. Grab a sleeping bag.",
+          "id": "Angka nggak pernah bohong. Siapin aja kantong tidur."
+        },
+        "consequences": {
+          "stress": 5
+        }
+      },
+      {
+        "text": {
+          "en": "Let's just do our best.",
+          "id": "Kita lakukan yang terbaik aja."
+        },
+        "response": {
+          "en": "I guess that's the only unquantifiable variable left.",
+          "id": "Itu satu-satunya variabel yang nggak bisa dihitung sih."
+        },
+        "consequences": {
+          "energy": -5,
+          "reputation": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_9757215e",
+    "locationId": "loc_workspace",
+    "npcId": "npc_cw2",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "Have you noticed the Client is getting incredibly demanding? They want the app finished by tomorrow!",
+      "id": "Kamu sadar nggak sih Klien kita makin lama makin nuntut? Masa mereka mau aplikasinya kelar besok!"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Just ignore their emails.",
+          "id": "Cuekin aja emailnya."
+        },
+        "response": {
+          "en": "I wish I could. They CC'd the Boss.",
+          "id": "Pengennya gitu. Tapi mereka masukin Boss di CC."
+        },
+        "consequences": {
+          "stress": 2
+        }
+      },
+      {
+        "text": {
+          "en": "We need to ask for an extension.",
+          "id": "Kita harus minta tambahan waktu."
+        },
+        "response": {
+          "en": "I tried, they threatened to pull the funding.",
+          "id": "Udah kucoba, mereka ngancem mau narik dananya."
+        },
+        "consequences": {
+          "stress": 5,
+          "energy": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_bd455904",
+    "locationId": "loc_workspace",
+    "npcId": "npc_client_fussy",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "This button is exactly two pixels off-center. Do I pay you people to give me crooked buttons?",
+      "id": "Tombol ini meleset dua piksel dari tengah. Apa aku bayar kalian buat ngasih tombol yang miring begini?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "I'll fix it immediately.",
+          "id": "Akan segera saya perbaiki."
+        },
+        "response": {
+          "en": "See that you do. Time is money.",
+          "id": "Awas kalau nggak. Waktu adalah uang."
+        },
+        "consequences": {
+          "energy": -10,
+          "stress": 10,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "It looks fine on my screen.",
+          "id": "Kelihatan pas kok di layarku."
+        },
+        "response": {
+          "en": "Are you calling me blind? Fix it!",
+          "id": "Kamu bilang aku buta? Benerin sekarang!"
+        },
+        "consequences": {
+          "stress": 15,
+          "reputation": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_ea24dd8d",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_handsome",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "The Boss's wife kept staring at me during the presentation... it was really uncomfortable.",
+      "id": "Istri Boss ngeliatin aku terus pas aku lagi presentasi... bener-bener bikin risih."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "She definitely likes you.",
+          "id": "Dia jelas-jelas naksir kamu."
+        },
+        "response": {
+          "en": "That's exactly what I'm afraid of.",
+          "id": "Itu justru yang aku takutin."
+        },
+        "consequences": {
+          "stress": -2,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "You're just imagining it.",
+          "id": "Perasaanmu aja kali."
+        },
+        "response": {
+          "en": "I really hope so.",
+          "id": "Semoga aja bener."
+        },
+        "consequences": {
+          "energy": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_gossip_2e9c38a2",
+    "locationId": "loc_workspace",
+    "npcId": "npc_coworker_fierce",
+    "triggerChance": 0.4,
+    "opening": {
+      "en": "If the Boss brings one more 'assistant' in here with zero qualifications, I'm quitting.",
+      "id": "Kalau Boss bawa satu lagi 'asisten' ke sini yang nggak punya keahlian apa-apa, aku bakal *resign*."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "We all feel the same.",
+          "id": "Kita semua ngerasain hal yang sama."
+        },
+        "response": {
+          "en": "At least we can suffer together.",
+          "id": "Seenggaknya kita bisa menderita bareng-bareng."
+        },
+        "consequences": {
+          "stress": -5,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "Just focus on your work.",
+          "id": "Fokus aja sama kerjaanmu."
+        },
+        "response": {
+          "en": "Easy for you to say.",
+          "id": "Gampang buat kamu ngomong gitu."
+        },
+        "consequences": {
+          "reputation": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_450941b5",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "You've been staring at that screen all day. I made some coffee, come sit with me for a bit?",
+      "id": "Kamu dari tadi natap layar terus. Aku udah bikin kopi nih, duduk sini bentar yuk?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Thanks, I really needed this.",
+          "id": "Makasih, aku butuh banget ini."
+        },
+        "response": {
+          "en": "Anytime. Just don't forget to take a breather.",
+          "id": "Sama-sama. Jangan lupa tarik napas sesekali."
+        },
+        "consequences": {
+          "energy": 10,
+          "stress": -10,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "I can't right now, I'm busy.",
+          "id": "Nggak bisa sekarang, lagi sibuk banget."
+        },
+        "response": {
+          "en": "Fine. But I'm drinking your cup if it gets cold.",
+          "id": "Yaudah. Tapi kopimu aku minum ya kalau sampai dingin."
+        },
+        "consequences": {
+          "energy": -5,
+          "reputation": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_d8b67750",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "Hey, the electric bill came in today. It's a bit higher than usual because you leave your PC running all night.",
+      "id": "Hei, tagihan listrik hari ini keluar. Agak lebih mahal dari biasanya gara-gara kamu nyalain PC semalaman."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "I'll cover the difference, sorry.",
+          "id": "Biar aku yang bayar lebihannya, maaf ya."
+        },
+        "response": {
+          "en": "It's fine, just try to turn it off when you're done.",
+          "id": "Nggak apa-apa, lain kali dimatiin aja kalau udah selesai."
+        },
+        "consequences": {
+          "money": -20,
+          "stress": -5,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "It's an investment for my work!",
+          "id": "Itu kan investasi buat kerajaanku!"
+        },
+        "response": {
+          "en": "Whatever you say. Just don't complain if we can't eat out this week.",
+          "id": "Terserah kamu deh. Tapi jangan ngeluh kalau minggu ini kita nggak bisa makan di luar."
+        },
+        "consequences": {
+          "stress": 5,
+          "reputation": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_a4a76e6d",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "I was thinking we could order some takeout tonight? I'm too lazy to cook.",
+      "id": "Gimana kalau malam ini kita pesen makan dari luar aja? Aku lagi males masak nih."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Sure, let's get something nice.",
+          "id": "Boleh, ayo kita pesen yang enak."
+        },
+        "response": {
+          "en": "Yay! I'll pick the place.",
+          "id": "Hore! Biar aku yang pilih tempatnya ya."
+        },
+        "consequences": {
+          "money": -30,
+          "energy": 15,
+          "stress": -10,
+          "reputation": 3
+        }
+      },
+      {
+        "text": {
+          "en": "Let's just eat instant noodles.",
+          "id": "Kita makan mie instan aja deh."
+        },
+        "response": {
+          "en": "Ugh, again? Fine.",
+          "id": "Duh, lagi? Yaudah deh."
+        },
+        "consequences": {
+          "energy": 5,
+          "stress": 2,
+          "reputation": -1
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_67703154",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "How was work today? Did that Boss of yours do anything crazy again?",
+      "id": "Gimana kerjaan hari ini? Boss kamu itu bikin ulah aneh-aneh lagi nggak?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "You have no idea.",
+          "id": "Kamu nggak akan nyangka."
+        },
+        "response": {
+          "en": "Oh? Spill the tea! Come sit on the couch.",
+          "id": "Oh ya? Sini cerita! Duduk di sofa."
+        },
+        "consequences": {
+          "energy": 5,
+          "stress": -15,
+          "reputation": 2
+        }
+      },
+      {
+        "text": {
+          "en": "I don't want to talk about work.",
+          "id": "Aku lagi nggak mau ngomongin kerjaan."
+        },
+        "response": {
+          "en": "Okay, okay. Leave it at the door.",
+          "id": "Oke, oke. Tinggalin beban kerjanya di luar aja."
+        },
+        "consequences": {
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_13b5874e",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "I bought a new outfit today! What do you think?",
+      "id": "Aku baru beli baju baru hari ini! Menurutmu gimana?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "You look absolutely stunning.",
+          "id": "Kamu kelihatan luar biasa cantik."
+        },
+        "response": {
+          "en": "Aww, you always know what to say.",
+          "id": "Aww, kamu selalu tau aja cara bikin seneng."
+        },
+        "consequences": {
+          "stress": -5,
+          "reputation": 3
+        }
+      },
+      {
+        "text": {
+          "en": "How much did that cost?",
+          "id": "Berapa harganya itu?"
+        },
+        "response": {
+          "en": "Why do you always ruin the mood?",
+          "id": "Kenapa sih kamu selalu ngerusak suasana?"
+        },
+        "consequences": {
+          "stress": 5,
+          "reputation": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_df6a6e83",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "Are you planning to bring that laptop into bed, or are you going to pay attention to me?",
+      "id": "Kamu niat bawa laptop itu ke kasur, atau kamu mau mulai perhatiin aku?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Putting it away right now.",
+          "id": "Langsung aku tutup sekarang."
+        },
+        "response": {
+          "en": "Good boy. Now come closer.",
+          "id": "Anak pintar. Sini deketan."
+        },
+        "consequences": {
+          "energy": -10,
+          "stress": -20,
+          "reputation": 5
+        }
+      },
+      {
+        "text": {
+          "en": "Just give me five more minutes.",
+          "id": "Kasih aku lima menit lagi aja."
+        },
+        "response": {
+          "en": "You said that an hour ago. I'm going to sleep.",
+          "id": "Kamu bilang gitu satu jam yang lalu. Udah ah aku mau tidur."
+        },
+        "consequences": {
+          "stress": 10,
+          "reputation": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_7bb1575c",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "It's so cold tonight... maybe we can find a way to warm each other up?",
+      "id": "Malam ini dingin banget ya... mungkin kita bisa cari cara biar badannya panas?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "I know exactly what to do.",
+          "id": "Aku tau persis harus ngapain."
+        },
+        "response": {
+          "en": "Show me then... don't hold back.",
+          "id": "Tunjukin dong... jangan ditahan-tahan."
+        },
+        "consequences": {
+          "energy": -15,
+          "stress": -25,
+          "reputation": 5
+        }
+      },
+      {
+        "text": {
+          "en": "I'll get an extra blanket.",
+          "id": "Aku ambilin selimut tambahan ya."
+        },
+        "response": {
+          "en": "Are you seriously that dense?",
+          "id": "Kamu beneran sepolos itu atau gimana sih?"
+        },
+        "consequences": {
+          "stress": 5,
+          "reputation": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_f1e3c4b8",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "I bought something new today. Want to see what I'm wearing under the covers?",
+      "id": "Aku abis beli sesuatu yang baru hari ini. Mau lihat nggak aku pake apa di balik selimut ini?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "You know I can never say no to you.",
+          "id": "Kamu tau aku nggak pernah bisa nolak kamu."
+        },
+        "response": {
+          "en": "Let's see if you can keep up tonight.",
+          "id": "Coba kita lihat apa kamu bisa ngimbangin aku malam ini."
+        },
+        "consequences": {
+          "energy": -20,
+          "stress": -30,
+          "reputation": 6
+        }
+      },
+      {
+        "text": {
+          "en": "I'm exhausted from work.",
+          "id": "Aku capek banget habis kerja."
+        },
+        "response": {
+          "en": "Your loss. I'll just wear my pajamas then.",
+          "id": "Kamu yang rugi. Aku ganti piyama aja kalau gitu."
+        },
+        "consequences": {
+          "energy": 10,
+          "reputation": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_9b5b7939",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "You've been so stressed lately. Turn around, let me massage those tense shoulders...",
+      "id": "Kamu akhir-akhir ini kelihatan stres banget. Balik badan gih, biar aku pijitin bahu kamu yang tegang itu..."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "That feels amazing. Thank you.",
+          "id": "Enak banget... makasih ya."
+        },
+        "response": {
+          "en": "Relax. Let my hands do the work. We have all night.",
+          "id": "Santai aja. Biar tanganku yang kerja. Kita punya waktu semalaman kok."
+        },
+        "consequences": {
+          "energy": 15,
+          "stress": -20,
+          "reputation": 3
+        }
+      },
+      {
+        "text": {
+          "en": "Ah, not there, that hurts.",
+          "id": "Aduh, jangan di situ, sakit."
+        },
+        "response": {
+          "en": "Sorry! You are really wound up tightly.",
+          "id": "Sori! Badan kamu kaku banget sih."
+        },
+        "consequences": {
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_d987a641",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "Stop looking at the ceiling. Look at me... do you prefer looking at spreadsheets, or me?",
+      "id": "Berhenti ngeliatin langit-langit kamar. Liatin aku... kamu lebih suka ngeliatin data di layar, atau ngeliatin aku?"
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "I prefer looking at you, always.",
+          "id": "Aku lebih milih natap kamu, selalu."
+        },
+        "response": {
+          "en": "Prove it. Put your hands right here.",
+          "id": "Buktikan. Taruh tangan kamu di sini."
+        },
+        "consequences": {
+          "energy": -15,
+          "stress": -25,
+          "reputation": 5
+        }
+      },
+      {
+        "text": {
+          "en": "Spreadsheets pay the bills.",
+          "id": "Data di layar yang bayar tagihan kita."
+        },
+        "response": {
+          "en": "Wow. Romantic as a rock.",
+          "id": "Wah. Sumpah romantis banget deh kamu, kayak batu."
+        },
+        "consequences": {
+          "stress": 10,
+          "reputation": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_homebed_7b75d658",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.45,
+    "opening": {
+      "en": "You smell so good right out of the shower... it's making me distracted.",
+      "id": "Wangi kamu enak banget habis mandi... bikin aku jadi nggak fokus."
+    },
+    "choices": [
+      {
+        "text": {
+          "en": "Want to be distracted together?",
+          "id": "Mau nggak fokus bareng-bareng?"
+        },
+        "response": {
+          "en": "I thought you'd never ask.",
+          "id": "Dari tadi nunggu kamu bilang gitu."
+        },
+        "consequences": {
+          "energy": -10,
+          "stress": -20,
+          "reputation": 4
+        }
+      },
+      {
+        "text": {
+          "en": "It's just my regular soap.",
+          "id": "Ini cuma sabun biasa kok."
+        },
+        "response": {
+          "en": "You really don't know how to take a hint, do you?",
+          "id": "Kamu emang nggak paham kode ya?"
+        },
+        "consequences": {
+          "stress": 5,
+          "reputation": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_5c60f694",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Hey, I tried making that viral pasta recipe tonight. Want to be my taste tester?",
+      "id": "Hei, aku nyoba resep pasta viral malam ini. Mau jadi pencicip pertamaku?"
+    },
+    "choices": [
+      {
+        "id": "taste_yes",
+        "text": {
+          "en": "Sure, I'm starving. Let's see what you got.",
+          "id": "Boleh, kebetulan lapar banget. Coba lihat seenak apa."
+        },
+        "response": {
+          "en": "Haha, prepare to be amazed... or mildly poisoned. Just kidding, it's actually pretty good!",
+          "id": "Haha, bersiaplah untuk kagum... atau sedikit keracunan. Canda deh, ini beneran lumayan enak kok!"
+        },
+        "consequences": {
+          "energy": 15,
+          "stress": -10,
+          "affinity": 10
+        }
+      },
+      {
+        "id": "taste_no",
+        "text": {
+          "en": "I already ate, maybe later.",
+          "id": "Aku udah makan, mungkin nanti aja."
+        },
+        "response": {
+          "en": "*Shakes head in disbelief* Aw, alright. I'll save you some in the fridge. More for me! I expected better from you.",
+          "id": "*Menggelengkan kepala tak percaya* Yah, oke deh. Nanti kutaruh di kulkas ya. Lebih banyak buat aku! Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "stress": -2,
+          "affinity": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_650f1e80",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Did you leave the lights on in the kitchen all night yesterday?",
+      "id": "Kamu biarin lampu dapur nyala semalaman kemarin ya?"
+    },
+    "choices": [
+      {
+        "id": "kitchen_sorry",
+        "text": {
+          "en": "Oops, my bad. My brain was totally fried.",
+          "id": "Waduh, maaf. Otakku beneran udah hang semalam."
+        },
+        "response": {
+          "en": "It's fine, just try to remember next time. Electricity isn't free, you know!",
+          "id": "Nggak apa-apa, lain kali coba diingat ya. Listrik nggak gratis tau!"
+        },
+        "consequences": {
+          "stress": 2,
+          "affinity": 2
+        }
+      },
+      {
+        "id": "kitchen_deny",
+        "text": {
+          "en": "Pretty sure I turned them off. Maybe it was you?",
+          "id": "Perasaan udah kumatikan deh. Mungkin kamu kali?"
+        },
+        "response": {
+          "en": "*Glares at you with anger* Hmm, really? Okay, maybe I'm just sleep-deprived. Forget it. I expected better from you.",
+          "id": "*Menatapmu dengan marah* Hmm, masa sih? Ya udah deh, mungkin aku yang kurang tidur. Lupakan aja. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_cfefbb77",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Look at this mess! When are we doing a deep cleaning?",
+      "id": "Lihat nih berantakan banget! Kapan kita mau bersih-bersih total?"
+    },
+    "choices": [
+      {
+        "id": "clean_now",
+        "text": {
+          "en": "You're right. Let's do it right now.",
+          "id": "Kamu benar. Ayo bersihin sekarang juga."
+        },
+        "response": {
+          "en": "Yes! I'll grab the vacuum, you get the trash bags.",
+          "id": "Sip! Aku ambil vacuum, kamu siapin kantong sampah."
+        },
+        "consequences": {
+          "energy": -15,
+          "stress": -10,
+          "affinity": 15
+        }
+      },
+      {
+        "id": "clean_later",
+        "text": {
+          "en": "I'm exhausted. Can we do it this weekend?",
+          "id": "Aku capek banget. Bisa nggak akhir pekan aja?"
+        },
+        "response": {
+          "en": "*Shakes head in disbelief* Fine, but I'm holding you to that promise. Don't bail on me! I can't believe you just said that.",
+          "id": "*Menggelengkan kepala tak percaya* Ya udah, tapi aku pegang janjimu ya. Awas kalau kabur! Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "stress": 5,
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_2a0f8967",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I just watched the saddest movie ever. I need a hug.",
+      "id": "Aku baru aja nonton film paling sedih sedunia. Butuh pelukan nih."
+    },
+    "choices": [
+      {
+        "id": "hug",
+        "text": {
+          "en": "Come here. It's just a movie.",
+          "id": "Sini. Kan cuma film doang."
+        },
+        "response": {
+          "en": "I know, but the dog died! Thanks, I feel a bit better.",
+          "id": "Aku tahu, tapi anjingnya mati! Makasih ya, perasaanku agak enakan sekarang."
+        },
+        "consequences": {
+          "stress": -15,
+          "affinity": 12,
+          "energy": 5
+        }
+      },
+      {
+        "id": "no_hug",
+        "text": {
+          "en": "I'm really busy right now, sorry.",
+          "id": "Aku lagi sibuk banget sekarang, maaf ya."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* ...Right. Work comes first. I'll just go wash my face. I don't even know why I bothered asking.",
+          "id": "*Memutar bola mata karena frustrasi* ...Iya. Kerja emang paling penting. Aku cuci muka dulu deh. Nggak tahu deh kenapa aku repot-repot nanya."
+        },
+        "consequences": {
+          "affinity": -8,
+          "stress": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_d427e606",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Have you seen my keys? I swear I left them on the table.",
+      "id": "Kamu lihat kunciku nggak? Sumpah tadi kutaruh di meja."
+    },
+    "choices": [
+      {
+        "id": "help_find",
+        "text": {
+          "en": "Let me help you look for them.",
+          "id": "Sini kubantu cari."
+        },
+        "response": {
+          "en": "Oh, nevermind! They were in my pocket the whole time. How embarrassing.",
+          "id": "Oh, eh nggak usah! Ternyata ada di kantongku daritadi. Malu banget."
+        },
+        "consequences": {
+          "energy": -5,
+          "affinity": 8
+        }
+      },
+      {
+        "id": "ignore_keys",
+        "text": {
+          "en": "Didn't see them. You always misplace them.",
+          "id": "Nggak lihat tuh. Kamu emang sering lupa naruh barang kan."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Wow, so helpful. I'll just find them myself. I can't believe you just said that.",
+          "id": "*Memutar bola mata karena frustrasi* Wah, ngebantu banget. Biar kucari sendiri aja. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_00efb4d5",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "The Wi-Fi is acting up again. Should we call the provider?",
+      "id": "Wi-Fi kita ngadat lagi nih. Apa kita harus telepon providernya?"
+    },
+    "choices": [
+      {
+        "id": "fix_wifi",
+        "text": {
+          "en": "Let me try restarting the router first.",
+          "id": "Biar kucoba restart routernya dulu deh."
+        },
+        "response": {
+          "en": "Oh hey, it actually worked! You're a tech wizard.",
+          "id": "Oh hei, ternyata bisa lho! Kamu memang penyihir teknologi."
+        },
+        "consequences": {
+          "energy": -5,
+          "stress": -5,
+          "affinity": 5
+        }
+      },
+      {
+        "id": "call_wifi",
+        "text": {
+          "en": "Yeah, give them a call. I don't have time to mess with it.",
+          "id": "Iya, telepon aja mereka. Aku nggak ada waktu buat ngurus ginian."
+        },
+        "response": {
+          "en": "*Shakes head in disbelief* Ugh, fine. Prepare for an hour of hold music. This is so frustrating.",
+          "id": "*Menggelengkan kepala tak percaya* Hadeh, ya udah. Siap-siap denger musik antrean sejam deh. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "stress": 10,
+          "affinity": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_f10096b6",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I saw this crazy documentary about crypto scams today. Made me think of you.",
+      "id": "Tadi aku nonton dokumenter gila soal penipuan kripto. Terus jadi kepikiran kamu."
+    },
+    "choices": [
+      {
+        "id": "laugh_scam",
+        "text": {
+          "en": "Haha, very funny. I know what I'm doing.",
+          "id": "Haha, lucu banget. Aku tahu kok apa yang kulakuin."
+        },
+        "response": {
+          "en": "Just be careful, alright? I don't want you losing everything.",
+          "id": "Hati-hati aja ya? Aku cuma nggak mau kamu kehilangan segalanya."
+        },
+        "consequences": {
+          "affinity": 5,
+          "stress": -5
+        }
+      },
+      {
+        "id": "defensive_scam",
+        "text": {
+          "en": "What's that supposed to mean? My investments are solid.",
+          "id": "Maksudnya apa tuh? Investasiku solid kok."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* Whoa, chill! I was just making a joke. Touchy subject, noted. I expected better from you.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* Whoa, santai dong! Kan cuma bercanda. Oke, topik sensitif, dicatat. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -5,
+          "stress": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_85953ba9",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "We got a strange package in the mail today. It doesn't have a return address.",
+      "id": "Tadi ada paket aneh datang. Nggak ada alamat pengirimnya."
+    },
+    "choices": [
+      {
+        "id": "open_package",
+        "text": {
+          "en": "Let's open it together.",
+          "id": "Ayo buka bareng-bareng."
+        },
+        "response": {
+          "en": "It's... just a box of weird imported snacks? Well, that's anti-climactic.",
+          "id": "Ini... cuma sekotak jajanan impor aneh? Yah, nggak seru ah."
+        },
+        "consequences": {
+          "energy": 5,
+          "stress": -5,
+          "affinity": 5
+        }
+      },
+      {
+        "id": "ignore_package",
+        "text": {
+          "en": "Just toss it. Might be some scam.",
+          "id": "Buang aja. Mungkin penipuan."
+        },
+        "response": {
+          "en": "You're no fun. But yeah, better safe than sorry I guess.",
+          "id": "Kamu nggak asyik ah. Tapi iya sih, mending cari aman aja."
+        },
+        "consequences": {
+          "stress": -2
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_c92e104c",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I can't sleep. Do you want to stay up and talk about life?",
+      "id": "Aku nggak bisa tidur nih. Kamu mau begadang bentar buat ngobrol soal kehidupan?"
+    },
+    "choices": [
+      {
+        "id": "talk_life",
+        "text": {
+          "en": "Sure, grab some tea. What's on your mind?",
+          "id": "Boleh, bikin teh dulu sana. Ada apa pikiranmu?"
+        },
+        "response": {
+          "en": "Thanks. I just feel like everything is moving so fast lately...",
+          "id": "Makasih. Aku cuma ngerasa semuanya berjalan terlalu cepat akhir-akhir ini..."
+        },
+        "consequences": {
+          "energy": -15,
+          "stress": -15,
+          "affinity": 20
+        }
+      },
+      {
+        "id": "sleep_life",
+        "text": {
+          "en": "Sorry, I really need to sleep. Tomorrow?",
+          "id": "Maaf ya, aku beneran butuh tidur. Besok aja gimana?"
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Yeah, no problem. Get some rest. Goodnight. This is so frustrating.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Iya, nggak masalah. Istirahat gih. Selamat malam. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "energy": 5,
+          "affinity": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_home_656a1ea4",
+    "locationId": "loc_home",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I found this old photo of us from years ago. Look how young we look!",
+      "id": "Aku nemu foto lama kita bertahun-tahun yang lalu nih. Lihat betapa mudanya kita!"
+    },
+    "choices": [
+      {
+        "id": "look_photo",
+        "text": {
+          "en": "Wow, what was I wearing? Good times though.",
+          "id": "Wah, aku pakai baju apa sih itu? Tapi itu masa-masa indah ya."
+        },
+        "response": {
+          "en": "Right? We've come a long way since then. Makes you appreciate things more.",
+          "id": "Bener kan? Kita udah melangkah jauh sejak saat itu. Bikin lebih bersyukur."
+        },
+        "consequences": {
+          "stress": -10,
+          "affinity": 10,
+          "happiness": 15
+        }
+      },
+      {
+        "id": "dismiss_photo",
+        "text": {
+          "en": "Ugh, hide that away. I look terrible.",
+          "id": "Aduh, umpetin ah. Aku kelihatan jelek banget."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Oh, come on! It's just memories. You're so vain sometimes. I can't believe you just said that.",
+          "id": "*Memutar bola mata karena frustrasi* Ah elah! Namanya juga kenangan. Kamu kadang sombong banget soal penampilan. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "stress": 5,
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_e47c6fa9",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Did you lock the front door? I keep hearing weird noises.",
+      "id": "Tadi pintu depan udah dikunci belum? Aku dengar suara-suara aneh terus."
+    },
+    "choices": [
+      {
+        "id": "check_door",
+        "text": {
+          "en": "I'm pretty sure I did, but I'll go double-check to make you feel safe.",
+          "id": "Perasaan sih udah, tapi biar kucek lagi deh biar kamu merasa aman."
+        },
+        "response": {
+          "en": "You're the best. Hurry back, it's cold without you.",
+          "id": "Kamu memang yang terbaik. Cepet balik ya, dingin nggak ada kamu."
+        },
+        "consequences": {
+          "energy": -5,
+          "affinity": 15,
+          "stress": -10
+        }
+      },
+      {
+        "id": "ignore_noise",
+        "text": {
+          "en": "It's just the wind. Go back to sleep.",
+          "id": "Itu cuma suara angin. Tidur lagi sana."
+        },
+        "response": {
+          "en": "*Sighs heavily, looking clearly disappointed* Fine, but if a serial killer gets in, I'm blaming you. This is so frustrating.",
+          "id": "*Menghela napas panjang, terlihat sangat kecewa* Ya udah, tapi kalau ada pembunuh masuk, aku nyalahin kamu ya. Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "stress": 10,
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_feaf4b8f",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "You're hogging all the blankets again...",
+      "id": "Kamu monopoli selimutnya lagi ah..."
+    },
+    "choices": [
+      {
+        "id": "share_blanket",
+        "text": {
+          "en": "Sorry, come closer, I'll share my body heat.",
+          "id": "Maaf ya, sini deketan, kubagi panas badanku deh."
+        },
+        "response": {
+          "en": "Mmm, that's much better. Goodnight.",
+          "id": "Mmm, nah gitu dong lebih baik. Met tidur."
+        },
+        "consequences": {
+          "stress": -15,
+          "affinity": 15,
+          "energy": 5
+        }
+      },
+      {
+        "id": "keep_blanket",
+        "text": {
+          "en": "Survival of the fittest. Get your own blanket.",
+          "id": "Hukum alam yang kuat yang bertahan. Ambil selimut sendiri sana."
+        },
+        "response": {
+          "en": "*Rolls eyes in sheer frustration* Wow, so romantic. I'll remember this tomorrow. I expected better from you.",
+          "id": "*Memutar bola mata karena frustrasi* Wah, romantis banget ya. Kuingat ya besok kelakuanmu ini. Aku benar-benar berharap lebih darimu."
+        },
+        "consequences": {
+          "affinity": -10,
+          "stress": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_610c832e",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Are you awake? I can't stop thinking about our future.",
+      "id": "Kamu udah bangun? Aku daritadi mikirin masa depan kita terus."
+    },
+    "choices": [
+      {
+        "id": "talk_future",
+        "text": {
+          "en": "I'm awake. Tell me what's on your mind.",
+          "id": "Udah bangun kok. Ceritain apa yang ada di pikiranmu."
+        },
+        "response": {
+          "en": "I just hope everything works out for us. As long as we're together, right?",
+          "id": "Aku cuma berharap semuanya berjalan lancar buat kita. Selama kita bareng, kan?"
+        },
+        "consequences": {
+          "energy": -10,
+          "stress": -20,
+          "affinity": 25,
+          "happiness": 15
+        }
+      },
+      {
+        "id": "sleep_future",
+        "text": {
+          "en": "Mmh... let's talk tomorrow. So tired...",
+          "id": "Mmh... ngobrol besok aja ya. Capek banget..."
+        },
+        "response": {
+          "en": "*Glares at you with anger* Oh, okay. Sweet dreams, then. I can't believe you just said that.",
+          "id": "*Menatapmu dengan marah* Oh, oke deh. Mimpi indah ya. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "energy": 10,
+          "affinity": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_938d65b8",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Your feet are freezing! Don't touch me with those icicles!",
+      "id": "Kakimu dingin banget! Jangan sentuh aku pakai es batu itu!"
+    },
+    "choices": [
+      {
+        "id": "warm_feet",
+        "text": {
+          "en": "But you're so warm... please?",
+          "id": "Tapi kan badanmu anget... please ya?"
+        },
+        "response": {
+          "en": "Eek! Fine, put them here. But you owe me breakfast.",
+          "id": "Ihh! Ya udah, taruh sini. Tapi besok kamu harus bikinin sarapan ya."
+        },
+        "consequences": {
+          "affinity": 10,
+          "stress": -10
+        }
+      },
+      {
+        "id": "move_feet",
+        "text": {
+          "en": "Alright, alright, I'll put on socks.",
+          "id": "Iya, iya, aku pakai kaus kaki deh."
+        },
+        "response": {
+          "en": "Thank you! I was about to kick you off the bed.",
+          "id": "Makasih! Tadinya udah mau kutendang kamu dari kasur."
+        },
+        "consequences": {
+          "affinity": 5,
+          "stress": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_a3868ea5",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Hey... are you too tired, or...?",
+      "id": "Hei... kamu kecapekan nggak, atau...?"
+    },
+    "choices": [
+      {
+        "id": "not_tired",
+        "text": {
+          "en": "Never too tired for you. Come here.",
+          "id": "Nggak pernah terlalu capek buat kamu. Sini."
+        },
+        "response": {
+          "en": "That's exactly what I wanted to hear...",
+          "id": "Nah, itu jawaban yang pengen kudengar..."
+        },
+        "consequences": {
+          "energy": -25,
+          "stress": -30,
+          "affinity": 30,
+          "happiness": 20
+        }
+      },
+      {
+        "id": "yes_tired",
+        "text": {
+          "en": "Honestly, I'm completely drained today. Can we cuddle instead?",
+          "id": "Sejujurnya, aku hari ini bener-bener capek. Cuddle aja gimana?"
+        },
+        "response": {
+          "en": "Of course, baby. Rest up. We have all the time in the world.",
+          "id": "Tentu aja sayang. Istirahatlah. Waktu kita masih banyak kok."
+        },
+        "consequences": {
+          "energy": 15,
+          "stress": -15,
+          "affinity": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_bd9b5b17",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I had a nightmare... can you just hold me?",
+      "id": "Tadi aku mimpi buruk... kamu bisa peluk aku nggak?"
+    },
+    "choices": [
+      {
+        "id": "hold_tight",
+        "text": {
+          "en": "I'm right here. You're safe.",
+          "id": "Aku di sini. Kamu aman kok."
+        },
+        "response": {
+          "en": "Thank you. Your heartbeat makes me feel so much better.",
+          "id": "Makasih. Detak jantungmu bikin perasaanku jauh lebih tenang."
+        },
+        "consequences": {
+          "affinity": 20,
+          "stress": -10,
+          "happiness": 10
+        }
+      },
+      {
+        "id": "dismiss_dream",
+        "text": {
+          "en": "It was just a dream, go back to sleep.",
+          "id": "Kan cuma mimpi, tidur sana lagi."
+        },
+        "response": {
+          "en": "*Glares at you with anger* Wow... okay. Forget I said anything. I can't believe you just said that.",
+          "id": "*Menatapmu dengan marah* Wah... oke. Lupakan aja apa yang kubilang tadi. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -15,
+          "stress": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_1ee005a2",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Stop looking at your phone! The blue light is ruining my sleep.",
+      "id": "Berhenti lihat HP terus! Cahaya birunya ngerusak tidurku nih."
+    },
+    "choices": [
+      {
+        "id": "put_away",
+        "text": {
+          "en": "Sorry, you're right. Goodnight.",
+          "id": "Maaf, kamu bener. Met tidur."
+        },
+        "response": {
+          "en": "Thank you. Let's get some rest now.",
+          "id": "Makasih. Ayo istirahat sekarang."
+        },
+        "consequences": {
+          "energy": 10,
+          "affinity": 5,
+          "stress": -5
+        }
+      },
+      {
+        "id": "keep_phone",
+        "text": {
+          "en": "Just one more email, I promise.",
+          "id": "Tanggung satu email lagi, janji deh."
+        },
+        "response": {
+          "en": "*Frowns, crossing their arms defensively* You said that twenty minutes ago. I'm rolling over. I can't believe you just said that.",
+          "id": "*Mengerutkan kening, melipat tangan dengan defensif* Dua puluh menit lalu kamu bilang gitu. Aku balik badan ah. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -10,
+          "stress": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_92cbab10",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Do you think we spend enough quality time together?",
+      "id": "Menurutmu waktu berkualitas yang kita habiskan bareng udah cukup belum?"
+    },
+    "choices": [
+      {
+        "id": "assure_time",
+        "text": {
+          "en": "I always want more time with you, but I cherish every second we have.",
+          "id": "Aku selalu pengen lebih banyak waktu sama kamu, tapi aku menghargai setiap detiknya kok."
+        },
+        "response": {
+          "en": "That's so sweet... I cherish it too. Let's plan a date this weekend.",
+          "id": "Manis banget sih... Aku juga kok. Ayo kita kencan akhir pekan ini."
+        },
+        "consequences": {
+          "affinity": 20,
+          "stress": -10,
+          "happiness": 15
+        }
+      },
+      {
+        "id": "deflect_time",
+        "text": {
+          "en": "We live together, we see each other every day.",
+          "id": "Kita kan tinggal bareng, tiap hari juga ketemu."
+        },
+        "response": {
+          "en": "*Looks away, visibly hurt* Seeing each other and spending quality time aren't the same thing... This is so frustrating.",
+          "id": "*Memalingkan wajah, tampak terluka* Ketemu dan menghabiskan waktu berkualitas tuh beda tau... Ini sangat membuatku frustrasi."
+        },
+        "consequences": {
+          "affinity": -10,
+          "stress": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_6fa5ed02",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "I love waking up next to you. It's my favorite part of the day.",
+      "id": "Aku suka banget bangun di sebelahmu. Ini bagian favoritku dari tiap hari."
+    },
+    "choices": [
+      {
+        "id": "reciprocate_love",
+        "text": {
+          "en": "And you're the best part of my life. Come give me a morning kiss.",
+          "id": "Dan kamu itu bagian terbaik dari hidupku. Sini kasih ciuman selamat pagi."
+        },
+        "response": {
+          "en": "Mm... best morning ever. Okay, let's conquer the day!",
+          "id": "Mm... pagi terbaik. Oke, mari kita taklukkan hari ini!"
+        },
+        "consequences": {
+          "energy": 10,
+          "stress": -15,
+          "affinity": 25,
+          "happiness": 20
+        }
+      },
+      {
+        "id": "morning_grump",
+        "text": {
+          "en": "Too early... need coffee first.",
+          "id": "Terlalu pagi... butuh kopi dulu."
+        },
+        "response": {
+          "en": "Haha, alright grumpy. I'll go make some for us.",
+          "id": "Haha, oke si pemarah. Biar kubikinin kopi buat kita deh."
+        },
+        "consequences": {
+          "energy": 5,
+          "affinity": 5
+        }
+      }
+    ]
+  },
+  {
+    "id": "enc_bed_151f1b78",
+    "locationId": "loc_bed",
+    "npcId": "npc_partner",
+    "triggerChance": 0.2,
+    "opening": {
+      "en": "Is it just me, or is the mattress getting uncomfortable?",
+      "id": "Perasaanku aja atau kasurnya mulai terasa nggak nyaman sih?"
+    },
+    "choices": [
+      {
+        "id": "new_mattress",
+        "text": {
+          "en": "Maybe we should start saving for a new one. Let's look online tomorrow.",
+          "id": "Mungkin kita harus mulai nabung buat beli yang baru. Besok kita cek online yuk."
+        },
+        "response": {
+          "en": "That sounds like a good plan. My back has been killing me lately.",
+          "id": "Ide yang bagus tuh. Punggungku belakangan ini sakit banget."
+        },
+        "consequences": {
+          "affinity": 10,
+          "stress": -5
+        }
+      },
+      {
+        "id": "ignore_mattress",
+        "text": {
+          "en": "It's perfectly fine. You're just being picky.",
+          "id": "Biasa aja ah. Kamu aja yang terlalu milih-milih."
+        },
+        "response": {
+          "en": "*Voice turning cold and sharp* Easy for you to say, you can sleep on a rock. Whatever. I can't believe you just said that.",
+          "id": "*Suaranya berubah menjadi dingin dan tajam* Gampang kamu ngomong, kamu kan bisa tidur di atas batu sekalipun. Terserah deh. Aku nggak habis pikir kamu bilang begitu."
+        },
+        "consequences": {
+          "affinity": -5,
+          "stress": 5
+        }
+      }
+    ]
+  }
+]

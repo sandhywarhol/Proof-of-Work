@@ -1,0 +1,76 @@
+[
+  {
+    "id": "quest_work_shift",
+    "title": {
+      "en": "Complete a Work Shift",
+      "id": "Selesaikan Shift Kerja"
+    },
+    "category": "Career",
+    "reward": {
+      "money": 100,
+      "reputation": 5
+    }
+  },
+  {
+    "id": "quest_study_ai",
+    "title": {
+      "en": "Study AI Technology",
+      "id": "Belajar Teknologi AI"
+    },
+    "category": "Skill",
+    "reward": {
+      "skillXp": {
+        "skillId": "sk_prompt_engineering",
+        "amount": 20
+      },
+      "energy": 10
+    }
+  },
+  {
+    "id": "quest_project_work",
+    "title": {
+      "en": "Work on your Project",
+      "id": "Kerjakan Project Anda"
+    },
+    "category": "Project",
+    "reward": {
+      "reputation": 10,
+      "energy": 15
+    }
+  },
+  {
+    "id": "quest_network_meetup",
+    "title": {
+      "en": "Attend a Meetup",
+      "id": "Hadiri Meetup"
+    },
+    "category": "Relationship",
+    "reward": {
+      "reputation": 20,
+      "money": 50
+    }
+  },
+  {
+    "id": "quest_wellness_rest",
+    "title": {
+      "en": "Take an Evening Rest",
+      "id": "Istirahat Sore"
+    },
+    "category": "Wellness",
+    "reward": {
+      "energy": 30
+    }
+  },
+  {
+    "id": "quest_market_research",
+    "title": {
+      "en": "Check Market Trends",
+      "id": "Cek Tren Pasar"
+    },
+    "category": "Opportunity",
+    "reward": {
+      "money": 75,
+      "reputation": 2
+    }
+  }
+]
