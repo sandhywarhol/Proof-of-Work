@@ -6,6 +6,7 @@ import { usePlayerStore } from "@/store/playerStore";
 import { BackgroundSkill, DreamType, Gender, PlayerIdentity, PlayerBackground } from "@/store/playerStore";
 import { Play, ArrowRight, UserPlus, LogIn, LogOut } from "lucide-react";
 import { usePrivy } from "@privy-io/react-auth";
+import LoadingScreen from "@/components/LoadingScreen";
 
 export default function MainMenu() {
   const router = useRouter();
@@ -13,6 +14,7 @@ export default function MainMenu() {
   const { login, logout, authenticated, ready, user } = usePrivy();
   
   const [view, setView] = useState<'menu' | 'character_creation'>('menu');
+  const [showLoading, setShowLoading] = useState(false);
   
   // Character Creation Form
   const [name, setName] = useState("");
@@ -21,9 +23,13 @@ export default function MainMenu() {
   const [skill, setSkill] = useState<BackgroundSkill>("None");
   const [dream, setDream] = useState<DreamType>("Financial Freedom");
 
+  const handleLoadingComplete = () => {
+    router.push("/dashboard");
+  };
+
   const handleStartGame = () => {
     if (!name) return;
-    
+
     const identity: PlayerIdentity = {
       name,
       age,
@@ -31,18 +37,18 @@ export default function MainMenu() {
       avatarUrl: "/images/Default Character/Default Avatar.png",
       characterUrl: "/images/Default Character/Default character.svg"
     };
-    
+
     const background: PlayerBackground = {
       startingSkill: skill,
       dream: dream
     };
 
     startNewLife(identity, background);
-    router.push("/dashboard");
+    setShowLoading(true);
   };
 
   const handleContinue = () => {
-    router.push("/dashboard");
+    setShowLoading(true);
   };
 
   return (
@@ -192,6 +198,9 @@ export default function MainMenu() {
             </div>
           </div>
         </div>
+      )}
+      {showLoading && (
+        <LoadingScreen onComplete={handleLoadingComplete} />
       )}
     </div>
   );
