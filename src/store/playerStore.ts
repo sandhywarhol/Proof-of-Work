@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
 import { GameEvent, EventConsequences } from '@/types/events';
 import { PlayerOpportunityState } from '@/types/opportunity';
 import { PlayerJobState } from '@/types/career';
@@ -117,12 +118,15 @@ export interface PlayerStore {
   rest: () => void;
   doWorkShift: () => void;
 
+  tutorialQuestsClaimed: string[];
+  claimTutorialQuest: (id: string, moneyReward: number, xpRewards: Record<string, number>) => void;
+
   startNewLife: (identity: PlayerIdentity, background: PlayerBackground) => void;
   markOnboardingSeen: () => void;
 
 }
 
-export const usePlayerStore = create<PlayerStore>((set, get) => ({
+export const usePlayerStore = create<PlayerStore>()(persist((set, get) => ({
   // Initial State Defaults
   day: 1,
   language: 'en',
@@ -130,6 +134,7 @@ export const usePlayerStore = create<PlayerStore>((set, get) => ({
   hasSeenOnboarding: false,
   hasBuilderPass: false,
   lastSaved: Date.now(),
+  tutorialQuestsClaimed: [],
 
   identity: {
     name: "",
@@ -419,7 +424,9 @@ export const usePlayerStore = create<PlayerStore>((set, get) => ({
       newStress = Math.min(100, newStress + 40);
       newHealth = Math.max(0, newHealth - 20);
       newHappiness = Math.max(0, newHappiness - 30);
-      newMoney -= 2000;
+      // Medical/recovery cost scales with wealth — bootstrappers can't afford the same care
+      const burnoutCost = newMoney > 20000 ? 2000 : newMoney > 5000 ? 500 : 100;
+      newMoney -= burnoutCost;
     } else {
       newEnergy = Math.min(100, newEnergy);
       newStress = Math.max(0, newStress - 5);
@@ -744,6 +751,7 @@ export const usePlayerStore = create<PlayerStore>((set, get) => ({
       hasSeenOnboarding: false,
       activeEvent: null,
       hasBuilderPass: false,
+      tutorialQuestsClaimed: [],
       identity: { ...state.identity, ...identity },
       background: { ...state.background, ...background },
       stats: {
@@ -817,5 +825,45 @@ export const usePlayerStore = create<PlayerStore>((set, get) => ({
     useQuestStore.getState().completeQuestByCategory('Career');
   },
 
-  markOnboardingSeen: () => set({ hasSeenOnboarding: true })
+  markOnboardingSeen: () => set({ hasSeenOnboarding: true }),
+
+  claimTutorialQuest: (id, moneyReward, xpRewards) => {
+    const state = get();
+    if (state.tutorialQuestsClaimed.includes(id)) return;
+    set((s) => ({
+      tutorialQuestsClaimed: [...s.tutorialQuestsClaimed, id],
+      stats: { ...s.stats, money: s.stats.money + moneyReward },
+    }));
+    Object.entries(xpRewards).forEach(([skillId, xp]) => {
+      get().gainSkillXp(skillId, xp);
+    });
+  },
+}), {
+  name: 'player-storage',
+  version: 2,
+  migrate: (persisted: unknown) => {
+    const s = persisted as Partial<PlayerStore>;
+    return { ...s, tutorialQuestsClaimed: s.tutorialQuestsClaimed ?? [] };
+  },
+  partialize: (state) => ({
+    day: state.day,
+    language: state.language,
+    activeEvent: null,
+    hasSeenOnboarding: state.hasSeenOnboarding,
+    hasBuilderPass: state.hasBuilderPass,
+    lastSaved: state.lastSaved,
+    identity: state.identity,
+    lifeConditions: state.lifeConditions,
+    background: state.background,
+    stats: state.stats,
+    skills: state.skills,
+    relationships: state.relationships,
+    eventHistory: state.eventHistory,
+    opportunities: state.opportunities,
+    activeJobs: state.activeJobs,
+    portfolio: state.portfolio,
+    marketPrices: state.marketPrices,
+    priceHistory: state.priceHistory,
+    tutorialQuestsClaimed: state.tutorialQuestsClaimed,
+  }),
 }));

@@ -61,8 +61,8 @@ export function getSkillGateCapabilities(
       Math.floor(publicSpeaking / 10) + Math.floor(fundraising / 10)
     ),
 
-    // Stress reduction: scales 0→+5 over the 0-100 range
-    dailyStressBonus: Math.min(5, Math.floor(stressMgmt / 20)),
+    // Stress reduction: scales 0→+10 over the 0-100 range (+1 per 10 levels)
+    dailyStressBonus: Math.min(10, Math.floor(stressMgmt / 10)),
 
     // XP multiplier: 1.0 at level 0, 1.5 at level 100
     xpMultiplier: 1 + (learning / 100) * 0.5,
@@ -122,9 +122,9 @@ export const GATE_DESCRIPTIONS: GateDescription[] = [
   {
     skillId: 'sk_stress_management',
     thresholds: [
-      { level: 20, description: '+1 stress relief per day' },
-      { level: 60, description: '+3 stress relief per day' },
-      { level: 100, description: '+5 stress relief per day' },
+      { level: 10, description: '+1 stress relief per day' },
+      { level: 50, description: '+5 stress relief per day' },
+      { level: 100, description: '+10 stress relief per day (max)' },
     ],
   },
   {

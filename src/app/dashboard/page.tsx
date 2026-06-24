@@ -22,6 +22,7 @@ import ProjectModal from "@/components/dashboard/ProjectModal";
 import MorningBriefModal from "@/components/dashboard/MorningBriefModal";
 import OnboardingModal from "@/components/dashboard/OnboardingModal";
 import OnboardingChecklist from "@/components/dashboard/OnboardingChecklist";
+import TutorialQuestPanel from "@/components/dashboard/TutorialQuestPanel";
 import BankModal from "@/components/dashboard/BankModal";
 import StockMarketModal from "@/components/dashboard/StockMarketModal";
 import MarketingAgencyModal from "@/components/dashboard/MarketingAgencyModal";
@@ -333,6 +334,9 @@ export default function DashboardPage() {
 
       {/* Day 1 getting-started checklist */}
       <OnboardingChecklist />
+
+      {/* Tutorial quests — first-time player only, Days 1-14 */}
+      <TutorialQuestPanel />
 
       {/* ── TOP HUD ── */}
       <div className="absolute top-0 left-0 right-0 z-20 pointer-events-none">

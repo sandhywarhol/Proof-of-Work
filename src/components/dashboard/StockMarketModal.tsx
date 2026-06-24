@@ -3,14 +3,14 @@
 import { useActivityStore } from "@/store/activityStore";
 
 export default function StockMarketModal({ isOpen, onClose }: { isOpen: boolean, onClose: () => void }) {
-  const { setActiveMiniGame } = useActivityStore();
+  const { launchMiniGame } = useActivityStore();
 
   if (!isOpen) return null;
 
   const STICKER_FILTER = "drop-shadow(2px 0 0 white) drop-shadow(-2px 0 0 white) drop-shadow(0 2px 0 white) drop-shadow(0 -2px 0 white) drop-shadow(0 15px 25px rgba(0,0,0,0.6))";
 
   const handleStartTrading = () => {
-    setActiveMiniGame("trading");
+    launchMiniGame("trading");
     onClose();
   };
 

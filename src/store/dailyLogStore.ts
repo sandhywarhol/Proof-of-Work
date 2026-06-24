@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -28,15 +29,24 @@ interface DailyLogState {
 
 // ─── Store ────────────────────────────────────────────────────────────────────
 
-export const useDailyLogStore = create<DailyLogState>()((set) => ({
-  entries: [],
-  showSummary: false,
+export const useDailyLogStore = create<DailyLogState>()(
+  persist(
+    (set) => ({
+      entries: [],
+      showSummary: false,
 
-  pushEntry: (entry) =>
-    set((state) => ({
-      entries: [...state.entries, entry].slice(-7),
-      showSummary: true,
-    })),
+      pushEntry: (entry) =>
+        set((state) => ({
+          entries: [...state.entries, entry].slice(-7),
+          showSummary: true,
+        })),
 
-  dismissSummary: () => set({ showSummary: false }),
-}));
+      dismissSummary: () => set({ showSummary: false }),
+    }),
+    {
+      name: 'daily-log-storage',
+      // Only persist entries — showSummary is transient UI state
+      partialize: (state) => ({ entries: state.entries }),
+    }
+  )
+);
